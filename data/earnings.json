@@ -1,0 +1,34 @@
+{
+ "companies": {
+  "Cameco": {
+   "period": "Q3 2026",
+   "filed": "2026-11-04",
+   "source": "https://www.sec.gov/Archives/edgar/data/1009001/000119312526447681/d183354dex991.htm",
+   "net_debt_to_ebitda": null,
+   "leverage_target": null,
+   "vs_target": "unknown",
+   "capex_guidance": "Costs for additional and replacement equipment are included in the capital plan noted in Section 21; the plan is stated in constant 2026 dollars for the MRJV.",
+   "capex_change": "The increases are attributable to increases in contract labour rates and material costs and the joint venture's decision to pursue upward flexibility at the mine and mill operating sites.",
+   "liquidity": null,
+   "maturities_24m": null,
+   "funding_language": [
+    "Estimated capital expenditures to the end of the mine life are forecast to be covered by operating cash flow.",
+    "Using the total capital invested to December 31, 2025, along with the operating and capital estimates for the remainder of the mineral reserves, the pre-tax IRR has been estimated to be 11."
+   ],
+   "equity_tools": [],
+   "assessment": "The excerpt is a technical report for the McArthur River operation, not a financial results release, so it contains no leverage, liquidity or debt-maturity data. It states that the mine's remaining capital expenditures are forecast to be covered by operating cash flow and mentions no equity, ATM, DRIP or financing plans, so no equity funding gap or supply event is evident in the next 12 months from this document.",
+   "trigger": null,
+   "method": "edgar",
+   "read": "2026-12-13"
+  }
+ },
+ "updated": "2026-12-13 19:26 UTC",
+ "log": [
+  "FAIL Enbridge: no JSON: {\"period\": \"Q3 2026\", \"filed\": \"2026-11-06\", \"source\": \"https://www.sec.gov/Archives/edgar/data/895728/000119312526450714/enb-20260930.htm\", \"net_debt_to_ebitda\": null, \"leverage_target\": null, \"vs_ta b''",
+  "FAIL Keyera: no JSON: {\"period\": \"Q3 2026\", \"filed\": \"2026-11-10\", \"source\": \"https://www.keyera.com/news-and-stories/news-releases/keyera-announces-2026-third-quarter-results-and-2027-guidance/\", \"net_debt_to_ebitda\": \"3. b''",
+  "FAIL AltaGas: no JSON: ```json\n{\"period\": \"Q3 2026\", \"filed\": \"2026-10-29\", \"source\": \"https://www.altagas.ca/newsroom/news-releases/altagas-reports-record-third-quarter-results\", \"net_debt_to_ebitda\": \"4.3x (adjusted net d b''",
+  "FAIL Fortis: no JSON: {\"period\": \"Q3 2026\", \"filed\": \"2026-11-03\", \"source\": \"https://www.sec.gov/Archives/edgar/data/1666175/000166617526000042/a2026q3ex991pressrelease.htm\", \"net_debt_to_ebitda\": null, \"leverage_target\": b''",
+  "FAIL Hydro One: no JSON:  b''",
+  "ok Cameco: Q3 2026 unknown"
+ ]
+}
