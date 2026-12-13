@@ -1,0 +1,183 @@
+"""Earnings reader: a quarterly financing scorecard for every universe company.
+
+SEC filers: newest quarterly/annual filing on EDGAR (6-K with MD&A, 40-F, 10-Q, 10-K); the
+script pulls the documents, keeps the passages about leverage, capex, liquidity, maturities
+and funding, and Claude turns them into a scorecard.
+TSX-only / private: Claude uses web search to find the latest results release / MD&A.
+A scorecard that shows a funding gap becomes a trigger (AUTO prospect or NEW SIGNAL).
+Writes data/earnings.json and merges triggers into data/prospects_auto.json.
+"""
+import html, json, os, re, sys, time, urllib.request
+from datetime import datetime, timezone
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+UA = os.environ.get("SEC_CONTACT")
+KEY = os.environ.get("ANTHROPIC_API_KEY")
+MODEL = os.environ.get("ECM_EARNINGS_MODEL", "claude-haiku-5-5")
+FORMS = {"6-K", "40-F", "10-Q", "10-K", "20-F"}
+KW = re.compile(r"net debt|debt[- ]to[- ]|leverage|EBITDA|capital expenditure|capital program|capital plan|capex|"
+                r"liquidity|maturit|credit facilit|financing plan|fund(ed|ing) (through|with|by)|equity|at-the-market|"
+                r"\bATM\b|dividend reinvestment|DRIP|asset sale|divest|bridge|hybrid|rating", re.I)
+_last = [0.0]
+
+
+def get(url, sec=False, data=None, headers=None, timeout=60):
+    if sec:
+        w = 0.15 - (time.time() - _last[0])
+        if w > 0:
+            time.sleep(w)
+        _last[0] = time.time()
+    h = {"User-Agent": UA if sec else "Mozilla/5.0 ecm-radar/1.0", "Accept-Encoding": "identity", **(headers or {})}
+    req = urllib.request.Request(url, data=data, headers=h)
+    with urllib.request.urlopen(req, timeout=timeout) as r:
+        return r.read()
+
+
+def text_of(b):
+    t = b.decode("utf-8", "replace")
+    t = re.sub(r"(?is)<(script|style).*?</\1>", " ", t)
+    t = re.sub(r"(?s)<[^>]+>", " ", t)
+    return re.sub(r"\s+", " ", html.unescape(t))
+
+
+def windows(text, limit=22000):
+    out, used = [], 0
+    for m in re.finditer(r"[^.]{0,350}(" + KW.pattern + r")[^.]{0,450}\.", text, re.I):
+        p = m.group(0).strip()
+        if p in out:
+            continue
+        out.append(p)
+        used += len(p)
+        if used > limit:
+            break
+    return " … ".join(out)
+
+
+SCHEMA = """Output ONLY one JSON object:
+{"period": "e.g. Q3 2026", "filed": "YYYY-MM-DD", "source": "URL",
+ "net_debt_to_ebitda": "as the company reports it, with its own definition, or null",
+ "leverage_target": "the company's stated target or range, or null",
+ "vs_target": "above|within|below|unknown",
+ "capex_guidance": "current capital plan / guidance as written, or null",
+ "capex_change": "change vs prior guidance as written, or null",
+ "liquidity": "available liquidity as written, or null",
+ "maturities_24m": "debt maturing in next ~24 months as written, or null",
+ "funding_language": ["up to 3 short verbatim quotes about how they will fund the plan or about equity/ATM/DRIP/asset sales/financing alternatives"],
+ "equity_tools": ["ATM", "DRIP", "Hybrid", ... only those explicitly mentioned as in place or planned],
+ "assessment": "1-2 sentences: is there an equity funding gap or supply event in the next 12 months? Be conservative.",
+ "trigger": null or {"trigger_type": one of ["Leverage above target","Capex funding need","Acquisition funding","Strategic review","Spin-off / carve-out","Sponsor overhang"],
+   "product": one of ["Primary follow-on","ATM program","Equity (acquisition funding)","Secondary","Convertible"],
+   "size_cad_m": [low, high] or null, "timing": "short", "angle": "1 sentence", "confidence": "high|medium|low"}}
+Only set "trigger" when the documents show a concrete gap (e.g. leverage above target, capex raised with funding not covered by cash flow and debt, explicit equity/ATM/DRIP plans). Never invent numbers; use null."""
+
+
+def claude(prompt, search=False):
+    body = {"model": MODEL, "max_tokens": 2000, "messages": [{"role": "user", "content": prompt}]}
+    if search:
+        body["tools"] = [{"type": "web_search_20250305", "name": "web_search", "max_uses": 4}]
+    raw = get("https://api.anthropic.com/v1/messages", data=json.dumps(body).encode(), timeout=300, headers={
+        "x-api-key": KEY, "anthropic-version": "2023-06-01", "content-type": "application/json"})
+    resp = json.loads(raw)
+    text = "".join(b.get("text", "") for b in resp.get("content", []) if b.get("type") == "text")
+    m = re.search(r"\{.*\}", text, re.S)
+    if not m:
+        raise ValueError("no JSON: " + text[:200])
+    return json.loads(m.group(0))
+
+
+def edgar_docs(cik):
+    sub = json.loads(get(f"https://data.sec.gov/submissions/CIK{cik}.json", sec=True))
+    r = sub["filings"]["recent"]
+    for i, form in enumerate(r["form"]):
+        if form not in FORMS:
+            continue
+        adsh, date = r["accessionNumber"][i], r["filingDate"][i]
+        base = f"https://www.sec.gov/Archives/edgar/data/{int(cik)}/{adsh.replace('-', '')}/"
+        try:
+            idx = json.loads(get(base + "index.json", sec=True))
+        except Exception:
+            continue
+        files = [f["name"] for f in idx["directory"]["item"] if f["name"].lower().endswith((".htm", ".html"))]
+        texts, urls = [], []
+        for fn in files[:8]:
+            try:
+                t = text_of(get(base + fn, sec=True))
+            except Exception:
+                continue
+            if re.search(r"management.s discussion|MD&A|capital expenditure|net debt", t, re.I):
+                texts.append(t)
+                urls.append(base + fn)
+        if texts and (form != "6-K" or any(re.search(r"three (and nine )?months ended|quarter ended|year ended", t, re.I) for t in texts)):
+            return form, date, urls[0], " ".join(texts)
+    return None
+
+
+def merge_trigger(name, co, card, today):
+    path = os.path.join(ROOT, "data", "prospects_auto.json")
+    db = json.load(open(path)) if os.path.exists(path) else {"prospects": [], "seen": {}}
+    t = card["trigger"]
+    ev = {"date": card.get("filed"), "text": f"{card.get('period','')} results / MD&A: {card.get('assessment','')}", "link": card.get("source")}
+    ex = next((p for p in db["prospects"] if p["name"] == name and p["trigger_type"] == t["trigger_type"]), None)
+    if ex:
+        if ev["text"] not in [e["text"] for e in ex["evidence"]]:
+            ex["evidence"].append(ev); ex["last_seen"] = today
+    else:
+        db["prospects"].append({"name": name, "tsx": co.get("tsx"), "sector": co.get("sector", ""), "owner": "", "status": "Auto",
+            "trigger_type": t["trigger_type"], "trigger": card.get("assessment", ""), "product": t.get("product", "Primary follow-on"),
+            "size_cad_m": t.get("size_cad_m"), "timing": t.get("timing", ""), "angle": t.get("angle", ""), "confidence": t.get("confidence", "low"),
+            "sources": [card["source"]] if card.get("source") else [], "evidence": [ev], "relationships": [], "auto": True,
+            "verified": False, "first_seen": today, "last_seen": today, "origin": "earnings"})
+    json.dump(db, open(path, "w"), indent=1, ensure_ascii=False)
+
+
+def main():
+    if not KEY:
+        sys.exit("ANTHROPIC_API_KEY required")
+    uni = json.load(open(os.path.join(ROOT, "data", "universe.json")))["companies"]
+    path = os.path.join(ROOT, "data", "earnings.json")
+    out = json.load(open(path)) if os.path.exists(path) else {"companies": {}}
+    only = set(filter(None, os.environ.get("ONLY", "").split(",")))
+    tick = {}
+    if UA:
+        tick = {v["ticker"].upper(): str(v["cik_str"]).zfill(10) for v in json.loads(get("https://www.sec.gov/files/company_tickers.json", sec=True)).values()}
+    today = datetime.now(timezone.utc).strftime("%Y-%m-%d")
+    log = []
+    for co in uni:
+        name = co["name"]
+        if only and name not in only:
+            continue
+        try:
+            cik = tick.get((co.get("us_ticker") or "").upper())
+            got = edgar_docs(cik) if cik and UA else None
+            if got:
+                form, date, url, text = got
+                prev = out["companies"].get(name, {})
+                if prev.get("filed") == date:
+                    continue
+                card = claude(f"Company: {name}. Excerpts from its {form} filed {date} ({url}):\n\n{windows(text)}\n\n{SCHEMA}")
+                card.setdefault("source", url); card.setdefault("filed", date); card["method"] = "edgar"
+            else:
+                if co.get("private") and not co.get("tsx"):
+                    continue
+                card = claude(f"Find the most recent quarterly results release and MD&A of {name} (TSX: {co.get('tsx')}), "
+                              f"ideally on the company's investor-relations site or a newswire. Read the financing sections "
+                              f"(leverage, capital plan, liquidity, maturities, funding). Then:\n{SCHEMA}", search=True)
+                card["method"] = "web"
+            card["read"] = today
+            out["companies"][name] = card
+            if card.get("trigger"):
+                merge_trigger(name, co, card, today)
+                log.append(f"TRIGGER {name}: {card['trigger'].get('trigger_type')} ({card['trigger'].get('confidence')})")
+            else:
+                log.append(f"ok {name}: {card.get('period')} {card.get('vs_target')}")
+        except Exception as e:
+            log.append(f"FAIL {name}: {e} {getattr(e, 'read', lambda: b'')()[:200]!r}")
+        json.dump(out, open(path, "w"), indent=1, ensure_ascii=False)
+    out["updated"] = datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M UTC")
+    out["log"] = log
+    json.dump(out, open(path, "w"), indent=1, ensure_ascii=False)
+    print("\n".join(log))
+
+
+if __name__ == "__main__":
+    main()
