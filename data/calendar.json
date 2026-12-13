@@ -1,11 +1,61 @@
 {
  "note": "Dated catalysts. 'est' items are projections or typical market terms and must be verified against the prospectus.",
  "events": [
-  {"date":"2026-12-17","issuer":"Chartwell Retirement Residences","kind":"Deal closing","text":"C$750M bought deal expected to close","est":false,"source":"https://www.globenewswire.com/news-release/2026/12/10/3419641/0/en/chartwell-retirement-residences-to-acquire-portfolio-of-27-retirement-residences-for-2-55-billion-from-psp-investments-and-announces-750-million-bought-deal-offering-of-trust-units.html"},
-  {"date":"2026-11-25","issuer":"Cadillac Mines","kind":"Lock-up window opens","text":"~120 days after the July IPO, if a 120-day lock-up applies (typical range 120–180 days; verify in prospectus)","est":true,"source":"https://www.ifre.com/equities/2459502/ifr-us-ecm-calendar"},
-  {"date":"2027-01-24","issuer":"Cadillac Mines","kind":"Lock-up window closes","text":"~180 days after the July IPO (upper end of typical range; verify)","est":true,"source":"https://www.ifre.com/equities/2459502/ifr-us-ecm-calendar"},
-  {"date":"2027-01-15","issuer":"Strathcona Resources","kind":"M&A closing","text":"Greenfire acquisition expected to close early 2027; up to ~C$740M cash consideration due","est":true,"source":"https://boereport.com/?p=606847"},
-  {"date":"2027-01-31","issuer":"American Barrick Gold","kind":"IPO pricing window","text":"Barrick targeted completion by end-2026; no price range yet","est":true,"source":"https://investingnews.com/barrick-names-gold-spinoff/"},
-  {"date":"2027-09-30","issuer":"Chartwell Retirement Residences","kind":"M&A closing","text":"Revera portfolio acquisition expected to close Q3 2027; C$1.9B committed debt to be termed out before then","est":true,"source":"https://stockhouse.com/news/press-releases/2026/12/10/chartwell-retirement-residences-to-acquire-portfolio-of-27-retirement-residences"}
+  {
+   "date": "2026-12-17",
+   "issuer": "Chartwell Retirement Residences",
+   "kind": "Deal closing",
+   "text": "C$750M bought deal expected to close",
+   "est": false,
+   "source": "https://www.globenewswire.com/news-release/2026/12/10/3419641/0/en/chartwell-retirement-residences-to-acquire-portfolio-of-27-retirement-residences-for-2-55-billion-from-psp-investments-and-announces-750-million-bought-deal-offering-of-trust-units.html"
+  },
+  {
+   "date": "2026-11-25",
+   "issuer": "Cadillac Mines",
+   "kind": "Lock-up window opens",
+   "text": "~120 days after the July IPO, if a 120-day lock-up applies (typical range 120–180 days; verify in prospectus)",
+   "est": true,
+   "source": "https://www.ifre.com/equities/2459502/ifr-us-ecm-calendar"
+  },
+  {
+   "date": "2027-01-24",
+   "issuer": "Cadillac Mines",
+   "kind": "Lock-up window closes",
+   "text": "~180 days after the July IPO (upper end of typical range; verify)",
+   "est": true,
+   "source": "https://www.ifre.com/equities/2459502/ifr-us-ecm-calendar"
+  },
+  {
+   "date": "2027-01-15",
+   "issuer": "Strathcona Resources",
+   "kind": "M&A closing",
+   "text": "Greenfire acquisition expected to close early 2027; up to ~C$740M cash consideration due",
+   "est": true,
+   "source": "https://boereport.com/?p=606847"
+  },
+  {
+   "date": "2027-01-31",
+   "issuer": "American Barrick Gold",
+   "kind": "IPO pricing window",
+   "text": "Barrick targeted completion by end-2026; no price range yet",
+   "est": true,
+   "source": "https://investingnews.com/barrick-names-gold-spinoff/"
+  },
+  {
+   "date": "2027-09-30",
+   "issuer": "Chartwell Retirement Residences",
+   "kind": "M&A closing",
+   "text": "Revera portfolio acquisition expected to close Q3 2027; C$1.9B committed debt to be termed out before then",
+   "est": true,
+   "source": "https://stockhouse.com/news/press-releases/2026/12/10/chartwell-retirement-residences-to-acquire-portfolio-of-27-retirement-residences"
+  },
+  {
+   "date": "2027-01-10",
+   "issuer": "Fortis",
+   "kind": "ATM expiry",
+   "text": "Existing C$500M ATM program expires with ~C$237M unused; company plans a new base shelf and ATM in early 2027 (per Q3 2026 materials, auto-read; verify)",
+   "est": true,
+   "source": "https://www.sec.gov/Archives/edgar/data/1666175/000166617526000042/a2026q3ex991pressrelease.htm"
+  }
  ]
 }
