@@ -1,0 +1,32 @@
+{
+ "companies": {
+  "Enbridge": {
+   "tsx": "ENB",
+   "us_ticker": "ENB",
+   "cik": "0000895728",
+   "docs_scanned": 0,
+   "events": [],
+   "built": "2026-12-13",
+   "method": "edgar+llm"
+  },
+  "Fortis": {
+   "tsx": "FTS",
+   "us_ticker": "FTS",
+   "cik": "0001666175",
+   "docs_scanned": 0,
+   "events": [],
+   "built": "2026-12-13",
+   "method": "edgar+llm"
+  },
+  "Barrick Mining": {
+   "tsx": "ABX",
+   "us_ticker": "B",
+   "cik": "0000756894",
+   "docs_scanned": 0,
+   "events": [],
+   "built": "2026-12-13",
+   "method": "edgar+llm"
+  }
+ },
+ "updated": "2026-12-13"
+}
