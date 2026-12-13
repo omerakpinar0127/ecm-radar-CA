@@ -1,0 +1,35 @@
+name: Build relationship graph (EDGAR)
+on:
+  workflow_dispatch:
+    inputs:
+      only:
+        description: "Comma-separated company names (blank = all)"
+        required: false
+  push:
+    paths: ["scraper/edgar.py", ".github/workflows/edgar.yml", "data/universe.json"]
+  schedule:
+    - cron: "43 9 * * 1"
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Build graph
+        env:
+          SEC_CONTACT: ${{ secrets.SEC_CONTACT }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          ONLY: ${{ github.event.inputs.only || (github.event_name == 'push' && 'Enbridge,Fortis,Barrick Mining') || '' }}
+        run: python scraper/edgar.py
+      - name: Commit
+        if: always()
+        run: |
+          git config user.name "ecm-radar-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add data/relationships.json data/edgar_log.json || true
+          git diff --cached --quiet || (git commit -m "Update relationship graph" && git pull --rebase && git push)
