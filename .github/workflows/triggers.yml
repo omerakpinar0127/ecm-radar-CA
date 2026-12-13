@@ -1,0 +1,33 @@
+name: Trigger engine
+on:
+  schedule:
+    - cron: "23 11 * * *"
+  workflow_dispatch:
+    inputs:
+      only:
+        description: "Comma-separated company names (blank = all)"
+        required: false
+  push:
+    paths: ["scraper/triggers.py", ".github/workflows/triggers.yml"]
+permissions:
+  contents: write
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Find triggers
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          ONLY: ${{ github.event.inputs.only || (github.event_name == 'push' && 'Keyera,AltaGas,Cameco,GFL Environmental,Celestica,Hydro One,TC Energy,Brookfield Renewable') || '' }}
+        run: python scraper/triggers.py
+      - name: Commit
+        if: always()
+        run: |
+          git config user.name "ecm-radar-bot"; git config user.email "actions@users.noreply.github.com"
+          git add data/prospects_auto.json || true
+          git diff --cached --quiet || (git commit -m "Trigger engine run" && git pull --rebase && git push)
