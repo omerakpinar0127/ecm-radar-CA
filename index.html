@@ -222,7 +222,7 @@ function autoStatus(p){
 
 /* ---------- prospects ---------- */
 let P0=null,LENS="";
-const STRENGTH={"Spin-off / carve-out":4,"Leverage above target":3,"Capex funding need":3,"Strategic review":3,"IPO filed":5,"Live deal":5,"Sponsor sell-down":5,"Sponsor overhang":4,"Strategic holder sell-down":3,"Post-IPO supply":3,"Acquisition funding":3,"IPO readiness":3,"Management statement":2,"Recently raised":1};
+const STRENGTH={"Stated equity program renewal":4,"Spin-off / carve-out":4,"Leverage above target":3,"Capex funding need":3,"Strategic review":3,"IPO filed":5,"Live deal":5,"Sponsor sell-down":5,"Sponsor overhang":4,"Strategic holder sell-down":3,"Post-IPO supply":3,"Acquisition funding":3,"IPO readiness":3,"Management statement":2,"Recently raised":1};
 const strengthOf=p=>p.status==="Live deal"?5:(STRENGTH[p.trigger_type]||2);
 function wallet(p,F){if(!p.size_cad_m)return null;const mid=(p.size_cad_m[0]+p.size_cad_m[1])/2;return mid*(F[p.product]||0.035)}
 function renderProspects(){
@@ -245,7 +245,7 @@ function renderProspects(){
     $("#prospects").innerHTML=head()+`<div class="flt"></div><div class="tbl pros"><div class="colh"><span>Strength</span><span>Issuer / Trigger</span><span>Product · Wallet</span></div>`+
     list.map(({p,r,w,lens})=>{const top=ranked(r).slice(0,8);
       return`<details class="r"><summary><span class="${p.strength>=4?"y":"am"}" style="letter-spacing:-1px">${"■".repeat(p.strength)}<span class="dm">${"□".repeat(5-p.strength)}</span></span>
-      <span class="c-n">${p.auto?`<span class="lens adj">AUTO</span> `:""}${p.signals&&p.signals.length?`<span class="lens def">NEW SIGNAL</span> `:""}${lens?`<span class="lens ${lens.startsWith("DEFEND")?"def":lens=="ADJACENT"?"adj":"ws"}">${lens}</span> `:""}${esc(p.name)}<small>${esc(p.trigger_type)} · <span class="${{"Hot":"y","Live deal":"g","Cooldown":"dm","Stale":"rd"}[p.as.st]||""}">${esc(p.as.st)}</span></small></span>
+      <span class="c-n">${p.auto?`<span class="lens adj">AUTO</span> `:""}${p.signals&&p.signals.length?`<span class="lens def">NEW SIGNAL</span> `:""}${p.verified?`<span class="lens def" title="key facts checked against primary sources">✓</span> `:""}${lens?`<span class="lens ${lens.startsWith("DEFEND")?"def":lens=="ADJACENT"?"adj":"ws"}">${lens}</span> `:""}${esc(p.name)}<small>${esc(p.trigger_type)} · <span class="${{"Hot":"y","Live deal":"g","Cooldown":"dm","Stale":"rd"}[p.as.st]||""}">${esc(p.as.st)}</span></small></span>
       <span class="c-s">${(()=>{const m=mk(p);return m?`<span class="${m.window==="Open"?"g":m.window==="Closed"?"rd":"dm"}" title="market window">${m.window==="Open"?"▲":m.window==="Closed"?"▼":"■"}</span> `:""})()}<span class="am">${esc(p.product.replace("Equity (acquisition funding)","Acq. equity"))}</span><br>${w?"C$"+money(Math.round(w*10)/10):'<span class="dm">—</span>'}</span></summary>
       <div class="body"><dl class="kv">${(()=>{const m=mk(p);if(!m)return"";const last=DEALEV.filter(e=>sameCo(e.issuer,p.name)).sort((a,b)=>b.date.localeCompare(a.date))[0];
         return`<dt>Market window</dt><dd><b class="${m.window==="Open"?"g":m.window==="Closed"?"rd":"am"}">${m.window}</b> <span class="dm">· ${m.pct_off_52w_high}% below 52w high · 3m ${m.ret_3m>0?"+":""}${m.ret_3m}% · 1m ${m.ret_1m>0?"+":""}${m.ret_1m}%${last?` · last raise ${daysAgo(last.date)}d ago`:""} (as of ${esc(m.as_of)})</span></dd>`})()}

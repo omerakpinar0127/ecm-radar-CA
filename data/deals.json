@@ -136,17 +136,17 @@
    "ticker": "TSX: CADY",
    "type": "IPO",
    "sector": "Mining / Gold",
-   "size_cad_m": 346.6,
+   "size_cad_m": 385.0,
    "price": 6.9,
    "status": "Priced",
-   "notes": "50.2M shares (primary + secondary) at a fixed C$6.90; Agnico Eagle investing C$60M in a concurrent private placement; all-secondary greenshoe.",
+   "notes": "Fixed-price IPO at C$6.90, upsized to ~C$385M at pricing (Jul 23); closed Aug 5, 2026 with the over-allotment exercised in full. Selling shareholders sold 36.2M shares for ~C$250M in total; Agnico Eagle invested alongside. 180-day lock-up from closing (to ~Feb 1, 2027). Final total incl. over-allotment to confirm.",
    "leads": [
     "BMO Capital Markets",
     "National Bank Capital Markets",
     "Stifel"
    ],
    "syndicate": [],
-   "source": "https://www.ifre.com/equities/2459502/ifr-us-ecm-calendar"
+   "source": "https://www.cadillacmines.com/news/cadillac-mines-corporation-announces-closing-of-upsized-initial-public-offering-and-exercise-of-over-allotment-option-in-full/"
   },
   {
    "date": "2026-06-09",
@@ -169,15 +169,15 @@
    "source": "https://investors.apotex.com/2026-06-16-APOTEX-HEALTH-CORP-ANNOUNCES-CLOSING-OF-UPSIZED-INITIAL-PUBLIC-OFFERING-AND-EXERCISE-OF-OVER-ALLOTMENT-OPTION-IN-FULL?asPDF=1"
   },
   {
-   "date": "2026-09-18",
+   "date": "2026-09-15",
    "issuer": "Apotex Health (secondary)",
    "ticker": "TSX: APTX",
    "type": "Bought deal secondary",
    "sector": "Healthcare / Pharma",
    "size_cad_m": 850.0,
    "price": 34.0,
-   "status": "Upsized, closed",
-   "notes": "Upsized from C$750M to C$850M on demand; 25M shares at C$34. All proceeds to SK Capital, Sherfam and the CEO. SK Capital went from ~52.4% to ~44.8% on the base deal. Syndicate per public summaries; verify the full bookrunner list.",
+   "status": "Closed",
+   "notes": "Upsized to C$850M: 25M shares at C$34 sold by SK Capital, Sherfam and Allan Oberman; no proceeds to Apotex. RBC, TD and Scotiabank were joint lead bookrunners (RBC named first); BMO and Jefferies joint bookrunners. Verified against the Sep 18 closing release.",
    "leads": [
     "RBC Capital Markets",
     "TD Securities",
@@ -185,8 +185,18 @@
     "BMO Capital Markets",
     "Jefferies"
    ],
-   "syndicate": [],
-   "source": "https://www.cantechletter.com/newswires/apotex-health-corp-announces-upsize-of-bought-deal-secondary-offering-to-850-million/"
+   "syndicate": [
+    "CIBC Capital Markets",
+    "ATB Cormark",
+    "Desjardins",
+    "National Bank Capital Markets",
+    "Raymond James",
+    "Bloom Burton",
+    "Canaccord Genuity",
+    "Stifel",
+    "Paradigm Capital"
+   ],
+   "source": "https://investors.apotex.com/2026-09-18-APOTEX-HEALTH-CORP-ANNOUNCES-CLOSING-OF-UPSIZED-BOUGHT-DEAL-SECONDARY-OFFERING"
   },
   {
    "date": "2026-12-11",
@@ -315,6 +325,43 @@
    ],
    "syndicate": [],
    "source": "https://www.globenewswire.com/news-release/2025/11/03/3179842/0/en/AltaGas-to-Retain-MVP-as-Long-Term-Investment-Announces-400-Million-Bought-Deal-Financing.html"
+  },
+  {
+   "date": "2024-06-20",
+   "issuer": "Chartwell Retirement Residences (2024)",
+   "ticker": "TSX: CSH.UN",
+   "type": "Bought deal",
+   "sector": "Real Estate / Seniors housing",
+   "size_cad_m": 345.0,
+   "price": 12.2,
+   "status": "Closed",
+   "notes": "Announced Jun 20, 2024 at C$300M with the Quebec portfolio acquisitions; upsized and closed Jun 27, 2024 at C$345M (28.29M units incl. over-allotment). Led by TD Securities, Scotiabank and RBC, in that order.",
+   "leads": [
+    "TD Securities",
+    "Scotiabank",
+    "RBC Capital Markets"
+   ],
+   "syndicate": [],
+   "source": "https://www.globenewswire.com/news-release/2024/06/27/2905208/0/en/chartwell-announces-closing-of-345-million-trust-unit-offering.html"
+  },
+  {
+   "date": "2024-12-09",
+   "issuer": "Fortis (ATM program)",
+   "ticker": "TSX/NYSE: FTS",
+   "type": "ATM program",
+   "sector": "Utilities",
+   "size_cad_m": null,
+   "price": null,
+   "status": "Active until Jan 10, 2027",
+   "notes": "C$500M at-the-market program renewed under the Dec 2024 base shelf. Agents: CIBC, RBC, Scotiabank and TD (Canada and US affiliates). C$263M gross raised in Q3 2026 (3.4M shares at C$77.17); C$237M unused at Sep 30, 2026. Program size not counted in C$ totals.",
+   "leads": [
+    "CIBC Capital Markets",
+    "RBC Capital Markets",
+    "Scotiabank",
+    "TD Securities"
+   ],
+   "syndicate": [],
+   "source": "https://www.globenewswire.com/search/keyword/Fortis%20at-the-market"
   }
  ]
 }

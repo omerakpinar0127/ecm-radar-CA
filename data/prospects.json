@@ -23,14 +23,15 @@
     500,
     850
    ],
-   "timing": "Q1–Q2 2027 (pattern-based estimate)",
+   "timing": "Earliest ~early Feb 2027: SK Capital and Sherfam reportedly agreed a 60-day lock-up on the Dec 11 close (block sellers 30 days); confirm in the Dec 8 prospectus supplement",
    "angle": "Sponsor has gone roughly every three months at rising prices; 38.6% stake left is a multi-year supply of blocks.",
    "sources": [
     "https://dealroom.co/news/179716-apotex-shareholders-sell-364m-in-latest-post-ipo-block-sale/",
     "https://www.cantechletter.com/newswires/apotex-health-corp-announces-approximately-653-million-bought-deal-secondary-offering-and-concurrent-block-trade/"
    ],
    "relationships": [],
-   "as_of": "2026-12-13"
+   "as_of": "2026-12-13",
+   "verified": true
   },
   {
    "name": "Chartwell Retirement Residences",
@@ -84,33 +85,10 @@
      "date": "2025-11-06",
      "note": "C$500M ATM; agents' affiliates are also Chartwell lenders",
      "source": "https://www.canadianlawyermag.com/cl-plus/deals/3623"
-    },
-    {
-     "bank": "TD",
-     "role": "Lead-left bookrunner",
-     "event": "Equity offering",
-     "date": "2024-07-01",
-     "note": "C$300M bought deal (2024), led by TD, Scotiabank, RBC",
-     "source": "https://www.thecanadianpressnews.ca/globenewswire_press_releases/chartwell-retirement-residences-announces-acquisition-of-ownership-interests-in-10-modern-residences-comprising-3-233/article_4257010e-8128-59dd-8f4d-9296547a9651.html"
-    },
-    {
-     "bank": "Scotiabank",
-     "role": "Joint bookrunner",
-     "event": "Equity offering",
-     "date": "2024-07-01",
-     "note": "C$300M bought deal (2024)",
-     "source": "https://www.thecanadianpressnews.ca/globenewswire_press_releases/chartwell-retirement-residences-announces-acquisition-of-ownership-interests-in-10-modern-residences-comprising-3-233/article_4257010e-8128-59dd-8f4d-9296547a9651.html"
-    },
-    {
-     "bank": "RBC",
-     "role": "Joint bookrunner",
-     "event": "Equity offering",
-     "date": "2024-07-01",
-     "note": "C$300M bought deal (2024)",
-     "source": "https://www.thecanadianpressnews.ca/globenewswire_press_releases/chartwell-retirement-residences-announces-acquisition-of-ownership-interests-in-10-modern-residences-comprising-3-233/article_4257010e-8128-59dd-8f4d-9296547a9651.html"
     }
    ],
-   "as_of": "2026-12-13"
+   "as_of": "2026-12-13",
+   "verified": true
   },
   {
    "name": "Rockpoint Gas Storage",
@@ -119,20 +97,22 @@
    "owner": "Brookfield: all 79.8M Class B shares, ~60% of votes",
    "status": "Watch",
    "trigger_type": "Sponsor overhang",
-   "trigger": "Brookfield sold all its Class A shares in a C$459M bought deal secondary (Feb 2026, C$28) but still owns every Class B share and ~60% of votes.",
+   "trigger": "Brookfield sold all its Class A shares in a C$459M bought deal secondary (Feb 2026, C$28) and still owns all 79.8M Class B shares (~60% of votes). Under the Oct 7, 2025 exchange agreement, Class B shares exchange 1:1 into TSX-listed Class A, so the stake is sellable.",
    "product": "Secondary",
    "size_cad_m": [
     400,
     500
    ],
-   "timing": "2027, if Brookfield exchanges and sells Class B (structure to confirm)",
+   "timing": "2027; any sale needs a Class B exchange first",
    "angle": "Same playbook as the Feb deal: float expansion via sponsor sell-down. Size likely similar to February.",
    "sources": [
     "https://www.torys.com/work/2026/02/b54e1c25-9f29-4ba7-a740-15a159bf999b",
-    "https://boereport.com/2026/02/17/rockpoint-gas-storage-inc-announces-c427-million-secondary-bought-deal-offering/amp/"
+    "https://boereport.com/2026/02/17/rockpoint-gas-storage-inc-announces-c427-million-secondary-bought-deal-offering/amp/",
+    "https://boereport.com/2026/03/25/rockpoint-gas-storage-inc-receives-tsx-approval-for-normal-course-issuer-bid/"
    ],
    "relationships": [],
-   "as_of": "2026-12-13"
+   "as_of": "2026-12-13",
+   "verified": true
   },
   {
    "name": "Strathcona Resources",
@@ -145,7 +125,7 @@
    "product": "Equity (acquisition funding)",
    "size_cad_m": null,
    "timing": "Around closing, early 2027",
-   "angle": "Cash needed for non-WEF holders who elect cash, plus a controlled float (WEF ~57%) that could expand via secondary later.",
+   "angle": "Cash needed for non-WEF holders who elect cash, plus a controlled float (WEF ~57%) that could expand via secondary later. Advisers: Jefferies (special committee) and J.P. Morgan for Strathcona; CIBC and RBC on the Greenfire side.",
    "sources": [
     "https://boereport.com/?p=606847",
     "https://www.worldoil.com/news/2026/11/9/strathcona-to-acquire-greenfire-in-2-1-billion-oil-sands-deal/",
@@ -153,28 +133,20 @@
    ],
    "relationships": [
     {
-     "bank": "ATB",
+     "bank": "Jefferies",
      "role": "Financial advisor",
      "event": "M&A advisory",
-     "date": "2022-01-01",
-     "note": "Adviser on the Caltex acquisition (date approximate)",
-     "source": "https://hartenergy.com/new-financings/strathcona-resources-ltd-199854"
+     "date": "2026-11-23",
+     "note": "Adviser to Strathcona's special committee and formal valuator (Greenfire deal)",
+     "source": "https://www.sec.gov/Archives/edgar/data/1966287/000121390026123393/ea031294901ex99-a2i.htm"
     },
     {
-     "bank": "BMO",
+     "bank": "J.P. Morgan",
      "role": "Financial advisor",
      "event": "M&A advisory",
-     "date": "2022-01-01",
-     "note": "Adviser on the Caltex acquisition (date approximate)",
-     "source": "https://hartenergy.com/new-financings/strathcona-resources-ltd-199854"
-    },
-    {
-     "bank": "CIBC",
-     "role": "Financial advisor",
-     "event": "M&A advisory",
-     "date": "2022-01-01",
-     "note": "Adviser on the Caltex acquisition (date approximate)",
-     "source": "https://hartenergy.com/new-financings/strathcona-resources-ltd-199854"
+     "date": "2026-11-23",
+     "note": "Financial adviser to Strathcona (Greenfire deal)",
+     "source": "https://www.sec.gov/Archives/edgar/data/1966287/000121390026123393/ea031294901ex99-a2i.htm"
     }
    ],
    "as_of": "2026-12-13"
@@ -240,16 +212,17 @@
    "owner": "IPO selling shareholders; Agnico Eagle (C$60M concurrent PP)",
    "status": "Watch",
    "trigger_type": "Post-IPO supply",
-   "trigger": "C$346.6M IPO in July 2026 (primary + secondary). Selling shareholders remain; developer with capex ahead.",
+   "trigger": "C$385M upsized IPO closed Aug 5, 2026; selling shareholders sold ~C$250M and still hold stock. 180-day lock-up from closing runs to ~Feb 1, 2027.",
    "product": "Secondary",
    "size_cad_m": [
     100,
     250
    ],
-   "timing": "After lock-up (typically 120–180 days; verify in prospectus)",
+   "timing": "After ~Feb 1, 2027 (180-day lock-up from the Aug 5 close); window currently closed (stock well off its high)",
    "angle": "Two levers: remaining selling shareholders after lock-up, and primary equity for development.",
    "sources": [
-    "https://www.ifre.com/equities/2459502/ifr-us-ecm-calendar"
+    "https://www.cadillacmines.com/news/cadillac-mines-corporation-announces-closing-of-upsized-initial-public-offering-and-exercise-of-over-allotment-option-in-full/",
+    "https://www.agnicoeagle.com/English/news-and-media/news-releases/news-details/2026/AGNICO-EAGLE-ANNOUNCES-INVESTMENT-IN-CADILLAC-MINES-CORPORATION/default.aspx"
    ],
    "relationships": [],
    "as_of": "2026-12-13"
@@ -365,6 +338,28 @@
    ],
    "relationships": [],
    "as_of": "2026-12-13"
+  },
+  {
+   "name": "Fortis",
+   "tsx": "FTS",
+   "sector": "Utilities",
+   "owner": "Widely held",
+   "status": "Hot",
+   "trigger_type": "Stated equity program renewal",
+   "trigger": "New 2027–2031 capital plan of C$32.2B (+C$3.4B). The current C$500M ATM expires Jan 10, 2027 with C$237M unused at Sep 30; Fortis says it will file a new base shelf and re-establish the ATM in early 2027. Common equity is to come mainly from the DRIP; Q3 also saw US$1.0B of junior subordinated notes (50% equity credit).",
+   "product": "ATM program",
+   "size_cad_m": [
+    400,
+    600
+   ],
+   "timing": "Early 2027: new base shelf and ATM",
+   "angle": "Renewal of a C$500M-type ATM run by CIBC, RBC, Scotiabank and TD; the incumbents defend their agent seats, others pitch to join the new program or a hybrid alternative.",
+   "sources": [
+    "https://www.sec.gov/Archives/edgar/data/1666175/000166617526000042/a2026q3ex991pressrelease.htm"
+   ],
+   "as_of": "2026-12-13",
+   "verified": true,
+   "relationships": []
   }
  ]
 }

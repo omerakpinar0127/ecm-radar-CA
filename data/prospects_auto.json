@@ -241,7 +241,9 @@
    "auto": true,
    "verified": false,
    "first_seen": "2026-12-13",
-   "last_seen": "2026-12-13"
+   "last_seen": "2026-12-13",
+   "rejected": true,
+   "reject_reason": "Promoted to verified manual prospect"
   },
   {
    "name": "Emera",
