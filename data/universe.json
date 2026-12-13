@@ -1582,6 +1582,15 @@
    "us_ticker": "BITF",
    "sector": "Technology / Digital infrastructure",
    "tier": "composite"
+  },
+  {
+   "name": "Aquitaine Metals",
+   "tsx": null,
+   "us_ticker": null,
+   "sector": "",
+   "tier": "auto",
+   "auto_added": "2026-12-13",
+   "why": "IPO C$100M on 2026-12-11"
   }
  ]
 }
