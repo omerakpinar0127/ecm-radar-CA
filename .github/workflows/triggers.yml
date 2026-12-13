@@ -23,7 +23,7 @@ jobs:
       - name: Find triggers
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
-          ONLY: ${{ github.event.inputs.only || (github.event_name == 'push' && 'Keyera,AltaGas,Cameco,GFL Environmental,Celestica,Hydro One,TC Energy,Brookfield Renewable') || '' }}
+          ONLY: ${{ github.event.inputs.only || '' }}
         run: python scraper/triggers.py
       - name: Commit
         if: always()

@@ -16,9 +16,10 @@ KEY = os.environ.get("ANTHROPIC_API_KEY")
 MODEL = os.environ.get("ECM_MODEL", "claude-haiku-5-5")
 START = "2023-01-01"
 QUERIES = ['"bought deal"', '"joint bookrunners"', '"underwriting agreement"', '"at-the-market"',
-           '"administrative agent"', '"lead arrangers"']
+           '"administrative agent"', '"lead arrangers"', '"syndicate of underwriters"', '"equity distribution agreement"',
+           '"prospectus supplement"', '"joint book-running managers"']
 FORMS = "6-K,F-10,F-10/A,SUPPL,40-F,F-3,424B5,8-K,10-K"
-MAX_DOCS = 25
+MAX_DOCS = 30
 BANK_HINT = re.compile(r"underwrit|bookrunner|agent|arranger|lender|dealer|advis|syndicate", re.I)
 
 _last = [0.0]
@@ -139,7 +140,7 @@ def main():
                     ev = json.loads(line)
                 except Exception:
                     continue
-                if ev.get("banks"):
+                if ev.get("banks") and (ev.get("date") or "9999") >= START:
                     ev["source"] = urls.get(ev.get("n"), "")
                     ev.pop("n", None)
                     events.append(ev)
