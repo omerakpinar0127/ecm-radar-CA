@@ -1,14 +1,14 @@
 name: Trigger engine
 on:
   schedule:
-    - cron: "23 11 * * *"
+    - cron: "23 11 */3 * *"
   workflow_dispatch:
     inputs:
       only:
         description: "Comma-separated company names (blank = all)"
         required: false
   push:
-    paths: ["scraper/triggers.py", ".github/workflows/triggers.yml"]
+    paths: ["scraper/triggers.py"]
 permissions:
   contents: write
 jobs:
