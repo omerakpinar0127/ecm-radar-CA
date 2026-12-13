@@ -162,12 +162,19 @@ def main():
             else:
                 if co.get("private") and not co.get("tsx"):
                     continue
+                prev = out["companies"].get(name, {})
+                if prev.get("read") and (datetime.now(timezone.utc) - datetime.fromisoformat(prev["read"]).replace(tzinfo=timezone.utc)).days < 7:
+                    continue
                 card = claude(f"Find the most recent quarterly results release and MD&A of {name} (TSX: {co.get('tsx')}), "
                               f"ideally on the company's investor-relations site or a newswire. Read the financing sections "
                               f"(leverage, capital plan, liquidity, maturities, funding). Then:\n{SCHEMA}", search=True)
                 card["method"] = "web"
             card["read"] = today
             out["companies"][name] = card
+            t = card.get("trigger") or {}
+            if t and (t.get("confidence") == "low" or re.search(r"\bno (clear )?(equity )?(funding )?gap\b", card.get("assessment", ""), re.I)):
+                card["watchlist"] = True
+                card["trigger"] = None
             if card.get("trigger"):
                 merge_trigger(name, co, card, today)
                 log.append(f"TRIGGER {name}: {card['trigger'].get('trigger_type')} ({card['trigger'].get('confidence')})")

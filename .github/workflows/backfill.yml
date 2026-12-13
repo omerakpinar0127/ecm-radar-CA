@@ -1,0 +1,30 @@
+name: TSX history backfill
+on:
+  workflow_dispatch:
+    inputs:
+      only:
+        description: "Comma-separated company names (blank = all not yet done)"
+        required: false
+  push:
+    paths: ["scraper/backfill.py", ".github/workflows/backfill.yml"]
+permissions:
+  contents: write
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python scraper/backfill.py
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          ONLY: ${{ github.event.inputs.only || '' }}
+      - name: Commit
+        if: always()
+        run: |
+          git config user.name "ecm-radar-bot"; git config user.email "actions@users.noreply.github.com"
+          git add data/relationships_backfill.json || true
+          git diff --cached --quiet || (git commit -m "TSX backfill run" && git pull --rebase -X theirs && git push)
