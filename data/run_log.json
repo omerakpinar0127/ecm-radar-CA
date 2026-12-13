@@ -1,8 +1,8 @@
 {
- "run": "2026-12-13 17:57 UTC",
+ "run": "2026-12-13 17:59 UTC",
  "new": 20,
  "errors": [
-  "LLM classify failed: 'text' b''"
+  "LLM classify failed: Expecting ',' delimiter: line 19 column 121 (char 3904) b''"
  ],
  "llm": true,
  "llm_labelled": 0,
