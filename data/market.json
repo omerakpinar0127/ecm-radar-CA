@@ -1,0 +1,500 @@
+{
+ "updated": "2026-12-13 19:50 UTC",
+ "source": "Yahoo Finance chart data (unofficial); derived metrics only",
+ "rule": "Open: within 10% of 52w high and 3m return >= 0. Closed: >25% below high or 3m return < -15%. Else Neutral.",
+ "companies": {
+  "Enbridge": {
+   "symbol": "ENB.TO",
+   "currency": "CAD",
+   "as_of": "2026-12-11",
+   "pct_off_52w_high": 16.2,
+   "pct_above_52w_low": 7.2,
+   "ret_1m": -1.5,
+   "ret_3m": 1.5,
+   "window": "Neutral"
+  },
+  "TC Energy": {
+   "symbol": "TRP.TO",
+   "currency": "CAD",
+   "as_of": "2026-12-11",
+   "pct_off_52w_high": 7.5,
+   "pct_above_52w_low": 25.2,
+   "ret_1m": 0.6,
+   "ret_3m": 9.3,
+   "window": "Open"
+  },
+  "Pembina Pipeline": {
+   "symbol": "PPL.TO",
+   "currency": "CAD",
+   "as_of": "2026-12-11",
+   "pct_off_52w_high": 4.3,
+   "pct_above_52w_low": 41.5,
+   "ret_1m": 0.7,
+   "ret_3m": 8.0,
+   "window": "Open"
+  },
+  "South Bow": {
+   "symbol": "SOBO.TO",
+   "currency": "CAD",
+   "as_of": "2026-12-11",
+   "pct_off_52w_high": 10.1,
+   "pct_above_52w_low": 35.3,
+   "ret_1m": 4.0,
+   "ret_3m": -1.9,
+   "window": "Neutral"
+  },
+  "Keyera": {
+   "symbol": "KEY.TO",
+   "currency": "CAD",
+   "as_of": "2026-12-11",
+   "pct_off_52w_high": 10.5,
+   "pct_above_52w_low": 30.7,
+   "ret_1m": 4.1,
+   "ret_3m": -0.4,
+   "window": "Neutral"
+  },
+  "AltaGas": {
+   "symbol": "ALA.TO",
+   "currency": "CAD",
+   "as_of": "2026-12-11",
+   "pct_off_52w_high": 2.2,
+   "pct_above_52w_low": 42.6,
+   "ret_1m": 3.3,
+   "ret_3m": 11.0,
+   "window": "Open"
+  },
+  "Cenovus Energy": {
+   "symbol": "CVE.TO",
+   "currency": "CAD",
+   "as_of": "2026-12-11",
+   "pct_off_52w_high": 21.9,
+   "pct_above_52w_low": 68.0,
+   "ret_1m": -9.0,
+   "ret_3m": -19.7,
+   "window": "Closed"
+  },
+  "Tourmaline Oil": {
+   "symbol": "TOU.TO",
+   "currency": "CAD",
+   "as_of": "2026-12-11",
+   "pct_off_52w_high": 12.0,
+   "pct_above_52w_low": 4.7,
+   "ret_1m": -5.5,
+   "ret_3m": -0.3,
+   "window": "Neutral"
+  },
+  "Topaz Energy": {
+   "symbol": "TPZ.TO",
+   "currency": "CAD",
+   "as_of": "2026-12-11",
+   "pct_off_52w_high": 15.1,
+   "pct_above_52w_low": 9.0,
+   "ret_1m": -1.9,
+   "ret_3m": -7.6,
+   "window": "Neutral"
+  },
+  "Fortis": {
+   "symbol": "FTS.TO",
+   "currency": "CAD",
+   "as_of": "2026-12-11",
+   "pct_off_52w_high": 1.5,
+   "pct_above_52w_low": 22.3,
+   "ret_1m": 0.5,
+   "ret_3m": 12.4,
+   "window": "Open"
+  },
+  "Emera": {
+   "symbol": "EMA.TO",
+   "currency": "CAD",
+   "as_of": "2026-12-11",
+   "pct_off_52w_high": 4.1,
+   "pct_above_52w_low": 14.4,
+   "ret_1m": 2.9,
+   "ret_3m": 9.0,
+   "window": "Open"
+  },
+  "Hydro One": {
+   "symbol": "H.TO",
+   "currency": "CAD",
+   "as_of": "2026-12-11",
+   "pct_off_52w_high": 3.0,
+   "pct_above_52w_low": 15.3,
+   "ret_1m": 2.3,
+   "ret_3m": 14.5,
+   "window": "Open"
+  },
+  "Capital Power": {
+   "symbol": "CPX.TO",
+   "currency": "CAD",
+   "as_of": "2026-12-11",
+   "pct_off_52w_high": 0.3,
+   "pct_above_52w_low": 45.5,
+   "ret_1m": 26.3,
+   "ret_3m": 35.8,
+   "window": "Open"
+  },
+  "Northland Power": {
+   "symbol": "NPI.TO",
+   "currency": "CAD",
+   "as_of": "2026-12-11",
+   "pct_off_52w_high": 2.4,
+   "pct_above_52w_low": 48.5,
+   "ret_1m": 10.4,
+   "ret_3m": 20.9,
+   "window": "Open"
+  },
+  "TransAlta": {
+   "symbol": "TA.TO",
+   "currency": "CAD",
+   "as_of": "2026-12-11",
+   "pct_off_52w_high": 4.3,
+   "pct_above_52w_low": 26.9,
+   "ret_1m": 6.5,
+   "ret_3m": 21.5,
+   "window": "Open"
+  },
+  "Brookfield Renewable": {
+   "symbol": "BEP-UN.TO",
+   "currency": "CAD",
+   "as_of": "2026-12-11",
+   "pct_off_52w_high": 6.4,
+   "pct_above_52w_low": 31.2,
+   "ret_1m": 11.3,
+   "ret_3m": 14.6,
+   "window": "Open"
+  },
+  "Brookfield Infrastructure": {
+   "symbol": "BIP-UN.TO",
+   "currency": "CAD",
+   "as_of": "2026-11-30",
+   "pct_off_52w_high": 0.0,
+   "pct_above_52w_low": 44.4,
+   "ret_1m": 34.5,
+   "ret_3m": 33.9,
+   "window": "Open"
+  },
+  "Barrick Mining": {
+   "symbol": "ABX.TO",
+   "currency": "CAD",
+   "as_of": "2026-12-11",
+   "pct_off_52w_high": 29.5,
+   "pct_above_52w_low": 12.0,
+   "ret_1m": -9.0,
+   "ret_3m": -16.3,
+   "window": "Closed"
+  },
+  "Agnico Eagle": {
+   "symbol": "AEM.TO",
+   "currency": "CAD",
+   "as_of": "2026-12-11",
+   "pct_off_52w_high": 27.5,
+   "pct_above_52w_low": 30.4,
+   "ret_1m": -5.7,
+   "ret_3m": -10.2,
+   "window": "Closed"
+  },
+  "Kinross Gold": {
+   "symbol": "K.TO",
+   "currency": "CAD",
+   "as_of": "2026-12-11",
+   "pct_off_52w_high": 46.9,
+   "pct_above_52w_low": 11.0,
+   "ret_1m": -9.8,
+   "ret_3m": -31.8,
+   "window": "Closed"
+  },
+  "Teck Resources": {
+   "symbol": "TECK-B.TO",
+   "currency": "CAD",
+   "as_of": "2026-12-11",
+   "pct_off_52w_high": 21.8,
+   "pct_above_52w_low": 30.9,
+   "ret_1m": -14.4,
+   "ret_3m": -15.7,
+   "window": "Closed"
+  },
+  "Hudbay Minerals": {
+   "symbol": "HBM.TO",
+   "currency": "CAD",
+   "as_of": "2026-12-11",
+   "pct_off_52w_high": 39.0,
+   "pct_above_52w_low": 15.9,
+   "ret_1m": -14.0,
+   "ret_3m": -26.8,
+   "window": "Closed"
+  },
+  "Cameco": {
+   "symbol": "CCO.TO",
+   "currency": "CAD",
+   "as_of": "2026-12-11",
+   "pct_off_52w_high": 49.7,
+   "pct_above_52w_low": 9.9,
+   "ret_1m": -13.7,
+   "ret_3m": -31.8,
+   "window": "Closed"
+  },
+  "NexGen Energy": {
+   "symbol": "NXE.TO",
+   "currency": "CAD",
+   "as_of": "2026-12-11",
+   "pct_off_52w_high": 45.5,
+   "pct_above_52w_low": 11.6,
+   "ret_1m": -13.6,
+   "ret_3m": -24.7,
+   "window": "Closed"
+  },
+  "Denison Mines": {
+   "symbol": "DML.TO",
+   "currency": "CAD",
+   "as_of": "2026-12-11",
+   "pct_off_52w_high": 55.3,
+   "pct_above_52w_low": 10.8,
+   "ret_1m": -14.7,
+   "ret_3m": -36.3,
+   "window": "Closed"
+  },
+  "Equinox Gold": {
+   "symbol": "EQX.TO",
+   "currency": "CAD",
+   "as_of": "2026-12-11",
+   "pct_off_52w_high": 46.7,
+   "pct_above_52w_low": 13.6,
+   "ret_1m": -11.4,
+   "ret_3m": -20.5,
+   "window": "Closed"
+  },
+  "Wheaton Precious Metals": {
+   "symbol": "WPM.TO",
+   "currency": "CAD",
+   "as_of": "2026-12-11",
+   "pct_off_52w_high": 15.3,
+   "pct_above_52w_low": 32.0,
+   "ret_1m": -0.6,
+   "ret_3m": -10.2,
+   "window": "Neutral"
+  },
+  "Generation Mining": {
+   "symbol": "GENM.TO",
+   "currency": "CAD",
+   "as_of": "2026-12-11",
+   "pct_off_52w_high": 57.1,
+   "pct_above_52w_low": 16.4,
+   "ret_1m": -15.2,
+   "ret_3m": -45.1,
+   "window": "Closed"
+  },
+  "Cadillac Mines": {
+   "symbol": "CADY.TO",
+   "currency": "CAD",
+   "as_of": "2026-12-11",
+   "pct_off_52w_high": 55.0,
+   "pct_above_52w_low": 26.1,
+   "ret_1m": 1.2,
+   "ret_3m": -46.1,
+   "window": "Closed"
+  },
+  "GFL Environmental": {
+   "symbol": "GFL.TO",
+   "currency": "CAD",
+   "as_of": "2026-12-11",
+   "pct_off_52w_high": 9.5,
+   "pct_above_52w_low": 27.9,
+   "ret_1m": -4.1,
+   "ret_3m": -0.3,
+   "window": "Neutral"
+  },
+  "Bird Construction": {
+   "symbol": "BDT.TO",
+   "currency": "CAD",
+   "as_of": "2026-12-11",
+   "pct_off_52w_high": 9.1,
+   "pct_above_52w_low": 176.5,
+   "ret_1m": 1.0,
+   "ret_3m": 7.9,
+   "window": "Open"
+  },
+  "ATS Corporation": {
+   "symbol": "ATS.TO",
+   "currency": "CAD",
+   "as_of": "2026-12-11",
+   "pct_off_52w_high": 48.6,
+   "pct_above_52w_low": 6.6,
+   "ret_1m": 0.2,
+   "ret_3m": -5.1,
+   "window": "Closed"
+  },
+  "Stantec": {
+   "symbol": "STN.TO",
+   "currency": "CAD",
+   "as_of": "2026-12-11",
+   "pct_off_52w_high": 8.0,
+   "pct_above_52w_low": 37.2,
+   "ret_1m": 19.8,
+   "ret_3m": 33.4,
+   "window": "Open"
+  },
+  "RB Global": {
+   "symbol": "RBA.TO",
+   "currency": "CAD",
+   "as_of": "2026-12-11",
+   "pct_off_52w_high": 19.3,
+   "pct_above_52w_low": 19.6,
+   "ret_1m": -2.1,
+   "ret_3m": 15.0,
+   "window": "Neutral"
+  },
+  "Celestica": {
+   "symbol": "CLS.TO",
+   "currency": "CAD",
+   "as_of": "2026-12-11",
+   "pct_off_52w_high": 55.4,
+   "pct_above_52w_low": 8.1,
+   "ret_1m": -15.8,
+   "ret_3m": -39.4,
+   "window": "Closed"
+  },
+  "Lightspeed Commerce": {
+   "symbol": "LSPD.TO",
+   "currency": "CAD",
+   "as_of": "2026-12-11",
+   "pct_off_52w_high": 20.1,
+   "pct_above_52w_low": 18.0,
+   "ret_1m": -6.7,
+   "ret_3m": -1.4,
+   "window": "Neutral"
+  },
+  "Docebo": {
+   "symbol": "DCBO.TO",
+   "currency": "CAD",
+   "as_of": "2026-12-11",
+   "pct_off_52w_high": 4.4,
+   "pct_above_52w_low": 142.1,
+   "ret_1m": 5.0,
+   "ret_3m": 45.9,
+   "window": "Open"
+  },
+  "Open Text": {
+   "symbol": "OTEX.TO",
+   "currency": "CAD",
+   "as_of": "2026-12-11",
+   "pct_off_52w_high": 35.2,
+   "pct_above_52w_low": 6.5,
+   "ret_1m": -15.2,
+   "ret_3m": -5.7,
+   "window": "Closed"
+  },
+  "Bausch Health": {
+   "symbol": "BHC.TO",
+   "currency": "CAD",
+   "as_of": "2026-12-11",
+   "pct_off_52w_high": 6.5,
+   "pct_above_52w_low": 97.1,
+   "ret_1m": 3.4,
+   "ret_3m": 52.1,
+   "window": "Open"
+  },
+  "Apotex Health": {
+   "symbol": "APTX.TO",
+   "currency": "CAD",
+   "as_of": "2026-12-11",
+   "pct_off_52w_high": 5.1,
+   "pct_above_52w_low": 46.6,
+   "ret_1m": 9.9,
+   "ret_3m": 11.3,
+   "window": "Open"
+  },
+  "Canada Goose": {
+   "symbol": "GOOS.TO",
+   "currency": "CAD",
+   "as_of": "2026-12-11",
+   "pct_off_52w_high": 46.3,
+   "pct_above_52w_low": 2.7,
+   "ret_1m": -13.3,
+   "ret_3m": -3.7,
+   "window": "Closed"
+  },
+  "Restaurant Brands International": {
+   "symbol": "QSR.TO",
+   "currency": "CAD",
+   "as_of": "2026-12-11",
+   "pct_off_52w_high": 0.1,
+   "pct_above_52w_low": 27.4,
+   "ret_1m": 5.0,
+   "ret_3m": 7.5,
+   "window": "Open"
+  },
+  "Groupe Dynamite": {
+   "symbol": "GRGD.TO",
+   "currency": "CAD",
+   "as_of": "2026-12-11",
+   "pct_off_52w_high": 29.4,
+   "pct_above_52w_low": 50.4,
+   "ret_1m": 9.3,
+   "ret_3m": 25.0,
+   "window": "Closed"
+  },
+  "Element Fleet Management": {
+   "symbol": "EFN.TO",
+   "currency": "CAD",
+   "as_of": "2026-12-11",
+   "pct_off_52w_high": 41.8,
+   "pct_above_52w_low": 10.1,
+   "ret_1m": 9.0,
+   "ret_3m": -13.7,
+   "window": "Closed"
+  },
+  "Definity Financial": {
+   "symbol": "DFY.TO",
+   "currency": "CAD",
+   "as_of": "2026-12-11",
+   "pct_off_52w_high": 13.7,
+   "pct_above_52w_low": 13.4,
+   "ret_1m": -5.9,
+   "ret_3m": 0.3,
+   "window": "Neutral"
+  },
+  "Granite REIT": {
+   "symbol": "GRT-UN.TO",
+   "currency": "CAD",
+   "as_of": "2026-12-11",
+   "pct_off_52w_high": 11.4,
+   "pct_above_52w_low": 13.9,
+   "ret_1m": 2.8,
+   "ret_3m": 3.6,
+   "window": "Neutral"
+  },
+  "Chartwell Retirement Residences": {
+   "symbol": "CSH-UN.TO",
+   "currency": "CAD",
+   "as_of": "2026-12-11",
+   "pct_off_52w_high": 8.4,
+   "pct_above_52w_low": 10.1,
+   "ret_1m": 1.0,
+   "ret_3m": 5.9,
+   "window": "Open"
+  },
+  "Rockpoint Gas Storage": {
+   "symbol": "RGSI.TO",
+   "currency": "CAD",
+   "as_of": "2026-12-11",
+   "pct_off_52w_high": 20.1,
+   "pct_above_52w_low": 9.0,
+   "ret_1m": -1.5,
+   "ret_3m": 4.2,
+   "window": "Neutral"
+  },
+  "Strathcona Resources": {
+   "symbol": "SCR.TO",
+   "currency": "CAD",
+   "as_of": "2026-12-11",
+   "pct_off_52w_high": 37.2,
+   "pct_above_52w_low": 24.4,
+   "ret_1m": -13.9,
+   "ret_3m": -27.0,
+   "window": "Closed"
+  }
+ },
+ "log": [
+  "Elevate Service Group (SERV.TO): HTTP Error 404: Not Found"
+ ]
+}
