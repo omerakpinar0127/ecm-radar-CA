@@ -144,6 +144,10 @@ def main():
                     ev["source"] = urls.get(ev.get("n"), "")
                     ev.pop("n", None)
                     events.append(ev)
+        prev = out["companies"].get(co["name"], {}).get("events", [])
+        k = lambda e: (e.get("date"), e.get("event"), tuple(sorted(b.get("bank", "") for b in e.get("banks", []))))
+        seen_k = {k(e) for e in events}
+        events += [e for e in prev if (e.get("date") or "9999") >= START and k(e) not in seen_k]
         out["companies"][co["name"]] = {"tsx": co["tsx"], "us_ticker": co["us_ticker"], "cik": cik,
                                         "docs_scanned": len(docs), "events": events,
                                         "built": date.today().isoformat(), "method": "edgar+llm"}
