@@ -140,10 +140,10 @@
    "ticker": "TSX: APTX",
    "type": "IPO",
    "sector": "Healthcare / Pharma",
-   "size_cad_m": 1300.0,
+   "size_cad_m": 1495.0,
    "price": 24.0,
-   "status": "Priced",
-   "notes": "Largest TSX IPO since Definity (Nov 2021). Upsized, priced at the top of C$20–24, pricing accelerated a day; +12.5% on day one. SK Capital sold alongside treasury shares.",
+   "status": "Closed",
+   "notes": "Largest TSX IPO since Definity (Nov 2021). Priced at the top of the C$20–24 range after an upsize; +12.5% on day one. Closed with greenshoe exercised in full: C$850M treasury + ~C$645M secondary from SK Capital and others. SK Capital held ~75.3% before closing.",
    "leads": [
     "RBC Capital Markets",
     "TD Securities",
@@ -152,7 +152,41 @@
     "Jefferies"
    ],
    "syndicate": [],
-   "source": "https://www.ifre.com/equities/2441994/apotex-c1.3bn-debut-is-largest-tsx-ipo-in-five-years"
+   "source": "https://investors.apotex.com/2026-06-16-APOTEX-HEALTH-CORP-ANNOUNCES-CLOSING-OF-UPSIZED-INITIAL-PUBLIC-OFFERING-AND-EXERCISE-OF-OVER-ALLOTMENT-OPTION-IN-FULL?asPDF=1"
+  },
+  {
+   "date": "2026-09-18",
+   "issuer": "Apotex Health (secondary)",
+   "ticker": "TSX: APTX",
+   "type": "Bought deal secondary",
+   "sector": "Healthcare / Pharma",
+   "size_cad_m": 850.0,
+   "price": 34.0,
+   "status": "Upsized, closed",
+   "notes": "Upsized from C$750M to C$850M on demand; 25M shares at C$34. All proceeds to SK Capital, Sherfam and the CEO. SK Capital went from ~52.4% to ~44.8% on the base deal. Syndicate per public summaries; verify the full bookrunner list.",
+   "leads": [
+    "RBC Capital Markets",
+    "TD Securities",
+    "Scotiabank",
+    "BMO Capital Markets",
+    "Jefferies"
+   ],
+   "syndicate": [],
+   "source": "https://www.cantechletter.com/newswires/apotex-health-corp-announces-upsize-of-bought-deal-secondary-offering-to-850-million/"
+  },
+  {
+   "date": "2026-12-11",
+   "issuer": "Apotex Health (secondary + block)",
+   "ticker": "TSX: APTX",
+   "type": "Bought deal secondary + block",
+   "sector": "Healthcare / Pharma",
+   "size_cad_m": 653.0,
+   "price": 36.25,
+   "status": "Closed",
+   "notes": "~C$518M bought deal secondary by SK Capital and Sherfam plus a ~C$134M concurrent block by management and others, at C$36.25 (vs C$34 in Sept, C$24 at IPO). SK Capital left with ~38.6%. Third sell-down in six months.",
+   "leads": [],
+   "syndicate": [],
+   "source": "https://www.cantechletter.com/newswires/apotex-health-corp-announces-approximately-653-million-bought-deal-secondary-offering-and-concurrent-block-trade/"
   }
  ]
 }
