@@ -1,0 +1,16 @@
+name: Probe feeds
+on:
+  workflow_dispatch:
+  push:
+    paths: ["scraper/probe.py"]
+permissions:
+  contents: write
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python scraper/probe.py
+      - run: |
+          git config user.name "ecm-radar-bot"; git config user.email "actions@users.noreply.github.com"
+          git add data/feed_probe.json; git diff --cached --quiet || (git commit -m "Feed probe" && git pull --rebase && git push)
