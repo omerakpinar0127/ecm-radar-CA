@@ -1,0 +1,165 @@
+{
+ "events": [
+  {
+   "issuer": "Aquitaine Metals Corp.",
+   "date": "2026-12-10",
+   "event": "IPO",
+   "size": "approximately C$100 million",
+   "upsized": false,
+   "source": "https://www.bnnbloomberg.ca/press-releases/2026/12/10/aquitaine-metals-launches-initial-public-offering/",
+   "banks": [
+    {
+     "bank": "BMO",
+     "role": "Lead-left bookrunner"
+    },
+    {
+     "bank": "Canaccord",
+     "role": "Joint bookrunner"
+    },
+    {
+     "bank": "National Bank",
+     "role": "Joint bookrunner"
+    },
+    {
+     "bank": "Agentis",
+     "role": "Co-manager"
+    },
+    {
+     "bank": "Paradigm",
+     "role": "Co-manager"
+    },
+    {
+     "bank": "ATB Cormark",
+     "role": "Co-manager"
+    }
+   ],
+   "headline": "France Revives Mining Industry as Aquitaine Metals Launches IPO to Fund Poly-metallic Project",
+   "method": "auto",
+   "verified": false,
+   "added": "2026-12-13"
+  },
+  {
+   "issuer": "Apotex Health Corp.",
+   "date": "2026-12-11",
+   "event": "Secondary",
+   "size": "$596,002,055 (Offering, including the Over-Allotment Option); Concurrent Block Trade: $134,237,338.75",
+   "upsized": false,
+   "source": "https://www.newswire.ca/news-releases/apotex-health-corp-announces-closing-of-bought-deal-secondary-offering-and-concurrent-block-trade-and-exercise-of-over-allotment-option-in-full-819505663.html",
+   "banks": [
+    {
+     "bank": "RBC",
+     "role": "Lead-left bookrunner"
+    },
+    {
+     "bank": "TD",
+     "role": "Joint bookrunner"
+    },
+    {
+     "bank": "Scotiabank",
+     "role": "Joint bookrunner"
+    },
+    {
+     "bank": "BMO",
+     "role": "Joint bookrunner"
+    },
+    {
+     "bank": "Jefferies",
+     "role": "Joint bookrunner"
+    },
+    {
+     "bank": "CIBC",
+     "role": "Co-manager"
+    },
+    {
+     "bank": "ATB Cormark",
+     "role": "Co-manager"
+    },
+    {
+     "bank": "Desjardins",
+     "role": "Co-manager"
+    },
+    {
+     "bank": "National Bank",
+     "role": "Co-manager"
+    },
+    {
+     "bank": "Raymond James",
+     "role": "Co-manager"
+    },
+    {
+     "bank": "Bloom Burton",
+     "role": "Co-manager"
+    },
+    {
+     "bank": "Canaccord",
+     "role": "Co-manager"
+    }
+   ],
+   "headline": "APOTEX HEALTH CORP. ANNOUNCES CLOSING OF BOUGHT DEAL SECONDARY OFFERING AND CONCURRENT BLOCK TRADE AND EXERCISE OF OVER-ALLOTMENT OPTION IN FULL",
+   "method": "auto",
+   "verified": false,
+   "added": "2026-12-13"
+  },
+  {
+   "issuer": "American Barrick Gold Corporation (subsidiary of Barrick Mining Corporation)",
+   "date": "2026-12-11",
+   "event": "IPO",
+   "size": null,
+   "upsized": false,
+   "source": "https://www.nasdaq.com/articles/barrick-mining-corporation-announces-amendment-no-1-form-s-1-registration-statement",
+   "banks": [
+    {
+     "bank": "Goldman Sachs",
+     "role": "Lead-left bookrunner"
+    },
+    {
+     "bank": "BofA",
+     "role": "Joint bookrunner"
+    },
+    {
+     "bank": "Citi",
+     "role": "Joint bookrunner"
+    },
+    {
+     "bank": "RBC",
+     "role": "Joint bookrunner"
+    }
+   ],
+   "headline": "Barrick Mining Updates on American Barrick Gold’s Proposed IPO | B SEC Filing - Form 6-K",
+   "method": "auto",
+   "verified": false,
+   "added": "2026-12-13"
+  },
+  {
+   "issuer": "Q-Gold Resources Ltd.",
+   "date": "2026-12-09",
+   "event": "Equity offering",
+   "size": "C$5,005,000",
+   "upsized": false,
+   "source": "https://www.globenewswire.com/news-release/2026/12/09/3418328/0/en/q-gold-resources-announces-closing-of-c-5-million-bought-deal-financing.html",
+   "banks": [
+    {
+     "bank": "BMO",
+     "role": "Lead-left bookrunner"
+    },
+    {
+     "bank": "SCP Resource Finance",
+     "role": "Co-manager"
+    }
+   ],
+   "headline": "Q-Gold Resources Closes C$5 Million Bought Deal Financing",
+   "method": "auto",
+   "verified": false,
+   "added": "2026-12-13"
+  }
+ ],
+ "processed": [
+  "France Revives Mining Industry as Aquitaine Metals Launches IPO to Fund Poly-metallic Project",
+  "APOTEX HEALTH CORP. ANNOUNCES CLOSING OF BOUGHT DEAL SECONDARY OFFERING AND CONCURRENT BLOCK TRADE AND EXERCISE OF OVER-ALLOTMENT OPTION IN FULL",
+  "Aquitaine Metals launches C$100 million IPO on TSX Venture Exchange",
+  "Barrick Mining Updates on American Barrick Gold’s Proposed IPO | B SEC Filing - Form 6-K",
+  "Q-Gold Resources Closes C$5 Million Bought Deal Financing"
+ ],
+ "updated": "2026-12-13 18:43 UTC",
+ "errors": []
+}
