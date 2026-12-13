@@ -156,7 +156,7 @@ select.in{border:0;font-family:var(--mono);font-size:12.5px;cursor:pointer}
     </div>
   </section>
   <div class="sugg"><div>Suggested Functions</div><div><b>LENS</b>Re-rank prospects for one bank</div><div><b>NEWS</b>Newswire feed + auto syndicates, hourly</div></div>
-  <footer class="legend">ECMR · <span class="am">site v2026-12-13 19:00</span> · Built by Omer Akpinar · Font: Bergoom (SIL OFL) · Sources linked on every entry · C$ unless noted · Sizes include over-allotment where exercised · <span id="upd"></span></footer>
+  <footer class="legend">ECMR · <span class="am">site v2026-12-13 19:15</span> · Built by Omer Akpinar · Font: Bergoom (SIL OFL) · Sources linked on every entry · C$ unless noted · Sizes include over-allotment where exercised · <span id="upd"></span></footer>
 </div>
 <script>
 const $=s=>document.querySelector(s);
@@ -240,7 +240,7 @@ function renderProspects(){
     const d=rows.filter(x=>x.lens.startsWith("DEFEND")),ad=rows.filter(x=>x.lens=="ADJACENT"),ws=rows.filter(x=>x.lens=="WHITESPACE"),sum=a=>money(Math.round(a.reduce((s,x)=>s+(x.w||0),0)));
     return`<div class="hl"><span>${esc(LENS)} lens</span><span>Defend<b class="g">${d.length}</b> <b>C$${sum(d)}</b></span><span>Adjacent<b style="color:#7fb2ff">${ad.length}</b> <b>C$${sum(ad)}</b></span><span>Whitespace<b class="y">${ws.length}</b> <b>C$${sum(ws)}</b></span></div>`};
   const ckBad=c=>c.verdict==="unsupported"||c.trigger_ok===false||(c.trigger_ok==null&&/not an equity|routine|speculative|unsupported|weak ECM|already (planned|funded)|internal cash flow/i.test(c.note||""));
-  const isWatch=x=>x.p.auto&&(x.p.confidence==="low"||(x.p.check&&ckBad(x.p.check)));
+  const isWatch=x=>x.p.trigger_type==="Recently raised"||(x.p.auto&&(x.p.confidence==="low"||(x.p.check&&ckBad(x.p.check))));
   const draw=()=>{
     const watch=rows.filter(isWatch);
     const list=rows.filter(x=>!isWatch(x)).filter(x=>f==="All"||(f==="Hot"&&x.p.as.st==="Hot")||(f==="Auto"?x.p.auto||(x.p.signals&&x.p.signals.length):false)||(f==="Defend"?x.lens.startsWith("DEFEND"):f==="Adjacent"?x.lens=="ADJACENT":f==="Whitespace"?x.lens=="WHITESPACE":x.p.product.toUpperCase().includes(f.toUpperCase())));
@@ -266,7 +266,7 @@ function renderProspects(){
         ${c.source?` <a class="lnk" style="margin:0" href="${esc(c.source)}" target="_blank" rel="noopener">${host(c.source)}</a>`:""}</dd>`})()}
       <dt>Incumbents</dt><dd>${top.length?`<div class="chips">${top.map(([b,v])=>`<span class="chip ${b===LENS?"on":""}" title="equity ${v.eq.toFixed(1)} / total ${v.score.toFixed(1)}">${esc(b)}<b>${v.eq>0?`LL${v.ll}·JB${v.jb}${v.cm?"·CM"+v.cm:""}`:"DCM"} ${v.score.toFixed(1)}</b></span>`).join("")}</div>`:'<span class="dm">no public syndicate data yet</span>'}</dd></dl>
       ${p.sources.map(u=>`<a class="lnk" href="${esc(u)}" target="_blank" rel="noopener">${host(u)}</a>`).join(" &nbsp;")}</div></details>`}).join("")+
-    `</div>`+(watch.length?`<div class="tbl" style="margin-top:10px"><div class="colh" style="grid-template-columns:1fr"><span>Watchlist · ${watch.length} names with a stretched balance sheet or soft signal, low confidence, no dated catalyst</span></div>`+
+    `</div>`+(watch.length?`<div class="tbl" style="margin-top:10px"><div class="colh" style="grid-template-columns:1fr"><span>Watchlist · ${watch.length} names: just raised (back on the main list when a new trigger appears), soft or low-confidence signals, or failed second check</span></div>`+
     watch.map(({p})=>`<div style="display:grid;grid-template-columns:1fr 130px;gap:8px;padding:3px 6px;border-bottom:1px solid #141414"><span><span class="c-n">${esc(p.name)}</span> <span class="am" style="font-size:12.5px">${esc(p.trigger_type)}</span> <span class="dm" style="font-size:12.5px">${esc((p.trigger||"").slice(0,160))}</span> ${(p.sources||[]).slice(0,1).map(u=>`<a class="lnk" style="margin:0" href="${esc(u)}" target="_blank" rel="noopener">${host(u)}</a>`).join("")}</span><span class="c-s dm" style="font-size:12.5px">${esc(p.product)}</span></div>`).join("")+`</div>`:"")+`<div class="legend">Strength: <span>5</span> filed / live / repeated pattern · <span>3</span> credible signal · <span>1</span> recently raised. Wallet = midpoint size × assumed spread (see Help).</div>`;
     filters("#prospects",LENS?["All","Defend","Adjacent","Whitespace"]:["All","Hot","Auto","IPO","Secondary","Acq. equity"],f,v=>{f=v=="Acq. equity"?"acquisition":v;draw()});
   };draw();
@@ -399,7 +399,7 @@ function renderLive(A){
         const fresh=a.confidence!=="low"&&!(a.check&&a.check.verdict==="unsupported")&&(newest>(m.as_of||"")||(a.trigger_type!==m.trigger_type&&a.trigger_type!=="Recently raised"));
         (fresh?(m.signals=m.signals||[]):(m.seen_signals=m.seen_signals||[])).push(a)}
       else if(m&&m.auto){m.evidence=[...(m.evidence||[]),...(a.evidence||[])];m.sources=[...new Set([...(m.sources||[]),...(a.sources||[])])];m.origins=[...new Set([...(m.origins||[m.origin||"news"]),a.origin||"news"])];
-        if(a.trigger_type===m.trigger_type)m.check=m.check||a.check;if((rank[a.confidence]||0)>(rank[m.confidence]||0)){for(const k of["trigger_type","trigger","product","size_cad_m","timing","angle","confidence"])m[k]=a[k]}}
+        if(a.trigger_type===m.trigger_type)m.check=m.check||a.check;if((rank[a.confidence]||0)>(rank[m.confidence]||0)||(m.trigger_type==="Recently raised"&&a.trigger_type!=="Recently raised"&&a.confidence!=="low")){for(const k of["trigger_type","trigger","product","size_cad_m","timing","angle","confidence"])m[k]=a[k]}}
       else P.prospects.push({...a,origins:[a.origin||"news"]})}
     // CONFIRMED tier: two independent sources, or a primary document
     const PRIMARY=/sec\.gov|globenewswire\.com|newswire\.ca|newsfilecorp\.com|businesswire\.com|q4cdn\.com|prnewswire|investors\.|\/investors\/|ir\./i;
