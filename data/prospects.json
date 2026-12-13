@@ -29,7 +29,8 @@
     "https://dealroom.co/news/179716-apotex-shareholders-sell-364m-in-latest-post-ipo-block-sale/",
     "https://www.cantechletter.com/newswires/apotex-health-corp-announces-approximately-653-million-bought-deal-secondary-offering-and-concurrent-block-trade/"
    ],
-   "relationships": []
+   "relationships": [],
+   "as_of": "2026-12-13"
   },
   {
    "name": "Chartwell Retirement Residences",
@@ -108,7 +109,8 @@
      "note": "C$300M bought deal (2024)",
      "source": "https://www.thecanadianpressnews.ca/globenewswire_press_releases/chartwell-retirement-residences-announces-acquisition-of-ownership-interests-in-10-modern-residences-comprising-3-233/article_4257010e-8128-59dd-8f4d-9296547a9651.html"
     }
-   ]
+   ],
+   "as_of": "2026-12-13"
   },
   {
    "name": "Rockpoint Gas Storage",
@@ -129,7 +131,8 @@
     "https://www.torys.com/work/2026/02/b54e1c25-9f29-4ba7-a740-15a159bf999b",
     "https://boereport.com/2026/02/17/rockpoint-gas-storage-inc-announces-c427-million-secondary-bought-deal-offering/amp/"
    ],
-   "relationships": []
+   "relationships": [],
+   "as_of": "2026-12-13"
   },
   {
    "name": "Strathcona Resources",
@@ -173,7 +176,8 @@
      "note": "Adviser on the Caltex acquisition (date approximate)",
      "source": "https://hartenergy.com/new-financings/strathcona-resources-ltd-199854"
     }
-   ]
+   ],
+   "as_of": "2026-12-13"
   },
   {
    "name": "American Barrick Gold",
@@ -226,7 +230,8 @@
      "note": "Named on the S-1 / prospectus delivery",
      "source": "https://investingnews.com/barrick-names-gold-spinoff/"
     }
-   ]
+   ],
+   "as_of": "2026-12-13"
   },
   {
    "name": "Cadillac Mines",
@@ -246,7 +251,8 @@
    "sources": [
     "https://www.ifre.com/equities/2459502/ifr-us-ecm-calendar"
    ],
-   "relationships": []
+   "relationships": [],
+   "as_of": "2026-12-13"
   },
   {
    "name": "Topaz Energy",
@@ -284,7 +290,8 @@
      "note": "C$230M secondary",
      "source": "https://www.torys.com/work/2025/10/a41fff27-1195-4f69-90cf-f74a2c89752f"
     }
-   ]
+   ],
+   "as_of": "2026-12-13"
   },
   {
    "name": "Vale Base Metals",
@@ -302,7 +309,8 @@
     "https://www.mining.com/web/vale-base-metals-aims-to-be-ipo-ready-by-midyear-ceo-says",
     "https://thelogic.co/briefing/vale-still-waiting-for-a-market-window-for-mega-ipo/"
    ],
-   "relationships": []
+   "relationships": [],
+   "as_of": "2026-12-13"
   },
   {
    "name": "Bird Construction",
@@ -319,7 +327,8 @@
    "sources": [
     "https://www.newswire.ca/news-releases/bird-announces-closing-of-253-million-bought-deal-public-offering-of-common-shares-and-the-exercise-in-full-of-over-allotment-option-897611270.html"
    ],
-   "relationships": []
+   "relationships": [],
+   "as_of": "2026-12-13"
   },
   {
    "name": "Enbridge",
@@ -336,7 +345,8 @@
    "sources": [
     "https://www.sec.gov/Archives/edgar/data/895728/000110465926106404/tm2624881d5_ex99-1.htm"
    ],
-   "relationships": []
+   "relationships": [],
+   "as_of": "2026-12-13"
   },
   {
    "name": "1Password",
@@ -353,7 +363,8 @@
    "sources": [
     "https://news.crunchbase.com/public/ipo/startup-predictions-2027-openai-anduril-oura-whoop-discord/"
    ],
-   "relationships": []
+   "relationships": [],
+   "as_of": "2026-12-13"
   }
  ]
 }

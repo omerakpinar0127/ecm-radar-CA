@@ -200,6 +200,25 @@ const relOf=name=>{const k=Object.keys(REL).find(k=>k.toLowerCase()===name.toLow
 const ranked=r=>Object.entries(r).sort((a,b)=>b[1].score-a[1].score);
 const dot=s=>s>=6?"●":s>=2.5?"◐":s>0?"○":"";
 
+/* ---------- auto-status ---------- */
+let DEALEV=[],CALEV=[];
+const sameCo=(a,b)=>{a=normCo(a).toLowerCase();b=normCo(b).toLowerCase();return a&&b&&(a===b||a.startsWith(b)||b.startsWith(a))};
+const daysAgo=d=>Math.round((Date.now()-new Date(d+"T12:00:00"))/864e5);
+function autoStatus(p){
+  const today=new Date().toISOString().slice(0,10);
+  const deals=DEALEV.filter(e=>sameCo(e.issuer,p.name)&&e.date&&e.date<=today).sort((a,b)=>b.date.localeCompare(a.date));
+  const last=deals[0];
+  if(last&&daysAgo(last.date)<=10)return{st:"Live deal",why:`${last.what} ${fd(last.date)}`,m:1.0};
+  if(last&&daysAgo(last.date)<=60)return{st:"Cooldown",why:`Raised ${fd(last.date)} (${last.what}); usually quiet for a while after`,m:0.5};
+  const cat=CALEV.filter(e=>sameCo(e.issuer,p.name)&&e.date>=today&&daysAgo(e.date)>=-30).sort((a,b)=>a.date.localeCompare(b.date))[0];
+  if(cat)return{st:"Hot",why:`${cat.kind} on ${fd(cat.date)}`,m:1.3};
+  if(p.trigger_type==="Recently raised")return{st:"Cooldown",why:"Recently raised",m:0.5};
+  const sig=[p.as_of||p.first_seen,p.last_seen,...(p.evidence||[]).map(e=>e.date),...(p.signals||[]).flatMap(a=>(a.evidence||[]).map(e=>e.date))].filter(Boolean).sort().pop();
+  if(sig&&daysAgo(sig)>60)return{st:"Stale",why:`No new signal since ${fd(sig)}; re-check`,m:0.6};
+  if(p.strength>=5)return{st:"Hot",why:"Strength-5 trigger (filed / live / repeated pattern)",m:1.2};
+  return{st:"Watch",why:"Trigger in place, no dated catalyst yet",m:1.0};
+}
+
 /* ---------- prospects ---------- */
 let P0=null,LENS="";
 const STRENGTH={"Spin-off / carve-out":4,"Leverage above target":3,"Capex funding need":3,"Strategic review":3,"IPO filed":5,"Live deal":5,"Sponsor sell-down":5,"Sponsor overhang":4,"Strategic holder sell-down":3,"Post-IPO supply":3,"Acquisition funding":3,"IPO readiness":3,"Management statement":2,"Recently raised":1};
@@ -207,27 +226,27 @@ const strengthOf=p=>p.status==="Live deal"?5:(STRENGTH[p.trigger_type]||2);
 function wallet(p,F){if(!p.size_cad_m)return null;const mid=(p.size_cad_m[0]+p.size_cad_m[1])/2;return mid*(F[p.product]||0.035)}
 function renderProspects(){
   const P=P0;if(!P)return;const F=P.fee_assumptions;
-  P.prospects.forEach(p=>p.strength=strengthOf(p));
+  P.prospects.forEach(p=>{p.strength=strengthOf(p);p.as=autoStatus(p)});
   const rows=P.prospects.map(p=>{const r=relOf(p.name),w=wallet(p,F),v=LENS&&r[LENS];
     const lens=!LENS||p.strength<=1?"":v&&v.ll>0?"DEFEND · LEAD":v&&v.eq>0?"DEFEND":v?"ADJACENT":"WHITESPACE";return{p,r,w,lens}});
   const cw=p=>!p.auto?1:p.confidence==="high"?0.9:p.confidence==="medium"?0.7:0.4;
-  rows.sort((a,b)=>(b.p.strength*(b.w||5)*cw(b.p))-(a.p.strength*(a.w||5)*cw(a.p)));
+  rows.sort((a,b)=>(b.p.strength*(b.w||5)*cw(b.p)*b.p.as.m)-(a.p.strength*(a.w||5)*cw(a.p)*a.p.as.m));
   let f="All";
   const head=()=>{if(!LENS)return`<div class="hl"><span>Prospects<b>${rows.length}</b></span><span>Auto<b style="color:#7fb2ff">${rows.filter(x=>x.p.auto).length}</b></span><span>Hot / live<b class="g">${rows.filter(x=>x.p.strength>=5).length}</b></span><span>Est. wallet C$<b>${money(Math.round(rows.reduce((s,x)=>s+(x.p.strength>1&&x.w?x.w:0),0)))}</b></span><span>Lens<b class="dm">pick a bank above</b></span></div>`;
     const d=rows.filter(x=>x.lens.startsWith("DEFEND")),ad=rows.filter(x=>x.lens=="ADJACENT"),ws=rows.filter(x=>x.lens=="WHITESPACE"),sum=a=>money(Math.round(a.reduce((s,x)=>s+(x.w||0),0)));
     return`<div class="hl"><span>${esc(LENS)} lens</span><span>Defend<b class="g">${d.length}</b> <b>C$${sum(d)}</b></span><span>Adjacent<b style="color:#7fb2ff">${ad.length}</b> <b>C$${sum(ad)}</b></span><span>Whitespace<b class="y">${ws.length}</b> <b>C$${sum(ws)}</b></span></div>`};
   const draw=()=>{
-    const list=rows.filter(x=>f==="All"||(f==="Auto"?x.p.auto||(x.p.signals&&x.p.signals.length):false)||(f==="Defend"?x.lens.startsWith("DEFEND"):f==="Adjacent"?x.lens=="ADJACENT":f==="Whitespace"?x.lens=="WHITESPACE":x.p.product.toUpperCase().includes(f.toUpperCase())));
+    const list=rows.filter(x=>f==="All"||(f==="Hot"&&x.p.as.st==="Hot")||(f==="Auto"?x.p.auto||(x.p.signals&&x.p.signals.length):false)||(f==="Defend"?x.lens.startsWith("DEFEND"):f==="Adjacent"?x.lens=="ADJACENT":f==="Whitespace"?x.lens=="WHITESPACE":x.p.product.toUpperCase().includes(f.toUpperCase())));
     $("#prospects").innerHTML=head()+`<div class="flt"></div><div class="tbl pros"><div class="colh"><span>Strength</span><span>Issuer / Trigger</span><span>Product · Wallet</span></div>`+
     list.map(({p,r,w,lens})=>{const top=ranked(r).slice(0,8);
       return`<details class="r"><summary><span class="${p.strength>=4?"y":"am"}" style="letter-spacing:-1px">${"■".repeat(p.strength)}<span class="dm">${"□".repeat(5-p.strength)}</span></span>
-      <span class="c-n">${p.auto?`<span class="lens adj">AUTO</span> `:""}${p.signals&&p.signals.length?`<span class="lens def">NEW SIGNAL</span> `:""}${lens?`<span class="lens ${lens.startsWith("DEFEND")?"def":lens=="ADJACENT"?"adj":"ws"}">${lens}</span> `:""}${esc(p.name)}<small>${esc(p.trigger_type)} · ${esc(p.status)}</small></span>
+      <span class="c-n">${p.auto?`<span class="lens adj">AUTO</span> `:""}${p.signals&&p.signals.length?`<span class="lens def">NEW SIGNAL</span> `:""}${lens?`<span class="lens ${lens.startsWith("DEFEND")?"def":lens=="ADJACENT"?"adj":"ws"}">${lens}</span> `:""}${esc(p.name)}<small>${esc(p.trigger_type)} · <span class="${{"Hot":"y","Live deal":"g","Cooldown":"dm","Stale":"rd"}[p.as.st]||""}">${esc(p.as.st)}</span></small></span>
       <span class="c-s"><span class="am">${esc(p.product.replace("Equity (acquisition funding)","Acq. equity"))}</span><br>${w?"C$"+money(Math.round(w*10)/10):'<span class="dm">—</span>'}</span></summary>
-      <div class="body"><dl class="kv"><dt>Trigger</dt><dd>${esc(p.trigger)}</dd><dt>Owner</dt><dd>${esc(p.owner)}</dd>
+      <div class="body"><dl class="kv"><dt>Status</dt><dd><b>${esc(p.as.st)}</b> <span class="dm">· ${esc(p.as.why)} (auto)</span></dd><dt>Trigger</dt><dd>${esc(p.trigger)}</dd><dt>Owner</dt><dd>${esc(p.owner)}</dd>
       <dt>Likely product</dt><dd>${esc(p.product)} <span class="dm">(estimate)</span></dd>
       <dt>Size C$</dt><dd>${p.size_cad_m?money(p.size_cad_m[0])+"–"+money(p.size_cad_m[1]):"—"} ${w?`<span class="dm">· est. fees C$${money(Math.round(w*10)/10)}</span>`:""}</dd>
       <dt>Timing</dt><dd>${esc(p.timing)}</dd><dt>Angle</dt><dd>${esc(p.angle)}</dd>
-      ${p.auto?`<dt>Status</dt><dd><span class="y">Auto-detected ${esc(p.first_seen||"")}, confidence ${esc(p.confidence||"?")}, not yet verified</span></dd><dt>Evidence</dt><dd>${(p.evidence||[]).map(e=>`${fd(e.date)} · ${esc(e.text)}`).join("<br>")}</dd>`:""}
+      ${p.auto?`<dt>Review</dt><dd><span class="y">Auto-detected ${esc(p.first_seen||"")}, confidence ${esc(p.confidence||"?")}, not yet verified</span></dd><dt>Evidence</dt><dd>${(p.evidence||[]).map(e=>`${fd(e.date)} · ${esc(e.text)}`).join("<br>")}</dd>`:""}
       ${p.signals&&p.signals.length?`<dt>New signals</dt><dd>${p.signals.map(a=>`<span class="y">${esc(a.trigger_type)}</span> · ${esc(a.trigger)} ${(a.sources||[]).map(u=>`<a class="lnk" style="margin:0" href="${esc(u)}" target="_blank" rel="noopener">${host(u)}</a>`).join("")}`).join("<br>")}</dd>`:""}
       ${(()=>{const e=window.__E&&Object.entries(window.__E).find(([k])=>k.toLowerCase()===p.name.toLowerCase());if(!e)return"";const c=e[1];
         return`<dt>Scorecard</dt><dd><span class="am">${esc(c.period||"")}</span> <span class="dm">(${esc(c.method==="edgar"?"SEC filing":"IR / newswire")}, read ${esc(c.read||"")})</span><br>
@@ -239,7 +258,7 @@ function renderProspects(){
       <dt>Incumbents</dt><dd>${top.length?`<div class="chips">${top.map(([b,v])=>`<span class="chip ${b===LENS?"on":""}" title="equity ${v.eq.toFixed(1)} / total ${v.score.toFixed(1)}">${esc(b)}<b>${v.eq>0?`LL${v.ll}·JB${v.jb}${v.cm?"·CM"+v.cm:""}`:"DCM"} ${v.score.toFixed(1)}</b></span>`).join("")}</div>`:'<span class="dm">no public syndicate data yet</span>'}</dd></dl>
       ${p.sources.map(u=>`<a class="lnk" href="${esc(u)}" target="_blank" rel="noopener">${host(u)}</a>`).join(" &nbsp;")}</div></details>`}).join("")+
     `</div><div class="legend">Strength: <span>5</span> filed / live / repeated pattern · <span>3</span> credible signal · <span>1</span> recently raised. Wallet = midpoint size × assumed spread (see Help).</div>`;
-    filters("#prospects",LENS?["All","Defend","Adjacent","Whitespace"]:["All","Auto","IPO","Secondary","Acq. equity"],f,v=>{f=v=="Acq. equity"?"acquisition":v;draw()});
+    filters("#prospects",LENS?["All","Defend","Adjacent","Whitespace"]:["All","Hot","Auto","IPO","Secondary","Acq. equity"],f,v=>{f=v=="Acq. equity"?"acquisition":v;draw()});
   };draw();
 }
 
@@ -363,6 +382,10 @@ function renderLive(A){
     for(const a of PA.prospects){if(a.rejected)continue;const m=P.prospects.find(x=>x.name.toLowerCase()===a.name.toLowerCase());
       if(m){(m.signals=m.signals||[]).push(a)}else P.prospects.push(a)}}
   P0=P;window.__L=L;buildRel(R,D,P,L);
+  DEALEV=[...(D?D.deals.map(d=>({issuer:d.issuer.replace(/\s*\(.*\)/,""),date:d.date,what:d.type+" "+money(d.size_cad_m)})):[]),
+    ...((L&&L.events)||[]).filter(e=>!/files|filing|amendment|S-1|F-1|preliminary|confidential/i.test((e.headline||"")+" "+(e.source||""))).map(e=>({issuer:e.issuer,date:e.date,what:(e.event||"Deal")+" (auto)"})),
+    ...((A&&A.items)||[]).filter(i=>i.method==="llm"&&/IPO$|Bought deal|Marketed offering|Secondary/.test(i.type||"")&&!/files|filing|amendment|S-1|preliminary|weighs|considers|plans/i.test(i.title)).map(i=>({issuer:i.issuer,date:i.date,what:i.type+" headline"}))];
+  CALEV=(C&&C.events)||[];
   renderProspects();renderCoverage(R);if(D){renderDeals(D);renderCalendar(D,C)}renderLive(A);renderBacktest(B);
   $("#lens").onchange=e=>{LENS=e.target.value;renderProspects();renderCoverage(R)};
   $("#upd").textContent="Data "+((A&&A.updated)||(D&&D.updated)||"");
