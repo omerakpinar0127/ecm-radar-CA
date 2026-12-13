@@ -197,7 +197,7 @@ const dot=s=>s>=6?"●":s>=2.5?"◐":s>0?"○":"";
 
 /* ---------- prospects ---------- */
 let P0=null,LENS="";
-const STRENGTH={"IPO filed":5,"Live deal":5,"Sponsor sell-down":5,"Sponsor overhang":4,"Strategic holder sell-down":3,"Post-IPO supply":3,"Acquisition funding":3,"IPO readiness":3,"Management statement":2,"Recently raised":1};
+const STRENGTH={"Spin-off / carve-out":4,"Leverage above target":3,"Capex funding need":3,"Strategic review":3,"IPO filed":5,"Live deal":5,"Sponsor sell-down":5,"Sponsor overhang":4,"Strategic holder sell-down":3,"Post-IPO supply":3,"Acquisition funding":3,"IPO readiness":3,"Management statement":2,"Recently raised":1};
 const strengthOf=p=>p.status==="Live deal"?5:(STRENGTH[p.trigger_type]||2);
 function wallet(p,F){if(!p.size_cad_m)return null;const mid=(p.size_cad_m[0]+p.size_cad_m[1])/2;return mid*(F[p.product]||0.035)}
 function renderProspects(){
@@ -207,24 +207,26 @@ function renderProspects(){
     const lens=!LENS||p.strength<=1?"":v&&v.ll>0?"DEFEND · LEAD":v&&v.eq>0?"DEFEND":v?"ADJACENT":"WHITESPACE";return{p,r,w,lens}});
   rows.sort((a,b)=>(b.p.strength*(b.w||5))-(a.p.strength*(a.w||5)));
   let f="All";
-  const head=()=>{if(!LENS)return`<div class="hl"><span>Prospects<b>${rows.length}</b></span><span>Hot / live<b class="g">${rows.filter(x=>x.p.strength>=5).length}</b></span><span>Est. wallet C$<b>${money(Math.round(rows.reduce((s,x)=>s+(x.p.strength>1&&x.w?x.w:0),0)))}</b></span><span>Lens<b class="dm">pick a bank above</b></span></div>`;
+  const head=()=>{if(!LENS)return`<div class="hl"><span>Prospects<b>${rows.length}</b></span><span>Auto<b style="color:#7fb2ff">${rows.filter(x=>x.p.auto).length}</b></span><span>Hot / live<b class="g">${rows.filter(x=>x.p.strength>=5).length}</b></span><span>Est. wallet C$<b>${money(Math.round(rows.reduce((s,x)=>s+(x.p.strength>1&&x.w?x.w:0),0)))}</b></span><span>Lens<b class="dm">pick a bank above</b></span></div>`;
     const d=rows.filter(x=>x.lens.startsWith("DEFEND")),ad=rows.filter(x=>x.lens=="ADJACENT"),ws=rows.filter(x=>x.lens=="WHITESPACE"),sum=a=>money(Math.round(a.reduce((s,x)=>s+(x.w||0),0)));
     return`<div class="hl"><span>${esc(LENS)} lens</span><span>Defend<b class="g">${d.length}</b> <b>C$${sum(d)}</b></span><span>Adjacent<b style="color:#7fb2ff">${ad.length}</b> <b>C$${sum(ad)}</b></span><span>Whitespace<b class="y">${ws.length}</b> <b>C$${sum(ws)}</b></span></div>`};
   const draw=()=>{
-    const list=rows.filter(x=>f==="All"||(f==="Defend"?x.lens.startsWith("DEFEND"):f==="Adjacent"?x.lens=="ADJACENT":f==="Whitespace"?x.lens=="WHITESPACE":x.p.product.toUpperCase().includes(f.toUpperCase())));
+    const list=rows.filter(x=>f==="All"||(f==="Auto"?x.p.auto||(x.p.signals&&x.p.signals.length):false)||(f==="Defend"?x.lens.startsWith("DEFEND"):f==="Adjacent"?x.lens=="ADJACENT":f==="Whitespace"?x.lens=="WHITESPACE":x.p.product.toUpperCase().includes(f.toUpperCase())));
     $("#prospects").innerHTML=head()+`<div class="flt"></div><div class="tbl pros"><div class="colh"><span>Strength</span><span>Issuer / Trigger</span><span>Product · Wallet</span></div>`+
     list.map(({p,r,w,lens})=>{const top=ranked(r).slice(0,8);
       return`<details class="r"><summary><span class="${p.strength>=4?"y":"am"}" style="letter-spacing:-1px">${"■".repeat(p.strength)}<span class="dm">${"□".repeat(5-p.strength)}</span></span>
-      <span class="c-n">${lens?`<span class="lens ${lens.startsWith("DEFEND")?"def":lens=="ADJACENT"?"adj":"ws"}">${lens}</span> `:""}${esc(p.name)}<small>${esc(p.trigger_type)} · ${esc(p.status)}</small></span>
+      <span class="c-n">${p.auto?`<span class="lens adj">AUTO</span> `:""}${p.signals&&p.signals.length?`<span class="lens def">NEW SIGNAL</span> `:""}${lens?`<span class="lens ${lens.startsWith("DEFEND")?"def":lens=="ADJACENT"?"adj":"ws"}">${lens}</span> `:""}${esc(p.name)}<small>${esc(p.trigger_type)} · ${esc(p.status)}</small></span>
       <span class="c-s"><span class="am">${esc(p.product.replace("Equity (acquisition funding)","Acq. equity"))}</span><br>${w?"C$"+money(Math.round(w*10)/10):'<span class="dm">—</span>'}</span></summary>
       <div class="body"><dl class="kv"><dt>Trigger</dt><dd>${esc(p.trigger)}</dd><dt>Owner</dt><dd>${esc(p.owner)}</dd>
       <dt>Likely product</dt><dd>${esc(p.product)} <span class="dm">(estimate)</span></dd>
       <dt>Size C$</dt><dd>${p.size_cad_m?money(p.size_cad_m[0])+"–"+money(p.size_cad_m[1]):"—"} ${w?`<span class="dm">· est. fees C$${money(Math.round(w*10)/10)}</span>`:""}</dd>
       <dt>Timing</dt><dd>${esc(p.timing)}</dd><dt>Angle</dt><dd>${esc(p.angle)}</dd>
+      ${p.auto?`<dt>Status</dt><dd><span class="y">Auto-detected ${esc(p.first_seen||"")}, confidence ${esc(p.confidence||"?")}, not yet verified</span></dd><dt>Evidence</dt><dd>${(p.evidence||[]).map(e=>`${fd(e.date)} · ${esc(e.text)}`).join("<br>")}</dd>`:""}
+      ${p.signals&&p.signals.length?`<dt>New signals</dt><dd>${p.signals.map(a=>`<span class="y">${esc(a.trigger_type)}</span> · ${esc(a.trigger)} ${(a.sources||[]).map(u=>`<a class="lnk" style="margin:0" href="${esc(u)}" target="_blank" rel="noopener">${host(u)}</a>`).join("")}`).join("<br>")}</dd>`:""}
       <dt>Incumbents</dt><dd>${top.length?`<div class="chips">${top.map(([b,v])=>`<span class="chip ${b===LENS?"on":""}" title="equity ${v.eq.toFixed(1)} / total ${v.score.toFixed(1)}">${esc(b)}<b>${v.eq>0?`LL${v.ll}·JB${v.jb}${v.cm?"·CM"+v.cm:""}`:"DCM"} ${v.score.toFixed(1)}</b></span>`).join("")}</div>`:'<span class="dm">no public syndicate data yet</span>'}</dd></dl>
       ${p.sources.map(u=>`<a class="lnk" href="${esc(u)}" target="_blank" rel="noopener">${host(u)}</a>`).join(" &nbsp;")}</div></details>`}).join("")+
     `</div><div class="legend">Strength: <span>5</span> filed / live / repeated pattern · <span>3</span> credible signal · <span>1</span> recently raised. Wallet = midpoint size × assumed spread (see Help).</div>`;
-    filters("#prospects",LENS?["All","Defend","Adjacent","Whitespace"]:["All","IPO","Secondary","Acq. equity"],f,v=>{f=v=="Acq. equity"?"acquisition":v;draw()});
+    filters("#prospects",LENS?["All","Defend","Adjacent","Whitespace"]:["All","Auto","IPO","Secondary","Acq. equity"],f,v=>{f=v=="Acq. equity"?"acquisition":v;draw()});
   };draw();
 }
 
@@ -303,7 +305,10 @@ function renderLive(A){
 }
 
 (async()=>{
-  const [D,P,A,R,L]=await Promise.all([j("data/deals.json"),j("data/prospects.json"),j("data/auto.json"),j("data/relationships.json"),j("data/relationships_live.json")]);
+  const [D,P,A,R,L,PA]=await Promise.all([j("data/deals.json"),j("data/prospects.json"),j("data/auto.json"),j("data/relationships.json"),j("data/relationships_live.json"),j("data/prospects_auto.json")]);
+  if(P&&PA&&PA.prospects){const man=P.prospects.map(x=>x.name.toLowerCase());
+    for(const a of PA.prospects){if(a.rejected)continue;const m=P.prospects.find(x=>x.name.toLowerCase()===a.name.toLowerCase());
+      if(m){(m.signals=m.signals||[]).push(a)}else P.prospects.push(a)}}
   P0=P;window.__L=L;buildRel(R,D,P,L);
   renderProspects();renderCoverage(R);if(D)renderDeals(D);renderLive(A);
   $("#lens").onchange=e=>{LENS=e.target.value;renderProspects();renderCoverage(R)};
