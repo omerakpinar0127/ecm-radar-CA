@@ -27,7 +27,7 @@ jobs:
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           SEC_CONTACT: ${{ secrets.SEC_CONTACT }}
-          ONLY: ${{ github.event.inputs.only || (github.event_name == 'push' && 'Fortis,AltaGas,Enbridge,Keyera,Hydro One,Cameco') || '' }}
+          ONLY: ${{ github.event.inputs.only || '' }}
         run: python scraper/earnings.py
       - name: Commit
         if: always()
