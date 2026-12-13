@@ -66,6 +66,7 @@ SCHEMA = """Output ONLY one JSON object:
  "maturities_24m": "debt maturing in next ~24 months as written, or null",
  "funding_language": ["up to 3 short verbatim quotes about how they will fund the plan or about equity/ATM/DRIP/asset sales/financing alternatives"],
  "equity_tools": ["ATM", "DRIP", "Hybrid", ... only those explicitly mentioned as in place or planned],
+ "key_dates": [up to 3 of {"date": "YYYY-MM-DD", "kind": "ATM expiry|Shelf expiry|Debt maturity|M&A closing", "text": "max 15 words", "est": true if only month/quarter given}] - only dates stated in the documents; debt maturities only if large (over ~10% of total debt or C$500M+),
  "assessment": "1-2 sentences: is there an equity funding gap or supply event in the next 12 months? Be conservative.",
  "trigger": null or {"trigger_type": one of ["Leverage above target","Capex funding need","Acquisition funding","Strategic review","Spin-off / carve-out","Sponsor overhang"],
    "product": one of ["Primary follow-on","ATM program","Equity (acquisition funding)","Secondary","Convertible"],

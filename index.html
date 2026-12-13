@@ -156,7 +156,7 @@ select.in{border:0;font-family:var(--mono);font-size:12.5px;cursor:pointer}
     </div>
   </section>
   <div class="sugg"><div>Suggested Functions</div><div><b>LENS</b>Re-rank prospects for one bank</div><div><b>NEWS</b>Newswire feed + auto syndicates, hourly</div></div>
-  <footer class="legend">ECMR · <span class="am">site v2026-12-13 19:15</span> · Built by Omer Akpinar · Font: Bergoom (SIL OFL) · Sources linked on every entry · C$ unless noted · Sizes include over-allotment where exercised · <span id="upd"></span></footer>
+  <footer class="legend">ECMR · <span class="am">site v2026-12-13 19:45</span> · Built by Omer Akpinar · Font: Bergoom (SIL OFL) · Sources linked on every entry · C$ unless noted · Sizes include over-allotment where exercised · <span id="upd"></span></footer>
 </div>
 <script>
 const $=s=>document.querySelector(s);
@@ -317,10 +317,10 @@ function renderCalendar(D,C){
   <div class="tbl"><div class="colh" style="grid-template-columns:78px 1fr 120px"><span>Date</span><span>Issuer / Catalyst</span><span>Type</span></div>`+
   ev.map(e=>`<div style="display:grid;grid-template-columns:78px 1fr 120px;gap:8px;padding:3px 6px;border-bottom:1px solid #141414;${e.date<today?"opacity:.55":""}">
     <span class="c-d">${fd(e.date)}</span><span><span class="c-n" style="white-space:normal">${esc(e.issuer)}</span> <span class="dm" style="font-size:12.5px">${esc(e.text)}</span> <a class="lnk" style="margin:0" href="${esc(e.source)}" target="_blank" rel="noopener">${host(e.source)}</a></span>
-    <span class="c-s ${e.est?"y":e.reported?"am":"g"}" style="font-size:12.5px">${esc(e.kind)}${e.est?" · EST":e.reported?" · reported":""}</span></div>`).join("")+`</div>
+    <span class="c-s ${e.est?"y":e.reported?"am":"g"}" style="font-size:12.5px">${esc(e.kind)}${e.est?" · EST":e.reported?" · reported":""}${e.auto?" · auto":""}</span></div>`).join("")+`</div>
   <div class="tbl" style="margin-top:10px"><div class="colh" style="grid-template-columns:1fr 70px 90px"><span>Sell-down pattern (from deal tape)</span><span>Avg gap</span><span>Next (proj.)</span></div>
   ${cad.map(c=>`<div style="display:grid;grid-template-columns:1fr 70px 110px;gap:8px;padding:3px 6px;border-bottom:1px solid #141414"><span><span class="c-n">${esc(c.co)}</span> <span class="dm" style="font-size:12.5px">${c.n} deals · ${c.sizes}${c.prices?" · "+c.prices:""}</span></span><span class="am" style="text-align:right">${c.avg}d</span><span class="${c.next<new Date().toISOString().slice(0,10)?"rd":"y"}" style="text-align:right">${fd(c.next)}${c.next<new Date().toISOString().slice(0,10)?" overdue":""}</span></div>`).join("")}</div>
-  <div class="legend">Projected windows are a simple average of past gaps, not a forecast. Lock-up terms must be checked in each prospectus.</div>`;
+  <div class="legend">Only dates before banks are picked: lock-up ends, program expiries, maturities, closings, votes. A finished deal appears as its lock-up expiry, never as the deal itself. Auto dates come from every equity deal (lock-up as stated in the release, else typical terms: IPO 180 days, holder secondary 60, follow-on 90) and from dates the trigger engine and earnings reader find. Projected windows are a simple average of past gaps, not a forecast.</div>`;
 }
 
 /* ---------- backtest ---------- */
@@ -386,7 +386,7 @@ function renderLive(A){
 }
 
 (async()=>{
-  let [D,P,A,R,L,PA,C,B,E,M,BF,LN]=await Promise.all([j("data/deals.json"),j("data/prospects.json"),j("data/auto.json"),j("data/relationships.json"),j("data/relationships_live.json"),j("data/prospects_auto.json"),j("data/calendar.json"),j("data/backtest.json"),j("data/earnings.json"),j("data/market.json"),j("data/relationships_backfill.json"),j("data/relationships_lending.json")]);
+  let [D,P,A,R,L,PA,C,B,E,M,BF,LN,CA]=await Promise.all([j("data/deals.json"),j("data/prospects.json"),j("data/auto.json"),j("data/relationships.json"),j("data/relationships_live.json"),j("data/prospects_auto.json"),j("data/calendar.json"),j("data/backtest.json"),j("data/earnings.json"),j("data/market.json"),j("data/relationships_backfill.json"),j("data/relationships_lending.json"),j("data/calendar_auto.json")]);
   if(BF&&BF.events){L=L||{events:[]};L.events=[...(L.events||[]),...BF.events]}
   window.__M=(M&&M.companies)||{};
   window.__E=(E&&E.companies)||{};
@@ -414,7 +414,8 @@ function renderLive(A){
   DEALEV=[...(D?D.deals.map(d=>({issuer:d.issuer.replace(/\s*\(.*\)/,""),date:d.date,what:d.type+" "+money(d.size_cad_m)})):[]),
     ...((L&&L.events)||[]).filter(e=>!/files|filing|amendment|S-1|F-1|preliminary|confidential/i.test((e.headline||"")+" "+(e.source||""))).map(e=>({issuer:e.issuer,date:e.date,what:(e.event||"Deal")+" (auto)"})),
     ...((A&&A.items)||[]).filter(i=>i.method==="llm"&&/IPO$|Bought deal|Marketed offering|Secondary/.test(i.type||"")&&!/files|filing|amendment|S-1|preliminary|weighs|considers|plans/i.test(i.title)).map(i=>({issuer:i.issuer,date:i.date,what:i.type+" headline"}))];
-  CALEV=(C&&C.events)||[];
+  C={...(C||{}),events:[...((C&&C.events)||[]),...((CA&&CA.events)||[])].filter(e=>!/pricing|launch|deal closing|offering clos/i.test(e.kind||""))};
+  CALEV=C.events.filter(e=>e.hot!==false);
   renderProspects();renderCoverage(R);if(D){renderDeals(D);renderCalendar(D,C)}renderLive(A);renderBacktest(B);
   $("#lens").onchange=e=>{LENS=e.target.value;renderProspects();renderCoverage(R)};
   $("#upd").textContent="Data "+((A&&A.updated)||(D&&D.updated)||"");

@@ -23,6 +23,8 @@ Search the web (company IR page, Newswire.ca, GlobeNewswire, Newsfile, SEDAR-sou
 Then output ONLY one JSON object, no prose:
 {{"issuer": "company name", "date": "YYYY-MM-DD of announcement", "event": one of ["IPO","Equity offering","Secondary","ATM program","Convertible","Preferred"],
  "size": "gross proceeds as written", "upsized": true/false, "source": "URL of the release you read",
+ "closing_date": "YYYY-MM-DD expected or actual closing, or null",
+ "lockup_days": number of days the issuer / selling holders are locked up after closing as the release states it, or null,
  "banks": [{{"bank": "short name e.g. RBC, TD, BMO, CIBC, Scotiabank, National Bank, Desjardins, ATB, Peters & Co., Canaccord, Raymond James, Stifel, Beacon, Cormark, Eight Capital, Haywood, Ventum, J.P. Morgan, Goldman Sachs, Morgan Stanley, BofA, Citi, Jefferies",
    "role": one of ["Lead-left bookrunner","Joint bookrunner","Co-manager","Underwriter","Sales agent"]}}]}}
 Rules: list banks in the order the release names them. The first-named lead/bookrunner is "Lead-left bookrunner"; other named leads or bookrunners are "Joint bookrunner"; the rest of the syndicate is "Co-manager".

@@ -78,7 +78,10 @@ Output ONLY JSON Lines, one object per distinct trigger (or nothing if none):
 {{"trigger_type": one of {types}, "headline": "the headline it rests on", "date": "YYYY-MM-DD",
  "trigger": "2 sentences, factual, with amounts you confirmed", "product": one of {products},
  "size_cad_m": [low, high] or null, "timing": "short", "angle": "1 sentence banker pitch angle",
- "source": "URL of the release or article you read", "confidence": "high|medium|low"}}"""
+ "source": "URL of the release or article you read", "confidence": "high|medium|low",
+ "key_date": null or {{"date": "YYYY-MM-DD", "kind": one of ["M&A closing","Shareholder vote","Lock-up expiry","ATM expiry","Shelf expiry","Debt maturity"],
+   "text": "max 15 words", "est": true if the source gives only a month/quarter (use mid-month) }}}}
+Only give key_date for a date that comes BEFORE banks are picked (a closing, vote, lock-up end, program expiry or maturity) and that the source states. Never an offering launch or pricing date."""
 
 
 def judge(co, items):
@@ -181,13 +184,18 @@ def main():
                     existing["evidence"].append(ev)
                     existing["last_seen"] = today
                     existing.update({k: t[k] for k in ("trigger", "product", "size_cad_m", "timing", "angle", "confidence") if t.get(k) is not None})
+                if t.get("key_date"):
+                    existing.setdefault("key_dates", [])
+                    if t["key_date"] not in existing["key_dates"]:
+                        existing["key_dates"].append(t["key_date"])
             else:
                 db["prospects"].append({"name": co["name"], "tsx": co.get("tsx"), "sector": co.get("sector", ""),
                     "owner": "", "status": "Auto", "trigger_type": t["trigger_type"], "trigger": t.get("trigger", ""),
                     "product": t.get("product", "Primary follow-on"), "size_cad_m": t.get("size_cad_m"),
                     "timing": t.get("timing", ""), "angle": t.get("angle", ""), "confidence": t.get("confidence", ""),
                     "sources": [t["source"]] if t.get("source") else [], "evidence": [ev], "relationships": [],
-                    "auto": True, "verified": False, "first_seen": today, "last_seen": today})
+                    "auto": True, "verified": False, "first_seen": today, "last_seen": today,
+                    "key_dates": [t["key_date"]] if t.get("key_date") else []})
                 log.append(f"NEW {co['name']}: {t['trigger_type']} ({t.get('confidence')})")
         time.sleep(1)
     log.append(f"queue {len(queue)} companies with fresh headlines; judged {usage['calls']}; deferred {max(0, len(queue) - MAX_CALLS)}")

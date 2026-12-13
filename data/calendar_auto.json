@@ -1,0 +1,61 @@
+{
+ "updated": "2026-12-13 23:07 UTC",
+ "rule": "Pre-mandate dates only. Finished deals appear as their lock-up expiry, never as the deal itself.",
+ "events": [
+  {
+   "date": "2026-11-28",
+   "issuer": "Topaz Energy",
+   "kind": "Lock-up expiry",
+   "text": "60-day lock-up on the selling holder from the 2026-09-22 secondary (deal tape) ends; next raise or holder sale possible",
+   "est": true,
+   "reported": false,
+   "source": "https://boereport.com/2026/10/08/tourmaline-and-topaz-announces-the-closing-of-330-6-million-bought-deal-secondary-offering-of-topaz-common-shares/",
+   "auto": true,
+   "hot": true
+  },
+  {
+   "date": "2026-12-15",
+   "issuer": "Enbridge",
+   "kind": "Lock-up expiry",
+   "text": "90-day lock-up on the issuer and insiders from the 2026-09-09 follow-on (deal tape) ends; next raise or holder sale possible",
+   "est": true,
+   "reported": false,
+   "source": "https://www.sec.gov/Archives/edgar/data/895728/000110465926106404/tm2624881d5_ex99-1.htm",
+   "auto": true,
+   "hot": false
+  },
+  {
+   "date": "2027-02-25",
+   "issuer": "Bird Construction",
+   "kind": "Lock-up expiry",
+   "text": "90-day lock-up on the issuer and insiders from the 2026-11-20 follow-on (deal tape) ends; next raise or holder sale possible",
+   "est": true,
+   "reported": false,
+   "source": "https://www.newswire.ca/news-releases/bird-announces-closing-of-253-million-bought-deal-public-offering-of-common-shares-and-the-exercise-in-full-of-over-allotment-option-897611270.html",
+   "auto": true,
+   "hot": false
+  },
+  {
+   "date": "2027-03-17",
+   "issuer": "Chartwell Retirement Residences",
+   "kind": "Lock-up expiry",
+   "text": "90-day lock-up on the issuer and insiders from the 2026-12-10 follow-on (deal tape) ends; next raise or holder sale possible",
+   "est": true,
+   "reported": false,
+   "source": "https://www.globenewswire.com/news-release/2026/12/10/3419641/0/en/chartwell-retirement-residences-to-acquire-portfolio-of-27-retirement-residences-for-2-55-billion-from-psp-investments-and-announces-750-million-bought-deal-offering-of-trust-units.html",
+   "auto": true,
+   "hot": false
+  },
+  {
+   "date": "2027-06-15",
+   "issuer": "Aquitaine Metals",
+   "kind": "Lock-up expiry",
+   "text": "180-day lock-up on the pre-IPO holders from the 2026-12-10 ipo (newswire release) ends; next raise or holder sale possible",
+   "est": true,
+   "reported": false,
+   "source": "https://www.bnnbloomberg.ca/press-releases/2026/12/10/aquitaine-metals-launches-initial-public-offering/",
+   "auto": true,
+   "hot": true
+  }
+ ]
+}

@@ -6,7 +6,7 @@ on:
     - cron: "17 * * * *"
   workflow_dispatch:
   push:
-    paths: ["scraper/scrape.py", "scraper/syndicate.py", ".github/workflows/scrape.yml"]
+    paths: ["scraper/scrape.py", "scraper/syndicate.py", "scraper/calendar_build.py", ".github/workflows/scrape.yml"]
 permissions:
   contents: write
 concurrency:
@@ -31,7 +31,8 @@ jobs:
             git pull -q --rebase -X theirs || true
             python scraper/scrape.py || echo "scrape failed"
             python scraper/syndicate.py || echo "syndicate step failed"
-            git add data/auto.json data/run_log.json data/relationships_live.json data/spend || true
+            python scraper/calendar_build.py || echo "calendar step failed"
+            git add data/auto.json data/run_log.json data/relationships_live.json data/calendar_auto.json data/spend || true
             git diff --cached --quiet || (git commit -qm "Update auto feed" && git pull -q --rebase -X theirs && git push -q) || echo "push failed"
             [ $i -lt 6 ] && sleep 3300
           done

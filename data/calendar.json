@@ -1,14 +1,6 @@
 {
- "note": "Dated catalysts. 'est' items are projections or typical market terms and must be verified against the prospectus.",
+ "note": "Hand-entered pre-mandate dates (verified / reported). Auto dates live in calendar_auto.json. Rule: only dates before banks are picked.",
  "events": [
-  {
-   "date": "2026-12-17",
-   "issuer": "Chartwell Retirement Residences",
-   "kind": "Deal closing",
-   "text": "C$750M bought deal expected to close",
-   "est": false,
-   "source": "https://www.globenewswire.com/news-release/2026/12/10/3419641/0/en/chartwell-retirement-residences-to-acquire-portfolio-of-27-retirement-residences-for-2-55-billion-from-psp-investments-and-announces-750-million-bought-deal-offering-of-trust-units.html"
-  },
   {
    "date": "2027-01-15",
    "issuer": "Strathcona Resources",
@@ -16,14 +8,6 @@
    "text": "Greenfire acquisition expected to close early 2027; up to ~C$740M cash consideration due",
    "est": true,
    "source": "https://boereport.com/?p=606847"
-  },
-  {
-   "date": "2027-01-31",
-   "issuer": "American Barrick Gold",
-   "kind": "IPO pricing window",
-   "text": "Barrick targeted completion by end-2026; no price range yet",
-   "est": true,
-   "source": "https://investingnews.com/barrick-names-gold-spinoff/"
   },
   {
    "date": "2027-09-30",
