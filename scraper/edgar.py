@@ -101,6 +101,9 @@ def main():
             except Exception as e:
                 log.append(f"{co['name']}: search failed {q}: {e}")
                 continue
+            tot = res.get("hits", {}).get("total", {})
+            if not res.get("hits", {}).get("hits"):
+                log.append(f"{co['name']}: 0 hits for {q}; total={tot}; url={url}; resp={json.dumps(res)[:200]}")
             for h in res.get("hits", {}).get("hits", []):
                 src = h.get("_source", {})
                 hits[h["_id"]] = (src.get("file_date", ""), src.get("root_forms", [src.get("form", "")])[0] if src.get("root_forms") else src.get("form", ""), h["_id"])
