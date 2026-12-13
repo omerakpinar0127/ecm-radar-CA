@@ -1,0 +1,23 @@
+name: Market window
+on:
+  schedule:
+    - cron: "37 21 * * 1-5"
+  workflow_dispatch:
+  push:
+    paths: ["scraper/market.py", ".github/workflows/market.yml"]
+permissions:
+  contents: write
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python scraper/market.py
+      - name: Commit
+        run: |
+          git config user.name "ecm-radar-bot"; git config user.email "actions@users.noreply.github.com"
+          git add data/market.json
+          git diff --cached --quiet || (git commit -m "Market window update" && git pull --rebase -X theirs && git push)
