@@ -146,6 +146,7 @@ select.in{border:0;font-family:var(--mono);font-size:12.5px;cursor:pointer}
     <div class="txt">
       <p><b>What this is.</b> An origination tool from the sell side's point of view: which Canadian issuers are likely to come to market, with what product, and which banks already have the relationship.</p>
       <p><b>1) Prospects.</b> Issuers with a sourced trigger (sponsor sell-down, acquisition funding, IPO filing, lock-up, management statement). Strength 1–5 is set by rule from the trigger type: IPO filed / live deal / repeated sponsor sell-down 5, sponsor overhang 4, strategic-holder sell-down / post-IPO supply / pending acquisition / IPO readiness 3, management statement 2, recently raised 1. Product, size and timing are analyst estimates and are labelled as such.</p>
+      <p><b>Tiers.</b> AUTO = found by an engine from one source. CONFIRMED = two independent sources agree, or the source is a primary document (SEC filing, newswire release, company IR); facts solid, interpretation unreviewed. Low-confidence items stay on the Watchlist either way, because solid facts do not make a weak trigger strong. ✓ = checked by a person; its text is locked and new findings appear as NEW SIGNAL only when they are newer than the card or a different trigger.</p>
       <p><b>Bank lens.</b> Pick a bank and every prospect with a live trigger is tagged DEFEND · LEAD (bank was lead-left, i.e. first-named bookrunner, on a recent equity deal), DEFEND (bank was a joint bookrunner or co-manager), ADJACENT (relationship only through debt, lending or ATM-free DCM roles: the way in) or WHITESPACE (no relationship found in public data, which can also mean a data gap). Est. fee wallet = midpoint size × assumed gross spread (IPO 4.5%, primary 3.5%, secondary 3.0%, ATM 1.5%, convertible 4.0%). Spreads vary by deal; treat as order-of-magnitude.</p>
       <p><b>Market window.</b> Companies tend to issue into strength. Daily, from Yahoo Finance chart data (unofficial; derived metrics only): <b>Open</b> if within 10% of the 52-week high and up over 3 months, <b>Closed</b> if more than 25% below the high or down over 15% in 3 months, else Neutral. Open windows rank prospects up slightly (×1.15), closed down (×0.8).</p>
       <p><b>2) Coverage.</b> Relationship strength by issuer and bank. Built automatically from SEC filings (EDGAR full-text search, roles extracted by an LLM), newswire syndicate lists and this site's deal tape. Weights: lead-left 5, joint bookrunner 4, ATM agent / admin agent / lead arranger 3, co-manager / underwriter 2, lender 1; equity roles ×1.5; older deals decay.</p>
@@ -232,7 +233,7 @@ function renderProspects(){
     const lens=!LENS||p.strength<=1?"":v&&v.ll>0?"DEFEND · LEAD":v&&v.eq>0?"DEFEND":v?"ADJACENT":"WHITESPACE";return{p,r,w,lens}});
   const mk=p=>{const m=window.__M&&Object.entries(window.__M).find(([k])=>sameCo(k,p.name));return m?m[1]:null};
   const mw=p=>{const m=mk(p);return !m?1:m.window==="Open"?1.15:m.window==="Closed"?0.8:1};
-  const cw=p=>!p.auto?1:p.confidence==="high"?0.9:p.confidence==="medium"?0.7:0.4;
+  const cw=p=>!p.auto?1:(p.confidence==="high"?0.9:p.confidence==="medium"?0.7:0.4)+(p.confirmed?0.1:0);
   rows.sort((a,b)=>(b.p.strength*(b.w||5)*cw(b.p)*b.p.as.m*mw(b.p))-(a.p.strength*(a.w||5)*cw(a.p)*a.p.as.m*mw(a.p)));
   let f="All";
   const head=()=>{if(!LENS)return`<div class="hl"><span>Prospects<b>${rows.length}</b></span><span>Auto<b style="color:#7fb2ff">${rows.filter(x=>x.p.auto).length}</b></span><span>Hot / live<b class="g">${rows.filter(x=>x.p.strength>=5).length}</b></span><span>Est. wallet C$<b>${money(Math.round(rows.reduce((s,x)=>s+(x.p.strength>1&&x.w?x.w:0),0)))}</b></span><span>Lens<b class="dm">pick a bank above</b></span></div>`;
@@ -245,7 +246,7 @@ function renderProspects(){
     $("#prospects").innerHTML=head()+`<div class="flt"></div><div class="tbl pros"><div class="colh"><span>Strength</span><span>Issuer / Trigger</span><span>Product · Wallet</span></div>`+
     list.map(({p,r,w,lens})=>{const top=ranked(r).slice(0,8);
       return`<details class="r"><summary><span class="${p.strength>=4?"y":"am"}" style="letter-spacing:-1px">${"■".repeat(p.strength)}<span class="dm">${"□".repeat(5-p.strength)}</span></span>
-      <span class="c-n">${p.auto?`<span class="lens adj">AUTO</span> `:""}${p.signals&&p.signals.length?`<span class="lens def">NEW SIGNAL</span> `:""}${p.verified?`<span class="lens def" title="key facts checked against primary sources">✓</span> `:""}${lens?`<span class="lens ${lens.startsWith("DEFEND")?"def":lens=="ADJACENT"?"adj":"ws"}">${lens}</span> `:""}${esc(p.name)}<small>${esc(p.trigger_type)} · <span class="${{"Hot":"y","Live deal":"g","Cooldown":"dm","Stale":"rd"}[p.as.st]||""}">${esc(p.as.st)}</span></small></span>
+      <span class="c-n">${p.auto?(p.confirmed?`<span class="lens def" title="${esc(p.confirm_why||"")}">CONFIRMED</span> `:`<span class="lens adj">AUTO</span> `):""}${p.signals&&p.signals.length?`<span class="lens def">NEW SIGNAL</span> `:""}${p.verified?`<span class="lens def" title="key facts checked against primary sources">✓</span> `:""}${lens?`<span class="lens ${lens.startsWith("DEFEND")?"def":lens=="ADJACENT"?"adj":"ws"}">${lens}</span> `:""}${esc(p.name)}<small>${esc(p.trigger_type)} · <span class="${{"Hot":"y","Live deal":"g","Cooldown":"dm","Stale":"rd"}[p.as.st]||""}">${esc(p.as.st)}</span></small></span>
       <span class="c-s">${(()=>{const m=mk(p);return m?`<span class="${m.window==="Open"?"g":m.window==="Closed"?"rd":"dm"}" title="market window">${m.window==="Open"?"▲":m.window==="Closed"?"▼":"■"}</span> `:""})()}<span class="am">${esc(p.product.replace("Equity (acquisition funding)","Acq. equity"))}</span><br>${w?"C$"+money(Math.round(w*10)/10):'<span class="dm">—</span>'}</span></summary>
       <div class="body"><dl class="kv">${(()=>{const m=mk(p);if(!m)return"";const last=DEALEV.filter(e=>sameCo(e.issuer,p.name)).sort((a,b)=>b.date.localeCompare(a.date))[0];
         return`<dt>Market window</dt><dd><b class="${m.window==="Open"?"g":m.window==="Closed"?"rd":"am"}">${m.window}</b> <span class="dm">· ${m.pct_off_52w_high}% below 52w high · 3m ${m.ret_3m>0?"+":""}${m.ret_3m}% · 1m ${m.ret_1m>0?"+":""}${m.ret_1m}%${last?` · last raise ${daysAgo(last.date)}d ago`:""} (as of ${esc(m.as_of)})</span></dd>`})()}
@@ -253,7 +254,7 @@ function renderProspects(){
       <dt>Likely product</dt><dd>${esc(p.product)} <span class="dm">(estimate)</span></dd>
       <dt>Size C$</dt><dd>${p.size_cad_m?money(p.size_cad_m[0])+"–"+money(p.size_cad_m[1]):"—"} ${w?`<span class="dm">· est. fees C$${money(Math.round(w*10)/10)}</span>`:""}</dd>
       <dt>Timing</dt><dd>${esc(p.timing)}</dd><dt>Angle</dt><dd>${esc(p.angle)}</dd>
-      ${p.auto?`<dt>Review</dt><dd><span class="y">Auto-detected ${esc(p.first_seen||"")}, confidence ${esc(p.confidence||"?")}, not yet verified</span></dd><dt>Evidence</dt><dd>${(p.evidence||[]).map(e=>`${fd(e.date)} · ${esc(e.text)}`).join("<br>")}</dd>`:""}
+      ${p.auto?`<dt>Review</dt><dd><span class="${p.confirmed?"g":"y"}">${p.confirmed?`Confirmed automatically (${esc(p.confirm_why)})`:"Auto-detected, single source"} · first seen ${esc(p.first_seen||"")} · confidence ${esc(p.confidence||"?")} · not yet human-verified</span></dd><dt>Evidence</dt><dd>${(p.evidence||[]).map(e=>`${fd(e.date)} · ${esc(e.text)}`).join("<br>")}</dd>`:""}
       ${p.signals&&p.signals.length?`<dt>New signals</dt><dd>${p.signals.map(a=>`<span class="y">${esc(a.trigger_type)}</span> · ${esc(a.trigger)} ${(a.sources||[]).map(u=>`<a class="lnk" style="margin:0" href="${esc(u)}" target="_blank" rel="noopener">${host(u)}</a>`).join("")}`).join("<br>")}</dd>`:""}
       ${(()=>{const e=window.__E&&Object.entries(window.__E).find(([k])=>k.toLowerCase()===p.name.toLowerCase());if(!e)return"";const c=e[1];
         return`<dt>Scorecard</dt><dd><span class="am">${esc(c.period||"")}</span> <span class="dm">(${esc(c.method==="edgar"?"SEC filing":"IR / newswire")}, read ${esc(c.read||"")})</span><br>
@@ -388,12 +389,24 @@ function renderLive(A){
   if(BF&&BF.events){L=L||{events:[]};L.events=[...(L.events||[]),...BF.events]}
   window.__M=(M&&M.companies)||{};
   window.__E=(E&&E.companies)||{};
-  if(P&&PA&&PA.prospects){const man=P.prospects.map(x=>x.name.toLowerCase());
+  if(P&&PA&&PA.prospects){
     const rank={high:3,medium:2,low:1};
     for(const a of PA.prospects){if(a.rejected)continue;const m=P.prospects.find(x=>x.name.toLowerCase()===a.name.toLowerCase());
-      if(m&&!m.auto){(m.signals=m.signals||[]).push(a)}
-      else if(m&&m.auto){m.evidence=[...(m.evidence||[]),...(a.evidence||[])];if((rank[a.confidence]||0)>(rank[m.confidence]||0)){for(const k of["trigger_type","trigger","product","size_cad_m","timing","angle","confidence","sources"])m[k]=a[k]}}
-      else P.prospects.push({...a})}}
+      if(m&&!m.auto){
+        // NEW SIGNAL only if newer than the card, or a genuinely different trigger
+        const newest=(a.evidence||[]).map(e=>e.date||"").sort().pop()||"";
+        const fresh=newest>(m.as_of||"")||(a.trigger_type!==m.trigger_type&&a.trigger_type!=="Recently raised");
+        (fresh?(m.signals=m.signals||[]):(m.seen_signals=m.seen_signals||[])).push(a)}
+      else if(m&&m.auto){m.evidence=[...(m.evidence||[]),...(a.evidence||[])];m.sources=[...new Set([...(m.sources||[]),...(a.sources||[])])];m.origins=[...new Set([...(m.origins||[m.origin||"news"]),a.origin||"news"])];
+        if((rank[a.confidence]||0)>(rank[m.confidence]||0)){for(const k of["trigger_type","trigger","product","size_cad_m","timing","angle","confidence"])m[k]=a[k]}}
+      else P.prospects.push({...a,origins:[a.origin||"news"]})}
+    // CONFIRMED tier: two independent sources, or a primary document
+    const PRIMARY=/sec\.gov|globenewswire\.com|newswire\.ca|newsfilecorp\.com|businesswire\.com|q4cdn\.com|prnewswire|investors\.|\/investors\/|ir\./i;
+    for(const p of P.prospects){if(!p.auto)continue;
+      const links=[...(p.sources||[]),...(p.evidence||[]).map(e=>e.link)].filter(Boolean);
+      const hosts=new Set(links.map(u=>{try{return new URL(u).hostname.replace(/^www\./,"")}catch{return""}}).filter(Boolean));
+      p.confirmed=hosts.size>=2||(p.origins||[]).length>=2||links.some(u=>PRIMARY.test(u));
+      p.confirm_why=(p.origins||[]).length>=2?"news and quarterly filing agree":hosts.size>=2?`${hosts.size} independent sources`:"primary-source document"}}
   P0=P;window.__L=L;buildRel(R,D,P,L);
   DEALEV=[...(D?D.deals.map(d=>({issuer:d.issuer.replace(/\s*\(.*\)/,""),date:d.date,what:d.type+" "+money(d.size_cad_m)})):[]),
     ...((L&&L.events)||[]).filter(e=>!/files|filing|amendment|S-1|F-1|preliminary|confidential/i.test((e.headline||"")+" "+(e.source||""))).map(e=>({issuer:e.issuer,date:e.date,what:(e.event||"Deal")+" (auto)"})),
