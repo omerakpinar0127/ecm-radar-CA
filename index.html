@@ -6,14 +6,14 @@
 <title>ECMR · Canada Equity Monitor</title>
 <meta name="description" content="Canadian ECM monitor: equity deals, IPO pipeline signals, live newswire feed.">
 <meta name="theme-color" content="#000000">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
+@font-face{font-family:Bergoom;src:url(fonts/Bergoom-Regular.woff2) format("woff2");font-weight:400 500;font-display:swap}
+@font-face{font-family:Bergoom;src:url(fonts/Bergoom-Semibold.woff2) format("woff2");font-weight:600;font-display:swap}
+@font-face{font-family:Bergoom;src:url(fonts/Bergoom-Bold.woff2) format("woff2");font-weight:700;font-display:swap}
 :root{--bg:#000;--amb:#ffa028;--wht:#e8e8e8;--dim:#8a8a8a;--grn:#4af626;--red:#ff4040;--blu:#1e4e9c;--bar:#0d1f3d;--yel:#f5e400;--line:#2a2a2a}
 *{box-sizing:border-box;margin:0;padding:0}
 html,body{background:var(--bg)}
-body{color:var(--wht);font:12.5px/1.45 "IBM Plex Mono",Menlo,Consolas,monospace;-webkit-font-smoothing:antialiased;text-transform:none}
+body{color:var(--wht);font:14px/1.4 Bergoom,"Source Sans 3","Helvetica Neue",Arial,sans-serif;-webkit-font-smoothing:antialiased;font-variant-numeric:tabular-nums;letter-spacing:.2px}
 a{color:var(--amb);text-decoration:none}
 .wrap{max-width:900px;margin:0 auto}
 /* top bars */
@@ -24,7 +24,7 @@ a{color:var(--amb);text-decoration:none}
 .cmd .cur{display:inline-block;width:7px;height:13px;background:var(--yel);vertical-align:-2px;animation:b 1s steps(1) infinite}
 @keyframes b{50%{opacity:0}}
 .fk{display:flex;overflow-x:auto;scrollbar-width:none;border-bottom:1px solid var(--line);position:sticky;top:0;background:#000;z-index:5}
-.fk button{flex:0 0 auto;border:0;background:none;color:var(--amb);font:600 12.5px "IBM Plex Mono",monospace;padding:8px 10px;cursor:pointer;border-right:1px solid var(--line)}
+.fk button{flex:0 0 auto;border:0;background:none;color:var(--amb);font:600 12.5px Bergoom,sans-serif;padding:8px 10px;cursor:pointer;border-right:1px solid var(--line)}
 .fk button b{color:var(--wht);font-weight:600}
 .fk button.on{background:var(--amb);color:#000}
 .fk button.on b{color:#000}
@@ -38,7 +38,7 @@ a{color:var(--amb);text-decoration:none}
 .stats b{font-size:16px;font-weight:600}
 /* filters */
 .flt{display:flex;gap:0;border-bottom:1px solid var(--line);overflow-x:auto}
-.flt button{border:0;border-right:1px solid var(--line);background:none;color:var(--dim);font:500 11.5px "IBM Plex Mono",monospace;padding:5px 9px;cursor:pointer}
+.flt button{border:0;border-right:1px solid var(--line);background:none;color:var(--dim);font:500 11.5px Bergoom,sans-serif;padding:5px 9px;cursor:pointer}
 .flt button.on{color:var(--yel);background:#1a1a00}
 /* rows */
 .colh{display:grid;grid-template-columns:62px 1fr 76px;gap:6px;padding:4px 8px;color:var(--amb);font-size:10.5px;border-bottom:1px solid var(--line);letter-spacing:.3px}
@@ -100,7 +100,7 @@ footer{color:var(--dim);font-size:10.5px;padding:10px 8px 30px;border-top:1px so
       <p class="dm">Public sources only. Not affiliated with any financial institution or data provider. Not investment advice.</p>
     </div>
   </section>
-  <footer>ECMR · Built by Omer Akpinar · Sources linked on every entry · C$ unless noted · Sizes include over-allotment where exercised · <span id="upd"></span></footer>
+  <footer>ECMR · Built by Omer Akpinar · Font: Bergoom (SIL OFL) · Sources linked on every entry · C$ unless noted · Sizes include over-allotment where exercised · <span id="upd"></span></footer>
 </div>
 <script>
 const $=s=>document.querySelector(s);
