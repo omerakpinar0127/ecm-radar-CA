@@ -237,6 +237,40 @@
    ],
    "syndicate": [],
    "source": "https://www.torys.com/work/2026/02/b54e1c25-9f29-4ba7-a740-15a159bf999b"
+  },
+  {
+   "date": "2025-10-08",
+   "issuer": "Topaz Energy (secondary by Tourmaline)",
+   "ticker": "TSX: TPZ",
+   "type": "Bought deal secondary",
+   "sector": "Energy / Royalties",
+   "size_cad_m": 230.0,
+   "price": 25.1,
+   "status": "Closed",
+   "notes": "Tourmaline sold 9.2M Topaz shares incl. full over-allotment; stake fell from ~21.3% to ~15.3%. Closed Oct 28, 2025.",
+   "leads": [
+    "Peters & Co.",
+    "Scotiabank"
+   ],
+   "syndicate": [],
+   "source": "https://www.torys.com/work/2025/10/a41fff27-1195-4f69-90cf-f74a2c89752f"
+  },
+  {
+   "date": "2025-10-15",
+   "issuer": "Rockpoint Gas Storage",
+   "ticker": "TSX: RGSI",
+   "type": "IPO",
+   "sector": "Energy / Gas storage",
+   "size_cad_m": 704.0,
+   "price": null,
+   "status": "Closed",
+   "notes": "Brookfield-owned gas storage IPO, the largest Canadian IPO of 2025. Date approximate (October 2025). Lead banks per press reports; verify the full syndicate.",
+   "leads": [
+    "RBC Capital Markets",
+    "J.P. Morgan"
+   ],
+   "syndicate": [],
+   "source": "https://www.tradingview.com/news/invezz:165504bf0094b:0-canada-ipo-market-seen-reawakening-in-2026-after-years-of-stagnation/"
   }
  ]
 }
