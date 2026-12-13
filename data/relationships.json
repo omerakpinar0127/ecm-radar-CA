@@ -4,8 +4,89 @@
    "tsx": "ENB",
    "us_ticker": "ENB",
    "cik": "0000895728",
-   "docs_scanned": 0,
-   "events": [],
+   "docs_scanned": 18,
+   "events": [
+    {
+     "date": "2026-11-09",
+     "event": "Debt offering",
+     "size": null,
+     "banks": [
+      {
+       "bank": "Citi",
+       "role": "Underwriter"
+      },
+      {
+       "bank": "Wells Fargo",
+       "role": "Underwriter"
+      }
+     ],
+     "source": "https://www.sec.gov/Archives/edgar/data/895728/000110465926127097/tm2626007d12_ex1-1.htm"
+    },
+    {
+     "date": "2026-11-09",
+     "event": "Debt offering",
+     "size": "US$700,000,000 (2032 Notes); US$800,000,000 (2036 Notes); US$600,000,000 (2056 Notes)",
+     "banks": [
+      {
+       "bank": "Citi",
+       "role": "Underwriter"
+      },
+      {
+       "bank": "Wells Fargo",
+       "role": "Underwriter"
+      }
+     ],
+     "source": "https://www.sec.gov/Archives/edgar/data/895728/000110465926127089/tm2626007d11_ex4-1.htm"
+    },
+    {
+     "date": "2026-09-09",
+     "event": "Equity offering",
+     "size": "38,900,000 common shares",
+     "banks": [
+      {
+       "bank": "RBC",
+       "role": "Lead-left bookrunner"
+      },
+      {
+       "bank": "CIBC",
+       "role": "Joint bookrunner"
+      },
+      {
+       "bank": "Scotiabank",
+       "role": "Joint bookrunner"
+      },
+      {
+       "bank": "BMO",
+       "role": "Joint bookrunner"
+      },
+      {
+       "bank": "TD",
+       "role": "Joint bookrunner"
+      },
+      {
+       "bank": "National Bank",
+       "role": "Joint bookrunner"
+      }
+     ],
+     "source": "https://www.sec.gov/Archives/edgar/data/895728/000110465926106404/tm2624881d5_ex99-1.htm"
+    },
+    {
+     "date": "2026-03-24",
+     "event": "Debt offering",
+     "size": "US$1,000,000,000 (2031 Notes); US$1,000,000,000 (2036 Notes)",
+     "banks": [
+      {
+       "bank": "Barclays",
+       "role": "Underwriter"
+      },
+      {
+       "bank": "J.P. Morgan",
+       "role": "Underwriter"
+      }
+     ],
+     "source": "https://www.sec.gov/Archives/edgar/data/895728/000110465926036134/tm269416d2_ex4-1.htm"
+    }
+   ],
    "built": "2026-12-13",
    "method": "edgar+llm"
   },
@@ -13,8 +94,33 @@
    "tsx": "FTS",
    "us_ticker": "FTS",
    "cik": "0001666175",
-   "docs_scanned": 0,
-   "events": [],
+   "docs_scanned": 18,
+   "events": [
+    {
+     "date": "2026-09-09",
+     "event": "Debt offering",
+     "size": "US$1,000,000,000",
+     "banks": [
+      {
+       "bank": "Morgan Stanley",
+       "role": "Joint bookrunner"
+      },
+      {
+       "bank": "MUFG",
+       "role": "Joint bookrunner"
+      },
+      {
+       "bank": "Wells Fargo",
+       "role": "Joint bookrunner"
+      },
+      {
+       "bank": "BofA",
+       "role": "Joint bookrunner"
+      }
+     ],
+     "source": "https://www.sec.gov/Archives/edgar/data/1666175/000110465926106613/tm2624871d3_ex99-3.htm"
+    }
+   ],
    "built": "2026-12-13",
    "method": "edgar+llm"
   },
@@ -22,7 +128,7 @@
    "tsx": "ABX",
    "us_ticker": "B",
    "cik": "0000756894",
-   "docs_scanned": 0,
+   "docs_scanned": 8,
    "events": [],
    "built": "2026-12-13",
    "method": "edgar+llm"
