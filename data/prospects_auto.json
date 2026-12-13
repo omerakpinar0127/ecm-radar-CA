@@ -1,6 +1,353 @@
 {
  "prospects": [
   {
+   "name": "Strathcona Resources",
+   "tsx": "SCR",
+   "sector": "Energy / Oil sands",
+   "owner": "Waterous Energy Fund ~57%",
+   "status": "Auto",
+   "trigger_type": "Acquisition funding",
+   "trigger": "Agreed to buy Greenfire (Nov 8) for C$2.7–2.9B incl. ~C$550M net debt: 43–60M new Strathcona shares plus up to ~C$740M cash. WEF (57% of SCR, 72% of GFR) takes stock. Closing early 2027.",
+   "product": "Equity (acquisition funding)",
+   "size_cad_m": null,
+   "timing": "Around closing, early 2027",
+   "angle": "Cash needed for non-WEF holders who elect cash, plus a controlled float (WEF ~57%) that could expand via secondary later. Advisers: Jefferies (special committee) and J.P. Morgan for Strathcona; CIBC and RBC on the Greenfire side.",
+   "sources": [
+    "https://boereport.com/?p=606847",
+    "https://www.worldoil.com/news/2026/11/9/strathcona-to-acquire-greenfire-in-2-1-billion-oil-sands-deal/",
+    "https://www.oilandgas360.com/strathcona-to-acquire-greenfire-in-2-1-billion-deal-expanding-canadian-oil-sands-production/",
+    "https://ng.investing.com/news/stock-market-news/strathcona-to-acquire-greenfire-in-2729-billion-deal-93CH-2792397"
+   ],
+   "relationships": [
+    {
+     "bank": "Jefferies",
+     "role": "Financial advisor",
+     "event": "M&A advisory",
+     "date": "2026-11-23",
+     "note": "Adviser to Strathcona's special committee and formal valuator (Greenfire deal)",
+     "source": "https://www.sec.gov/Archives/edgar/data/1966287/000121390026123393/ea031294901ex99-a2i.htm"
+    },
+    {
+     "bank": "J.P. Morgan",
+     "role": "Financial advisor",
+     "event": "M&A advisory",
+     "date": "2026-11-23",
+     "note": "Financial adviser to Strathcona (Greenfire deal)",
+     "source": "https://www.sec.gov/Archives/edgar/data/1966287/000121390026123393/ea031294901ex99-a2i.htm"
+    }
+   ],
+   "as_of": "2026-12-13",
+   "auto": true,
+   "verified": false,
+   "origin": "seed",
+   "confidence": "high",
+   "evidence": [
+    {
+     "date": "2026-12-13",
+     "text": "Hand-researched seed card: Agreed to buy Greenfire (Nov 8) for C$2.7–2.9B incl. ~C$550M net debt: 43–60M new Strathcona shares plus up to ~C$740M cash. WEF (57% of SCR",
+     "link": "https://boereport.com/?p=606847"
+    },
+    {
+     "date": "2026-12-04",
+     "text": "Strathcona Resources (TSX:SCR) Stock May Look Reasonable Following Its Greenfire Acquisition Plan (Simply Wall St)",
+     "link": "https://ng.investing.com/news/stock-market-news/strathcona-to-acquire-greenfire-in-2729-billion-deal-93CH-2792397"
+    }
+   ],
+   "first_seen": "2026-12-13",
+   "last_seen": "2026-12-13"
+  },
+  {
+   "name": "American Barrick Gold",
+   "tsx": null,
+   "sector": "Mining / Gold",
+   "owner": "Barrick Mining (selling 10–15%)",
+   "status": "Auto",
+   "trigger_type": "IPO filed",
+   "trigger": "Filed an S-1 with the SEC (Nov 10) to IPO Barrick's North American gold business; NYSE: ABGC. Renaissance Capital estimates it could raise up to US$6B. Proceeds go to Barrick.",
+   "product": "IPO",
+   "size_cad_m": null,
+   "timing": "Targeted end of 2026 / early 2027",
+   "angle": "Canadian champion's carve-out with no indication of a TSX listing in the latest filing. Fight for the Canadian tranche / secondary TSX listing.",
+   "sources": [
+    "https://www.renaissancecapital.com/IPO-Center/News/122666/gold-mining-carve-out-american-barrick-gold-files-for-an-estimated-6",
+    "https://www.ctvnews.ca/business/article/barrick-mining-files-ipo-for-a-new-company-to-hold-its-north-american-gold-assets/",
+    "https://www.bloomberg.com/news/articles/2026-02-05/barrick-to-spin-off-north-american-gold-assets-through-ipo",
+    "https://investingnews.com/barrick-names-gold-spinoff/",
+    "https://www.nasdaq.com/articles/barrick-mining-corporation-announces-amendment-no-1-form-s-1-registration-statement"
+   ],
+   "relationships": [
+    {
+     "bank": "Goldman Sachs",
+     "role": "Lead-left bookrunner",
+     "event": "IPO",
+     "date": "2026-11-10",
+     "note": "Named on the S-1 / prospectus delivery",
+     "source": "https://investingnews.com/barrick-names-gold-spinoff/"
+    },
+    {
+     "bank": "BofA",
+     "role": "Joint bookrunner",
+     "event": "IPO",
+     "date": "2026-11-10",
+     "note": "Named on the S-1 / prospectus delivery",
+     "source": "https://investingnews.com/barrick-names-gold-spinoff/"
+    },
+    {
+     "bank": "Citi",
+     "role": "Joint bookrunner",
+     "event": "IPO",
+     "date": "2026-11-10",
+     "note": "Named on the S-1 / prospectus delivery",
+     "source": "https://investingnews.com/barrick-names-gold-spinoff/"
+    },
+    {
+     "bank": "RBC",
+     "role": "Joint bookrunner",
+     "event": "IPO",
+     "date": "2026-11-10",
+     "note": "Named on the S-1 / prospectus delivery",
+     "source": "https://investingnews.com/barrick-names-gold-spinoff/"
+    }
+   ],
+   "as_of": "2026-12-13",
+   "auto": true,
+   "verified": false,
+   "origin": "seed",
+   "confidence": "high",
+   "evidence": [
+    {
+     "date": "2026-12-13",
+     "text": "Hand-researched seed card: Filed an S-1 with the SEC (Nov 10) to IPO Barrick's North American gold business; NYSE: ABGC. Renaissance Capital estimates it could raise u",
+     "link": "https://www.renaissancecapital.com/IPO-Center/News/122666/gold-mining-carve-out-american-barrick-gold-files-for-an-estimated-6"
+    },
+    {
+     "date": "2026-12-12",
+     "text": "Barrick Mining Corporation Announces Amendment No. 1 to Form S-1 Registration Statement for American Barrick Gold Corporation IPO (Nasdaq)",
+     "link": "https://www.nasdaq.com/articles/barrick-mining-corporation-announces-amendment-no-1-form-s-1-registration-statement"
+    }
+   ],
+   "first_seen": "2026-12-13",
+   "last_seen": "2026-12-13"
+  },
+  {
+   "name": "Cadillac Mines",
+   "tsx": "CADY",
+   "sector": "Mining / Gold",
+   "owner": "IPO selling shareholders; Agnico Eagle (C$60M concurrent PP)",
+   "status": "Auto",
+   "trigger_type": "Post-IPO supply",
+   "trigger": "C$385M upsized IPO closed Aug 5, 2026; selling shareholders sold ~C$250M and still hold stock. 180-day lock-up from closing runs to ~Feb 1, 2027.",
+   "product": "Secondary",
+   "size_cad_m": [
+    100,
+    250
+   ],
+   "timing": "After ~Feb 1, 2027 (180-day lock-up from the Aug 5 close); window currently closed (stock well off its high)",
+   "angle": "Two levers: remaining selling shareholders after lock-up, and primary equity for development.",
+   "sources": [
+    "https://www.cadillacmines.com/news/cadillac-mines-corporation-announces-closing-of-upsized-initial-public-offering-and-exercise-of-over-allotment-option-in-full/",
+    "https://www.agnicoeagle.com/English/news-and-media/news-releases/news-details/2026/AGNICO-EAGLE-ANNOUNCES-INVESTMENT-IN-CADILLAC-MINES-CORPORATION/default.aspx"
+   ],
+   "relationships": [],
+   "as_of": "2026-12-13",
+   "auto": true,
+   "verified": false,
+   "origin": "seed",
+   "confidence": "high",
+   "evidence": [
+    {
+     "date": "2026-12-13",
+     "text": "Hand-researched seed card: C$385M upsized IPO closed Aug 5, 2026; selling shareholders sold ~C$250M and still hold stock. 180-day lock-up from closing runs to ~Feb 1, ",
+     "link": "https://www.cadillacmines.com/news/cadillac-mines-corporation-announces-closing-of-upsized-initial-public-offering-and-exercise-of-over-allotment-option-in-full/"
+    }
+   ],
+   "first_seen": "2026-12-13",
+   "last_seen": "2026-12-13"
+  },
+  {
+   "name": "Topaz Energy",
+   "tsx": "TPZ",
+   "sector": "Energy / Royalties",
+   "owner": "Tourmaline Oil ~5.4% (8.43M shares) after Oct 2026 sale",
+   "status": "Auto",
+   "trigger_type": "Strategic holder sell-down",
+   "trigger": "Tourmaline has sold Topaz twice in a year (C$230M Oct 2025, C$330.6M Oct 2026) and calls it a long-term plan to reduce its position. ~5.4% left.",
+   "product": "Secondary",
+   "size_cad_m": [
+    200,
+    250
+   ],
+   "timing": "2027",
+   "angle": "Last ~8.4M shares is one clean final block; same Peters & Co. / Scotiabank-led syndicate both times.",
+   "sources": [
+    "https://boereport.com/2026/10/08/tourmaline-and-topaz-announces-the-closing-of-330-6-million-bought-deal-secondary-offering-of-topaz-common-shares/amp/",
+    "https://www.torys.com/work/2025/10/a41fff27-1195-4f69-90cf-f74a2c89752f"
+   ],
+   "relationships": [
+    {
+     "bank": "Peters & Co.",
+     "role": "Lead-left bookrunner",
+     "event": "Secondary",
+     "date": "2025-10-08",
+     "note": "C$230M secondary, co-led with Scotiabank",
+     "source": "https://www.torys.com/work/2025/10/a41fff27-1195-4f69-90cf-f74a2c89752f"
+    },
+    {
+     "bank": "Scotiabank",
+     "role": "Joint bookrunner",
+     "event": "Secondary",
+     "date": "2025-10-08",
+     "note": "C$230M secondary",
+     "source": "https://www.torys.com/work/2025/10/a41fff27-1195-4f69-90cf-f74a2c89752f"
+    }
+   ],
+   "as_of": "2026-12-13",
+   "auto": true,
+   "verified": false,
+   "origin": "seed",
+   "confidence": "high",
+   "evidence": [
+    {
+     "date": "2026-12-13",
+     "text": "Hand-researched seed card: Tourmaline has sold Topaz twice in a year (C$230M Oct 2025, C$330.6M Oct 2026) and calls it a long-term plan to reduce its position. ~5.4% l",
+     "link": "https://boereport.com/2026/10/08/tourmaline-and-topaz-announces-the-closing-of-330-6-million-bought-deal-secondary-offering-of-topaz-common-shares/amp/"
+    }
+   ],
+   "first_seen": "2026-12-13",
+   "last_seen": "2026-12-13"
+  },
+  {
+   "name": "Vale Base Metals",
+   "tsx": null,
+   "sector": "Mining / Copper & nickel",
+   "owner": "Vale ~90%, Manara ~10%",
+   "status": "Auto",
+   "trigger_type": "IPO readiness",
+   "trigger": "CEO said the unit aims to be IPO-ready by mid-2026; Vale's CFO says it is 'not in a rush'.",
+   "product": "IPO",
+   "size_cad_m": null,
+   "timing": "Vale's call; no filing yet",
+   "angle": "Potentially the largest Toronto-HQ listing in years; copper exposure.",
+   "sources": [
+    "https://www.mining.com/web/vale-base-metals-aims-to-be-ipo-ready-by-midyear-ceo-says",
+    "https://thelogic.co/briefing/vale-still-waiting-for-a-market-window-for-mega-ipo/"
+   ],
+   "relationships": [],
+   "as_of": "2026-12-13",
+   "auto": true,
+   "verified": false,
+   "origin": "seed",
+   "confidence": "high",
+   "evidence": [
+    {
+     "date": "2026-12-13",
+     "text": "Hand-researched seed card: CEO said the unit aims to be IPO-ready by mid-2026; Vale's CFO says it is 'not in a rush'.",
+     "link": "https://www.mining.com/web/vale-base-metals-aims-to-be-ipo-ready-by-midyear-ceo-says"
+    }
+   ],
+   "first_seen": "2026-12-13",
+   "last_seen": "2026-12-13"
+  },
+  {
+   "name": "Bird Construction",
+   "tsx": "BDT",
+   "sector": "Industrials / Construction",
+   "owner": "Widely held",
+   "status": "Auto",
+   "trigger_type": "Recently raised",
+   "trigger": "Raised ~C$253M (Nov 2026) to fund Kel-Gor, now closed; dividend up 50%.",
+   "product": "Primary follow-on",
+   "size_cad_m": null,
+   "timing": "Next window after integration",
+   "angle": "Relationship maintenance; next M&A will need equity again.",
+   "sources": [
+    "https://www.newswire.ca/news-releases/bird-announces-closing-of-253-million-bought-deal-public-offering-of-common-shares-and-the-exercise-in-full-of-over-allotment-option-897611270.html",
+    "https://www.ifre.com/equities/2516511/bird-construction-secures-upsized-c220m-for-bolt-ons"
+   ],
+   "relationships": [],
+   "as_of": "2026-12-13",
+   "auto": true,
+   "verified": false,
+   "origin": "seed",
+   "confidence": "high",
+   "evidence": [
+    {
+     "date": "2026-12-13",
+     "text": "Hand-researched seed card: Raised ~C$253M (Nov 2026) to fund Kel-Gor, now closed; dividend up 50%.",
+     "link": "https://www.newswire.ca/news-releases/bird-announces-closing-of-253-million-bought-deal-public-offering-of-common-shares-and-the-exercise-in-full-of-over-allotment-option-897611270.html"
+    },
+    {
+     "date": "2026-12-11",
+     "text": "Bird Completes Acquisition of Kel-Gor",
+     "link": "https://www.ifre.com/equities/2516511/bird-construction-secures-upsized-c220m-for-bolt-ons"
+    }
+   ],
+   "first_seen": "2026-12-13",
+   "last_seen": "2026-12-13"
+  },
+  {
+   "name": "Enbridge",
+   "tsx": "ENB",
+   "sector": "Energy / Midstream",
+   "owner": "Widely held",
+   "status": "Auto",
+   "trigger_type": "Recently raised",
+   "trigger": "C$2.6B bought deal (Sep 2026) to fund announced acquisitions; regular US notes issuance.",
+   "product": "Primary follow-on",
+   "size_cad_m": null,
+   "timing": "Next large M&A",
+   "angle": "All big-six banks were bookrunners; RBC and CIBC led. Defend, not hunt.",
+   "sources": [
+    "https://www.sec.gov/Archives/edgar/data/895728/000110465926106404/tm2624881d5_ex99-1.htm"
+   ],
+   "relationships": [],
+   "as_of": "2026-12-13",
+   "auto": true,
+   "verified": false,
+   "origin": "seed",
+   "confidence": "high",
+   "evidence": [
+    {
+     "date": "2026-12-13",
+     "text": "Hand-researched seed card: C$2.6B bought deal (Sep 2026) to fund announced acquisitions; regular US notes issuance.",
+     "link": "https://www.sec.gov/Archives/edgar/data/895728/000110465926106404/tm2624881d5_ex99-1.htm"
+    }
+   ],
+   "first_seen": "2026-12-13",
+   "last_seen": "2026-12-13"
+  },
+  {
+   "name": "1Password",
+   "tsx": null,
+   "sector": "Technology / Security software",
+   "owner": "Private, VC-backed",
+   "status": "Auto",
+   "trigger_type": "Management statement",
+   "trigger": "CEO told CRN that 2027 could present an opportunity to consider going public.",
+   "product": "IPO",
+   "size_cad_m": null,
+   "timing": "2027 at the earliest; venue open (TSX/Nasdaq/dual)",
+   "angle": "Venue question is the pitch: case for a dual listing with a Canadian tranche.",
+   "sources": [
+    "https://news.crunchbase.com/public/ipo/startup-predictions-2027-openai-anduril-oura-whoop-discord/"
+   ],
+   "relationships": [],
+   "as_of": "2026-12-13",
+   "auto": true,
+   "verified": false,
+   "origin": "seed",
+   "confidence": "high",
+   "evidence": [
+    {
+     "date": "2026-12-13",
+     "text": "Hand-researched seed card: CEO told CRN that 2027 could present an opportunity to consider going public.",
+     "link": "https://news.crunchbase.com/public/ipo/startup-predictions-2027-openai-anduril-oura-whoop-discord/"
+    }
+   ],
+   "first_seen": "2026-12-13",
+   "last_seen": "2026-12-13"
+  },
+  {
    "name": "TC Energy",
    "tsx": "TRP",
    "sector": "Energy / Midstream",
@@ -441,38 +788,6 @@
      "date": "2026-12-01",
      "text": "Generation seals $1.3B financing for Marathon",
      "link": "https://www.northernminer.com/news/generation-seals-1-3b-financing-for-marathon/1003898497/"
-    }
-   ],
-   "relationships": [],
-   "auto": true,
-   "verified": false,
-   "first_seen": "2026-12-13",
-   "last_seen": "2026-12-13"
-  },
-  {
-   "name": "Bird Construction",
-   "tsx": "BDT",
-   "sector": "Industrials / Construction",
-   "owner": "",
-   "status": "Auto",
-   "trigger_type": "Recently raised",
-   "trigger": "Bird closed its C$200M Kel-Gor acquisition on Dec 11, 2026. It paid about C$180M in cash and C$20M in stock (282,885 shares), and funded the cash with proceeds from its bought-deal common share offering, which closed at C$253M after an upsize from C$220M.",
-   "product": "Primary follow-on",
-   "size_cad_m": [
-    253,
-    253
-   ],
-   "timing": "Already closed (offering closed Nov 20, 2026); no new equity need is signalled in the near term",
-   "angle": "Bird has just raised equity and closed the deal, so a new follow-on is unlikely soon. Stay in touch on further bolt-on M&A, since Kel-Gor is its seventh since 2020, and on debt or other financing support.",
-   "confidence": "high",
-   "sources": [
-    "https://www.ifre.com/equities/2516511/bird-construction-secures-upsized-c220m-for-bolt-ons"
-   ],
-   "evidence": [
-    {
-     "date": "2026-12-11",
-     "text": "Bird Completes Acquisition of Kel-Gor",
-     "link": "https://www.ifre.com/equities/2516511/bird-construction-secures-upsized-c220m-for-bolt-ons"
     }
    ],
    "relationships": [],
@@ -982,35 +1297,6 @@
    "sector": "Mining / Gold",
    "owner": "",
    "status": "Auto",
-   "trigger_type": "IPO filed",
-   "trigger": "American Barrick Gold filed Amendment No. 1 to its Form S-1 with the SEC on December 11, 2026, for a proposed IPO of its common stock with an NYSE listing application under ABGC. Goldman Sachs, BofA Securities, Citigroup and RBC Capital Markets are named among the lead underwriters; I did not confirm the offering size or price range.",
-   "product": "IPO",
-   "size_cad_m": null,
-   "timing": "Pending SEC effectiveness; IPO expected within the next 12 months",
-   "angle": "Lead the follow-up on the book-build and anchor/cornerstone demand, and pitch Canadian syndicate participation alongside the lead US bookrunners given the Canadian parent and the Barclays, BMO, CIBC, Morgan Stanley and Scotiabank underwriter additions reported on 2026-12-11.",
-   "confidence": "high",
-   "sources": [
-    "https://www.nasdaq.com/articles/barrick-mining-corporation-announces-amendment-no-1-form-s-1-registration-statement"
-   ],
-   "evidence": [
-    {
-     "date": "2026-12-12",
-     "text": "Barrick Mining Corporation Announces Amendment No. 1 to Form S-1 Registration Statement for American Barrick Gold Corporation IPO (Nasdaq)",
-     "link": "https://www.nasdaq.com/articles/barrick-mining-corporation-announces-amendment-no-1-form-s-1-registration-statement"
-    }
-   ],
-   "relationships": [],
-   "auto": true,
-   "verified": false,
-   "first_seen": "2026-12-13",
-   "last_seen": "2026-12-13"
-  },
-  {
-   "name": "American Barrick Gold",
-   "tsx": null,
-   "sector": "Mining / Gold",
-   "owner": "",
-   "status": "Auto",
    "trigger_type": "Spin-off / carve-out",
    "trigger": "Barrick has named its North American gold assets as a spinoff vehicle, American Barrick Gold, which is being taken to market through the IPO process filed on Form S-1. The separation makes a new public equity listing the natural route to create a standalone float; I did not open the scanx.trade article, so the spin mechanics and any retained stake are unconfirmed.",
    "product": "IPO",
@@ -1235,38 +1521,6 @@
      "date": "2026-12-03",
      "text": "Saputo Invests $600 Million in Cottage Cheese and High-Protein Dairy Expansion (Food & Beverage Outlook)",
      "link": "https://www.digitaljournal.com/pr/news/globenewswire/saputo-announces-600-million-strategic-124167291.html"
-    }
-   ],
-   "relationships": [],
-   "auto": true,
-   "verified": false,
-   "first_seen": "2026-12-13",
-   "last_seen": "2026-12-13"
-  },
-  {
-   "name": "Strathcona Resources",
-   "tsx": "SCR",
-   "sector": "Energy / Oil sands",
-   "owner": "",
-   "status": "Auto",
-   "trigger_type": "Acquisition funding",
-   "trigger": "Strathcona's C$2.7-2.9B takeover of Greenfire, agreed November 8, 2026, includes a cash option worth up to about C$740M. The company plans to fund that cash and a dividend of up to C$19M from existing credit facilities, which leaves the balance sheet to absorb the cost until equity or term debt takes it out.",
-   "product": "Equity (acquisition funding)",
-   "size_cad_m": [
-    740,
-    740
-   ],
-   "timing": "Close expected early 2027; approvals pending",
-   "angle": "Pitch a take-out package once the deal closes: a bought deal or convertible to repay the drawn credit facility, with the issuance of 43M-60M new shares as the second element.",
-   "confidence": "high",
-   "sources": [
-    "https://ng.investing.com/news/stock-market-news/strathcona-to-acquire-greenfire-in-2729-billion-deal-93CH-2792397"
-   ],
-   "evidence": [
-    {
-     "date": "2026-12-04",
-     "text": "Strathcona Resources (TSX:SCR) Stock May Look Reasonable Following Its Greenfire Acquisition Plan (Simply Wall St)",
-     "link": "https://ng.investing.com/news/stock-market-news/strathcona-to-acquire-greenfire-in-2729-billion-deal-93CH-2792397"
     }
    ],
    "relationships": [],
