@@ -4,7 +4,7 @@
    "tsx": "ENB",
    "us_ticker": "ENB",
    "cik": "0000895728",
-   "docs_scanned": 25,
+   "docs_scanned": 30,
    "events": [
     {
      "date": "2026-11-09",
@@ -25,7 +25,7 @@
     {
      "date": "2026-11-09",
      "event": "Debt offering",
-     "size": "US$700,000,000 2032 Notes; US$800,000,000 2036 Notes; US$600,000,000 2056 Notes",
+     "size": "US$700,000,000 (2032 Notes), US$800,000,000 (2036 Notes), US$600,000,000 (2056 Notes)",
      "banks": [
       {
        "bank": "Citi",
@@ -39,52 +39,32 @@
      "source": "https://www.sec.gov/Archives/edgar/data/895728/000110465926127089/tm2626007d11_ex4-1.htm"
     },
     {
+     "date": "2026-11-09",
+     "event": "Debt offering",
+     "size": null,
+     "banks": [
+      {
+       "bank": "Citi",
+       "role": "Underwriter"
+      },
+      {
+       "bank": "Wells Fargo",
+       "role": "Underwriter"
+      }
+     ],
+     "source": "https://www.sec.gov/Archives/edgar/data/895728/000110465926127089/tm2626007d11_ex1-1.htm"
+    },
+    {
      "date": "2026-09-10",
      "event": "Equity offering",
-     "size": "38,900,000 common shares at CDN$66.85 (about CDN$2,600,465,000 gross, including 5,835,000 over-allotment shares)",
+     "size": "38,900,000 common shares plus over-allotment option of 5,835,000 shares",
      "banks": [
       {
        "bank": "RBC",
        "role": "Lead-left bookrunner"
-      },
-      {
-       "bank": "CIBC",
-       "role": "Joint bookrunner"
-      },
-      {
-       "bank": "Scotiabank",
-       "role": "Joint bookrunner"
-      },
-      {
-       "bank": "BMO",
-       "role": "Joint bookrunner"
-      },
-      {
-       "bank": "TD",
-       "role": "Joint bookrunner"
-      },
-      {
-       "bank": "National Bank",
-       "role": "Joint bookrunner"
       }
      ],
-     "source": "https://www.sec.gov/Archives/edgar/data/895728/000110465926106404/tm2624881d5_ex99-1.htm"
-    },
-    {
-     "date": "2026-03-24",
-     "event": "Debt offering",
-     "size": "US$1,000,000,000 2031 Notes; US$1,000,000,000 2036 Notes",
-     "banks": [
-      {
-       "bank": "Barclays",
-       "role": "Underwriter"
-      },
-      {
-       "bank": "J.P. Morgan",
-       "role": "Underwriter"
-      }
-     ],
-     "source": "https://www.sec.gov/Archives/edgar/data/895728/000110465926036134/tm269416d2_ex4-1.htm"
+     "source": "https://www.sec.gov/Archives/edgar/data/895728/000110465926107292/tm2624881d7_ex1-1.htm"
     }
    ],
    "built": "2026-12-13",
@@ -94,12 +74,12 @@
    "tsx": "FTS",
    "us_ticker": "FTS",
    "cik": "0001666175",
-   "docs_scanned": 25,
+   "docs_scanned": 30,
    "events": [
     {
-     "date": "2026-09-10",
+     "date": "2026-09-09",
      "event": "Debt offering",
-     "size": null,
+     "size": "US$500,000,000 principal amount",
      "banks": [
       {
        "bank": "Morgan Stanley",
@@ -119,18 +99,6 @@
       }
      ],
      "source": "https://www.sec.gov/Archives/edgar/data/1666175/000110465926106613/tm2624871d3_ex99-3.htm"
-    },
-    {
-     "date": "2026-09-10",
-     "event": "Debt offering",
-     "size": "US$500,000,000 principal amount of 6.875% Fixed-to-Fixed Rate Junior Subordinated Notes due 2057",
-     "banks": [
-      {
-       "bank": "Morgan Stanley",
-       "role": "Underwriter"
-      }
-     ],
-     "source": "https://www.sec.gov/Archives/edgar/data/1666175/000110465926106613/tm2624871d3_ex99-1.htm"
     },
     {
      "date": "2026-09-10",
@@ -183,26 +151,6 @@
       }
      ],
      "source": "https://www.sec.gov/Archives/edgar/data/1666175/000110465926073200/tm2617159d1_ex99-1.htm"
-    },
-    {
-     "date": "2022-05-04",
-     "event": "Credit facility",
-     "size": null,
-     "banks": [
-      {
-       "bank": "Scotiabank",
-       "role": "Administrative agent"
-      },
-      {
-       "bank": "CIBC",
-       "role": "Lender"
-      },
-      {
-       "bank": "RBC",
-       "role": "Lender"
-      }
-     ],
-     "source": "https://www.sec.gov/Archives/edgar/data/1666175/000166617526000013/a2025annual-991aif.htm"
     }
    ],
    "built": "2026-12-13",
@@ -221,8 +169,33 @@
    "tsx": "TRP",
    "us_ticker": "TRP",
    "cik": "0001232384",
-   "docs_scanned": 3,
-   "events": [],
+   "docs_scanned": 19,
+   "events": [
+    {
+     "date": "2025-10-10",
+     "event": "Debt offering",
+     "size": null,
+     "banks": [
+      {
+       "bank": "Morgan Stanley",
+       "role": "Underwriter"
+      }
+     ],
+     "source": "https://www.sec.gov/Archives/edgar/data/1232384/000123238425000073/a10092025-tcenergyannoun.htm"
+    },
+    {
+     "date": "2024-04-16",
+     "event": "M&A advisory",
+     "size": null,
+     "banks": [
+      {
+       "bank": "Evercore",
+       "role": "Financial advisor"
+      }
+     ],
+     "source": "https://www.sec.gov/Archives/edgar/data/1232384/000119312524096922/d643935dex991.htm"
+    }
+   ],
    "built": "2026-12-13",
    "method": "edgar+llm"
   },
@@ -230,15 +203,15 @@
    "tsx": "PPL",
    "us_ticker": "PBA",
    "cik": "0001546066",
-   "docs_scanned": 24,
+   "docs_scanned": 30,
    "events": [
     {
      "date": "2023-12-14",
      "event": "Equity offering",
-     "size": "26,000,000 Subscription Receipts at a price of $42",
+     "size": "26,000,000 Subscription Receipts at $42.85 per Subscription Receipt",
      "banks": [
       {
-       "bank": "TD",
+       "bank": "TD Securities",
        "role": "Lead-left bookrunner"
       },
       {
@@ -253,64 +226,44 @@
      "source": "https://www.sec.gov/Archives/edgar/data/1546066/000119312523294665/d597948dex991.htm"
     },
     {
-     "date": "2023-12-15",
-     "event": "Equity offering",
-     "size": "$1,114,100,000",
+     "date": "2025-06-02",
+     "event": "Debt offering",
+     "size": null,
      "banks": [
+      {
+       "bank": "CIBC",
+       "role": "Joint bookrunner"
+      },
       {
        "bank": "BMO",
-       "role": "Underwriter"
-      }
-     ],
-     "source": "https://www.sec.gov/Archives/edgar/data/1546066/000119312523296696/d98791dex991.htm"
-    },
-    {
-     "date": "2023-12-19",
-     "event": "Equity offering",
-     "size": "29,900,000 Subscription Receipts",
-     "banks": [
+       "role": "Joint bookrunner"
+      },
       {
-       "bank": "TD",
-       "role": "Lead-left bookrunner"
+       "bank": "Scotiabank",
+       "role": "Joint bookrunner"
       }
      ],
-     "source": "https://www.sec.gov/Archives/edgar/data/1546066/000115752323001843/a53872768ex99_1.htm"
+     "source": "https://www.sec.gov/Archives/edgar/data/1546066/000154606625000033/june62025pressrelease.htm"
     },
     {
-     "date": "2023-12-15",
-     "event": "Equity offering",
-     "size": "$1,114,100,000",
-     "banks": [
-      {
-       "bank": "TD",
-       "role": "Underwriter"
-      }
-     ],
-     "source": "https://www.sec.gov/Archives/edgar/data/1546066/000119312523296400/d648846dsuppl.htm"
-    },
-    {
-     "date": "2023-12-13",
-     "event": "Equity offering",
+     "date": "2025-10-08",
+     "event": "Debt offering",
      "size": null,
      "banks": [
       {
-       "bank": "TD",
-       "role": "Underwriter"
-      }
-     ],
-     "source": "https://www.sec.gov/Archives/edgar/data/1546066/000119312523294473/d648846dsuppl.htm"
-    },
-    {
-     "date": "2023-12-19",
-     "event": "Equity offering",
-     "size": null,
-     "banks": [
+       "bank": "CIBC",
+       "role": "Joint bookrunner"
+      },
       {
-       "bank": "TD",
-       "role": "Underwriter"
+       "bank": "BMO",
+       "role": "Joint bookrunner"
+      },
+      {
+       "bank": "Scotiabank",
+       "role": "Joint bookrunner"
       }
      ],
-     "source": "https://www.sec.gov/Archives/edgar/data/1546066/000162828024006460/aifppcq42023.htm"
+     "source": "https://www.sec.gov/Archives/edgar/data/1546066/000154606625000083/october102025pressrelease.htm"
     }
    ],
    "built": "2026-12-13",
@@ -320,7 +273,7 @@
    "tsx": "SOBO",
    "us_ticker": "SOBO",
    "cik": "0002019061",
-   "docs_scanned": 5,
+   "docs_scanned": 11,
    "events": [],
    "built": "2026-12-13",
    "method": "edgar+llm"
@@ -329,7 +282,7 @@
    "tsx": "CVE",
    "us_ticker": "CVE",
    "cik": "0001475260",
-   "docs_scanned": 10,
+   "docs_scanned": 13,
    "events": [
     {
      "date": "2025-08-22",
@@ -355,12 +308,12 @@
    "tsx": "TA",
    "us_ticker": "TAC",
    "cik": "0001144800",
-   "docs_scanned": 22,
+   "docs_scanned": 30,
    "events": [
     {
      "date": "2026-06-04",
      "event": "Equity offering",
-     "size": "18,230,000 Common Shares at $19.20 per share, total $350,016,000 (before over-allotment option of 2,734,500 shares)",
+     "size": "18,230,000 common shares",
      "banks": [
       {
        "bank": "CIBC",
@@ -380,15 +333,11 @@
     {
      "date": "2025-12-11",
      "event": "Debt offering",
-     "size": "US$400,000,000 principal amount of 5.875% Senior Notes due 2034",
+     "size": "US$400,000,000",
      "banks": [
       {
        "bank": "RBC",
        "role": "Lead-left bookrunner"
-      },
-      {
-       "bank": "Mizuho",
-       "role": "Underwriter"
       }
      ],
      "source": "https://www.sec.gov/Archives/edgar/data/1144800/000119312525319446/d800136dex991.htm"
@@ -401,12 +350,68 @@
    "tsx": "BEP.UN",
    "us_ticker": "BEP",
    "cik": "0001533232",
-   "docs_scanned": 25,
+   "docs_scanned": 30,
    "events": [
+    {
+     "date": "2026-08-21",
+     "event": "Debt offering",
+     "size": null,
+     "banks": [
+      {
+       "bank": "RBC",
+       "role": "Joint bookrunner"
+      },
+      {
+       "bank": "BMO",
+       "role": "Joint bookrunner"
+      },
+      {
+       "bank": "Scotiabank",
+       "role": "Joint bookrunner"
+      },
+      {
+       "bank": "CIBC",
+       "role": "Joint bookrunner"
+      },
+      {
+       "bank": "National Bank",
+       "role": "Joint bookrunner"
+      },
+      {
+       "bank": "TD",
+       "role": "Joint bookrunner"
+      },
+      {
+       "bank": "Desjardins",
+       "role": "Co-manager"
+      },
+      {
+       "bank": "BNP Paribas",
+       "role": "Co-manager"
+      },
+      {
+       "bank": "Mizuho",
+       "role": "Co-manager"
+      },
+      {
+       "bank": "MUFG",
+       "role": "Co-manager"
+      },
+      {
+       "bank": "SMBC Nikko",
+       "role": "Co-manager"
+      },
+      {
+       "bank": "iA Private Wealth",
+       "role": "Co-manager"
+      }
+     ],
+     "source": "https://www.sec.gov/Archives/edgar/data/1533232/000117184326005693/exh_991.htm"
+    },
     {
      "date": "2026-06-02",
      "event": "Preferred",
-     "size": "C$200,000,000 (including underwriters' option)",
+     "size": "up to C$200,000,000 if underwriters' option is exercised in full",
      "banks": [
       {
        "bank": "Scotiabank",
@@ -436,33 +441,65 @@
      "source": "https://www.sec.gov/Archives/edgar/data/1533232/000119312526253838/d852215dex991.htm"
     },
     {
-     "date": "2026-01-13",
-     "event": "ATM program",
+     "date": "2026-01-14",
+     "event": "Debt offering",
      "size": null,
      "banks": [
       {
-       "bank": "BMO",
-       "role": "Sales agent"
-      }
-     ],
-     "source": "https://www.sec.gov/Archives/edgar/data/1533232/000119312526010836/d76059dex991.htm"
-    },
-    {
-     "date": "2026-01-13",
-     "event": "ATM program",
-     "size": "$400,000,000",
-     "banks": [
+       "bank": "TD",
+       "role": "Joint bookrunner"
+      },
+      {
+       "bank": "CIBC",
+       "role": "Joint bookrunner"
+      },
+      {
+       "bank": "National Bank",
+       "role": "Joint bookrunner"
+      },
       {
        "bank": "BMO",
-       "role": "Sales agent"
+       "role": "Joint bookrunner"
+      },
+      {
+       "bank": "RBC",
+       "role": "Joint bookrunner"
+      },
+      {
+       "bank": "Scotiabank",
+       "role": "Joint bookrunner"
+      },
+      {
+       "bank": "Desjardins",
+       "role": "Co-manager"
+      },
+      {
+       "bank": "BNP Paribas",
+       "role": "Co-manager"
+      },
+      {
+       "bank": "Mizuho",
+       "role": "Co-manager"
+      },
+      {
+       "bank": "MUFG",
+       "role": "Co-manager"
+      },
+      {
+       "bank": "SMBC Nikko",
+       "role": "Co-manager"
+      },
+      {
+       "bank": "iA Private Wealth",
+       "role": "Co-manager"
       }
      ],
-     "source": "https://www.sec.gov/Archives/edgar/data/1533232/000119312526010836/d76059dex11.htm"
+     "source": "https://www.sec.gov/Archives/edgar/data/1533232/000117184326000247/exh_991.htm"
     },
     {
      "date": "2026-01-13",
      "event": "ATM program",
-     "size": "$400,000,000",
+     "size": "up to $400,000,000",
      "banks": [
       {
        "bank": "BMO",
@@ -474,34 +511,6 @@
       }
      ],
      "source": "https://www.sec.gov/Archives/edgar/data/1533232/000119312526010811/d15691d424b5.htm"
-    },
-    {
-     "date": "2025-11-12",
-     "event": "Equity offering",
-     "size": "US$450 million",
-     "banks": [
-      {
-       "bank": "RBC",
-       "role": "Joint bookrunner"
-      },
-      {
-       "bank": "Scotiabank",
-       "role": "Joint bookrunner"
-      },
-      {
-       "bank": "TD",
-       "role": "Joint bookrunner"
-      },
-      {
-       "bank": "BMO",
-       "role": "Joint bookrunner"
-      },
-      {
-       "bank": "CIBC",
-       "role": "Joint bookrunner"
-      }
-     ],
-     "source": "https://www.sec.gov/Archives/edgar/data/1533232/000119312525274906/d912566dex991.htm"
     }
    ],
    "built": "2026-12-13",
@@ -539,20 +548,7 @@
    "us_ticker": "TECK",
    "cik": "0000886986",
    "docs_scanned": 2,
-   "events": [
-    {
-     "date": "2021-07-09",
-     "event": "Credit facility",
-     "size": null,
-     "banks": [
-      {
-       "bank": "RBC",
-       "role": "Administrative agent"
-      }
-     ],
-     "source": "https://www.sec.gov/Archives/edgar/data/886986/000095014223002840/eh230423834_ex9901.htm"
-    }
-   ],
+   "events": [],
    "built": "2026-12-13",
    "method": "edgar+llm"
   },
@@ -560,129 +556,8 @@
    "tsx": "HBM",
    "us_ticker": "HBM",
    "cik": "0001322422",
-   "docs_scanned": 25,
-   "events": [
-    {
-     "date": "2024-05-24",
-     "event": "Equity offering",
-     "size": "36,840,000 Common Shares at US$9 plus over-allotment of 5,526,000 Common Shares exercised in full for additional gross proceeds of US$52,497,000",
-     "banks": [
-      {
-       "bank": "RBC",
-       "role": "Joint bookrunner"
-      },
-      {
-       "bank": "BMO",
-       "role": "Joint bookrunner"
-      },
-      {
-       "bank": "CIBC",
-       "role": "Co-manager"
-      },
-      {
-       "bank": "National Bank",
-       "role": "Co-manager"
-      },
-      {
-       "bank": "Scotiabank",
-       "role": "Co-manager"
-      },
-      {
-       "bank": "TD",
-       "role": "Co-manager"
-      },
-      {
-       "bank": "Barclays",
-       "role": "Co-manager"
-      },
-      {
-       "bank": "Canaccord",
-       "role": "Co-manager"
-      },
-      {
-       "bank": "BofA",
-       "role": "Co-manager"
-      },
-      {
-       "bank": "Cormark",
-       "role": "Co-manager"
-      },
-      {
-       "bank": "ING",
-       "role": "Co-manager"
-      },
-      {
-       "bank": "Haywood",
-       "role": "Co-manager"
-      },
-      {
-       "bank": "Raymond James",
-       "role": "Co-manager"
-      },
-      {
-       "bank": "Stifel",
-       "role": "Co-manager"
-      },
-      {
-       "bank": "Eight Capital",
-       "role": "Co-manager"
-      },
-      {
-       "bank": "Paradigm Capital",
-       "role": "Co-manager"
-      }
-     ],
-     "source": "https://www.sec.gov/Archives/edgar/data/1322422/000106299324011534/exhibit99-1.htm"
-    },
-    {
-     "date": "2024-11-18",
-     "event": "Credit facility",
-     "size": null,
-     "banks": [
-      {
-       "bank": "CIBC",
-       "role": "Administrative agent"
-      },
-      {
-       "bank": "ING Capital",
-       "role": "Lead arranger"
-      },
-      {
-       "bank": "National Bank",
-       "role": "Lead arranger"
-      },
-      {
-       "bank": "Scotiabank",
-       "role": "Lead arranger"
-      }
-     ],
-     "source": "https://www.sec.gov/Archives/edgar/data/1322422/000106299324019273/exhibit99-1.htm"
-    },
-    {
-     "date": "2024-11-18",
-     "event": "Credit facility",
-     "size": null,
-     "banks": [
-      {
-       "bank": "CIBC",
-       "role": "Administrative agent"
-      },
-      {
-       "bank": "ING Capital",
-       "role": "Lead arranger"
-      },
-      {
-       "bank": "National Bank",
-       "role": "Lead arranger"
-      },
-      {
-       "bank": "Scotiabank",
-       "role": "Lead arranger"
-      }
-     ],
-     "source": "https://www.sec.gov/Archives/edgar/data/1322422/000106299324019273/exhibit99-2.htm"
-    }
-   ],
+   "docs_scanned": 30,
+   "events": [],
    "built": "2026-12-13",
    "method": "edgar+llm"
   },
@@ -690,12 +565,12 @@
    "tsx": "CCO",
    "us_ticker": "CCJ",
    "cik": "0001009001",
-   "docs_scanned": 25,
+   "docs_scanned": 30,
    "events": [
     {
-     "date": "2026-11-05",
+     "date": "2026-11-06",
      "event": "ATM program",
-     "size": "US$1 billion",
+     "size": "US$1,000,000,000 (or the equivalent in Canadian currency)",
      "banks": [
       {
        "bank": "TD",
@@ -706,12 +581,12 @@
        "role": "Sales agent"
       }
      ],
-     "source": "https://www.sec.gov/Archives/edgar/data/1009001/000119312526451174/d58993dex994.htm"
+     "source": "https://www.sec.gov/Archives/edgar/data/1009001/000119312526451174/d58993dex991.htm"
     },
     {
      "date": "2024-11-13",
      "event": "ATM program",
-     "size": "US$500,000,000",
+     "size": "US$500,000,000 (or the equivalent in Canadian currency)",
      "banks": [
       {
        "bank": "TD",
@@ -732,65 +607,8 @@
    "tsx": "NXE",
    "us_ticker": "NXE",
    "cik": "0001698535",
-   "docs_scanned": 25,
-   "events": [
-    {
-     "date": "2025-10-15",
-     "event": "Equity offering",
-     "size": "approximately A$1 billion (C$950 million)",
-     "banks": [
-      {
-       "bank": "Merrill Lynch",
-       "role": "Lead-left bookrunner"
-      },
-      {
-       "bank": "Stifel",
-       "role": "Underwriter"
-      },
-      {
-       "bank": "Aitken Mount",
-       "role": "Underwriter"
-      },
-      {
-       "bank": "Canaccord",
-       "role": "Joint bookrunner"
-      }
-     ],
-     "source": "https://www.sec.gov/Archives/edgar/data/1698535/000106299325016131/exhibit99-1.htm"
-    },
-    {
-     "date": "2023-12-11",
-     "event": "ATM program",
-     "size": "up to $500 million",
-     "banks": [
-      {
-       "bank": "Virtu Canada Corp",
-       "role": "Sales agent"
-      },
-      {
-       "bank": "Virtu Americas",
-       "role": "Sales agent"
-      }
-     ],
-     "source": "https://www.sec.gov/Archives/edgar/data/1698535/000106299326002332/exhibit99-2.htm"
-    },
-    {
-     "date": "2023-01-06",
-     "event": "ATM program",
-     "size": "up to $250 million",
-     "banks": [
-      {
-       "bank": "Virtu ITG Canada Corp",
-       "role": "Sales agent"
-      },
-      {
-       "bank": "Virtu Americas",
-       "role": "Sales agent"
-      }
-     ],
-     "source": "https://www.sec.gov/Archives/edgar/data/1698535/000119312526089376/d84755dex991.htm"
-    }
-   ],
+   "docs_scanned": 30,
+   "events": [],
    "built": "2026-12-13",
    "method": "edgar+llm"
   },
@@ -798,44 +616,8 @@
    "tsx": "DML",
    "us_ticker": "DNN",
    "cik": "0001063259",
-   "docs_scanned": 25,
+   "docs_scanned": 30,
    "events": [
-    {
-     "date": "2026-03-31",
-     "event": "Credit facility",
-     "size": null,
-     "banks": [
-      {
-       "bank": "Scotiabank",
-       "role": "Administrative agent"
-      }
-     ],
-     "source": "https://www.sec.gov/Archives/edgar/data/1063259/000106325926000023/fourteenthamendingagreeme.htm"
-    },
-    {
-     "date": "2026-03-30",
-     "event": "Credit facility",
-     "size": null,
-     "banks": [
-      {
-       "bank": "Scotiabank",
-       "role": "Administrative agent"
-      }
-     ],
-     "source": "https://www.sec.gov/Archives/edgar/data/1063259/000106325926000020/fourteenthamendingagreeme.htm"
-    },
-    {
-     "date": "2026-03-30",
-     "event": "Credit facility",
-     "size": null,
-     "banks": [
-      {
-       "bank": "Scotiabank",
-       "role": "Administrative agent"
-      }
-     ],
-     "source": "https://www.sec.gov/Archives/edgar/data/1063259/000106325926000019/fourteenthamendingagreeme.htm"
-    },
     {
      "date": "2026-03-30",
      "event": "Credit facility",
@@ -873,39 +655,7 @@
      "source": "https://www.sec.gov/Archives/edgar/data/1063259/000165495424003878/eleventhamendingagreement.htm"
     },
     {
-     "date": "2023-10-17",
-     "event": "Equity offering",
-     "size": null,
-     "banks": [
-      {
-       "bank": "Cantor Fitzgerald",
-       "role": "Lead-left bookrunner"
-      },
-      {
-       "bank": "Canaccord Genuity",
-       "role": "Underwriter"
-      }
-     ],
-     "source": "https://www.sec.gov/Archives/edgar/data/1063259/000165495423013019/mcr-2023octoberprospectus.htm"
-    },
-    {
-     "date": "2023-10-16",
-     "event": "Equity offering",
-     "size": null,
-     "banks": [
-      {
-       "bank": "Cantor Fitzgerald",
-       "role": "Lead-left bookrunner"
-      },
-      {
-       "bank": "Canaccord Genuity",
-       "role": "Underwriter"
-      }
-     ],
-     "source": "https://www.sec.gov/Archives/edgar/data/1063259/000165495423012949/dmc-proct162023offeringcl.htm"
-    },
-    {
-     "date": "2023-10-12",
+     "date": "2023-10-11",
      "event": "Equity offering",
      "size": "US$55,130,000",
      "banks": [
@@ -914,51 +664,15 @@
        "role": "Lead-left bookrunner"
       },
       {
-       "bank": "Canaccord Genuity",
+       "bank": "Canaccord",
+       "role": "Underwriter"
+      },
+      {
+       "bank": "SCP Resource Finance",
        "role": "Underwriter"
       }
      ],
      "source": "https://www.sec.gov/Archives/edgar/data/1063259/000110465923108617/tm2327329-5_suppl.htm"
-    },
-    {
-     "date": "2023-10-11",
-     "event": "Equity offering",
-     "size": "37,000,000 common shares",
-     "banks": [
-      {
-       "bank": "Cantor Fitzgerald",
-       "role": "Lead-left bookrunner"
-      },
-      {
-       "bank": "Canaccord Genuity",
-       "role": "Underwriter"
-      }
-     ],
-     "source": "https://www.sec.gov/Archives/edgar/data/1063259/000110465923108622/tm2327329d2_ex99-1.htm"
-    },
-    {
-     "date": "2023-10-10",
-     "event": "Equity offering",
-     "size": null,
-     "banks": [
-      {
-       "bank": "Cantor Fitzgerald",
-       "role": "Lead-left bookrunner"
-      }
-     ],
-     "source": "https://www.sec.gov/Archives/edgar/data/1063259/000110465923108328/tm2327329-1_suppl.htm"
-    },
-    {
-     "date": "2023-10-10",
-     "event": "Equity offering",
-     "size": "37 million shares at US$1",
-     "banks": [
-      {
-       "bank": "Cantor Fitzgerald",
-       "role": "Lead-left bookrunner"
-      }
-     ],
-     "source": "https://www.sec.gov/Archives/edgar/data/1063259/000110465923108354/tm2327329d3_ex99-1.htm"
     }
    ],
    "built": "2026-12-13",
@@ -968,24 +682,8 @@
    "tsx": "EQX",
    "us_ticker": "EQX",
    "cik": "0001756607",
-   "docs_scanned": 25,
+   "docs_scanned": 30,
    "events": [
-    {
-     "date": "2022-11-21",
-     "event": "ATM program",
-     "size": "US$100 million",
-     "banks": [
-      {
-       "bank": "BMO",
-       "role": "Sales agent"
-      },
-      {
-       "bank": "National Bank",
-       "role": "Sales agent"
-      }
-     ],
-     "source": "https://www.sec.gov/Archives/edgar/data/1756607/000162828025013606/equinoxgoldaif2025-march.htm"
-    },
     {
      "date": "2024-10-04",
      "event": "Secondary",
@@ -1018,17 +716,57 @@
       {
        "bank": "National Bank",
        "role": "Lead arranger"
-      },
-      {
-       "bank": "Bank of Montreal",
-       "role": "Lender"
-      },
-      {
-       "bank": "National Bank of Canada",
-       "role": "Lender"
       }
      ],
      "source": "https://www.sec.gov/Archives/edgar/data/1756607/000106299324011102/exhibit99-1.htm"
+    },
+    {
+     "date": "2024-05-06",
+     "event": "Equity offering",
+     "size": "49,060,000 common shares",
+     "banks": [
+      {
+       "bank": "BMO",
+       "role": "Lead-left bookrunner"
+      },
+      {
+       "bank": "National Bank",
+       "role": "Joint bookrunner"
+      },
+      {
+       "bank": "Scotiabank",
+       "role": "Joint bookrunner"
+      },
+      {
+       "bank": "ING",
+       "role": "Underwriter"
+      }
+     ],
+     "source": "https://www.sec.gov/Archives/edgar/data/1756607/000119312524131588/d801287dex992.htm"
+    },
+    {
+     "date": "2024-04-23",
+     "event": "Credit facility",
+     "size": "$500 million",
+     "banks": [
+      {
+       "bank": "Scotiabank",
+       "role": "Lead arranger"
+      },
+      {
+       "bank": "Bank of Montreal",
+       "role": "Lead arranger"
+      },
+      {
+       "bank": "ING",
+       "role": "Lead arranger"
+      },
+      {
+       "bank": "National Bank",
+       "role": "Lead arranger"
+      }
+     ],
+     "source": "https://www.sec.gov/Archives/edgar/data/1756607/000119312524131588/d801287dex992.htm"
     }
    ],
    "built": "2026-12-13",
@@ -1038,7 +776,7 @@
    "tsx": "WPM",
    "us_ticker": "WPM",
    "cik": "0001323404",
-   "docs_scanned": 25,
+   "docs_scanned": 30,
    "events": [],
    "built": "2026-12-13",
    "method": "edgar+llm"
@@ -1047,7 +785,7 @@
    "tsx": "GFL",
    "us_ticker": "GFL",
    "cik": "0001780232",
-   "docs_scanned": 25,
+   "docs_scanned": 30,
    "events": [],
    "built": "2026-12-13",
    "method": "edgar+llm"
@@ -1056,7 +794,7 @@
    "tsx": "ATS",
    "us_ticker": "ATS",
    "cik": "0001394832",
-   "docs_scanned": 25,
+   "docs_scanned": 30,
    "events": [],
    "built": "2026-12-13",
    "method": "edgar+llm"
@@ -1075,29 +813,9 @@
       {
        "bank": "CIBC",
        "role": "Administrative agent"
-      },
-      {
-       "bank": "Bank of America",
-       "role": "Lender"
       }
      ],
      "source": "https://www.sec.gov/Archives/edgar/data/1131383/000117184326004682/exh_991.htm"
-    },
-    {
-     "date": "2026-02-25",
-     "event": "Credit facility",
-     "size": null,
-     "banks": [
-      {
-       "bank": "CIBC",
-       "role": "Administrative agent"
-      },
-      {
-       "bank": "Bank of America",
-       "role": "Lender"
-      }
-     ],
-     "source": "https://www.sec.gov/Archives/edgar/data/1131383/000113138326000007/ex-991xaif2025.htm"
     },
     {
      "date": "2025-07-15",
@@ -1119,33 +837,9 @@
       {
        "bank": "CIBC",
        "role": "Administrative agent"
-      },
-      {
-       "bank": "Bank of America",
-       "role": "Lender"
       }
      ],
      "source": "https://www.sec.gov/Archives/edgar/data/1131383/000117184325004553/exh_991.htm"
-    },
-    {
-     "date": "2025-02-25",
-     "event": "Credit facility",
-     "size": null,
-     "banks": [
-      {
-       "bank": "CIBC",
-       "role": "Administrative agent"
-      },
-      {
-       "bank": "Bank of America",
-       "role": "Lender"
-      },
-      {
-       "bank": "HSBC",
-       "role": "Lender"
-      }
-     ],
-     "source": "https://www.sec.gov/Archives/edgar/data/1131383/000113138325000009/ex-991xaif2024.htm"
     },
     {
      "date": "2024-08-12",
@@ -1155,50 +849,14 @@
       {
        "bank": "CIBC",
        "role": "Administrative agent"
-      },
-      {
-       "bank": "Bank of America",
-       "role": "Lender"
       }
      ],
      "source": "https://www.sec.gov/Archives/edgar/data/1131383/000117184324004698/exh_991.htm"
     },
     {
-     "date": "2022-12-08",
-     "event": "Credit facility",
-     "size": null,
-     "banks": [
-      {
-       "bank": "CIBC",
-       "role": "Administrative agent"
-      },
-      {
-       "bank": "Bank of America",
-       "role": "Lender"
-      },
-      {
-       "bank": "HSBC",
-       "role": "Lender"
-      }
-     ],
-     "source": "https://www.sec.gov/Archives/edgar/data/1131383/000113138324000005/ex-991xaif2023.htm"
-    },
-    {
      "date": "2023-11-22",
      "event": "Equity offering",
-     "size": "3,108,450 common shares",
-     "banks": [
-      {
-       "bank": "National Bank",
-       "role": "Underwriter"
-      }
-     ],
-     "source": "https://www.sec.gov/Archives/edgar/data/1131383/000113138324000005/ex-991xaif2023.htm"
-    },
-    {
-     "date": "2023-11-29",
-     "event": "Equity offering",
-     "size": "3,108,450 common shares at $92",
+     "size": "3,108,450 common shares at a price of $92",
      "banks": [
       {
        "bank": "National Bank",
@@ -1210,46 +868,6 @@
       }
      ],
      "source": "https://www.sec.gov/Archives/edgar/data/1131383/000117184323007340/exh_991.htm"
-    },
-    {
-     "date": "2022-12-08",
-     "event": "Credit facility",
-     "size": null,
-     "banks": [
-      {
-       "bank": "CIBC",
-       "role": "Administrative agent"
-      },
-      {
-       "bank": "Bank of America",
-       "role": "Lender"
-      },
-      {
-       "bank": "HSBC",
-       "role": "Lender"
-      }
-     ],
-     "source": "https://www.sec.gov/Archives/edgar/data/1131383/000113138323000006/ex-991xaif2022.htm"
-    },
-    {
-     "date": "2023-02-15",
-     "event": "Credit facility",
-     "size": null,
-     "banks": [
-      {
-       "bank": "CIBC",
-       "role": "Administrative agent"
-      },
-      {
-       "bank": "HSBC",
-       "role": "Lender"
-      },
-      {
-       "bank": "Bank of America",
-       "role": "Lender"
-      }
-     ],
-     "source": "https://www.sec.gov/Archives/edgar/data/1131383/000117184323000975/exh_991.htm"
     }
    ],
    "built": "2026-12-13",
@@ -1259,7 +877,7 @@
    "tsx": "RBA",
    "us_ticker": "RBA",
    "cik": "0001046102",
-   "docs_scanned": 10,
+   "docs_scanned": 13,
    "events": [
     {
      "date": "2025-04-03",
@@ -1267,11 +885,63 @@
      "size": null,
      "banks": [
       {
-       "bank": "Bank of America",
+       "bank": "BofA",
        "role": "Administrative agent"
       }
      ],
      "source": "https://www.sec.gov/Archives/edgar/data/1046102/000162828026011682/rba-20251231.htm"
+    },
+    {
+     "date": "2025-04-03",
+     "event": "Credit facility",
+     "size": null,
+     "banks": [
+      {
+       "bank": "BofA",
+       "role": "Administrative agent"
+      },
+      {
+       "bank": "RBC",
+       "role": "Joint bookrunner"
+      },
+      {
+       "bank": "Wells Fargo",
+       "role": "Joint bookrunner"
+      },
+      {
+       "bank": "Goldman Sachs",
+       "role": "Lender"
+      },
+      {
+       "bank": "TD",
+       "role": "Lender"
+      },
+      {
+       "bank": "Desjardins",
+       "role": "Lender"
+      },
+      {
+       "bank": "Westpac",
+       "role": "Lender"
+      },
+      {
+       "bank": "BMO",
+       "role": "Lender"
+      }
+     ],
+     "source": "https://www.sec.gov/Archives/edgar/data/1046102/000110465925031884/tm2511351d1_ex10-1.htm"
+    },
+    {
+     "date": "2023-03-15",
+     "event": "Debt offering",
+     "size": "$550 million (text truncated as $550.)",
+     "banks": [
+      {
+       "bank": "US Bank",
+       "role": "Administrative agent"
+      }
+     ],
+     "source": "https://www.sec.gov/Archives/edgar/data/1046102/000110465923034673/tm239976d1_8k.htm"
     }
    ],
    "built": "2026-12-13",
@@ -1281,101 +951,8 @@
    "tsx": "CLS",
    "us_ticker": "CLS",
    "cik": "0001030894",
-   "docs_scanned": 25,
-   "events": [
-    {
-     "date": "2026-08-06",
-     "event": "Equity offering",
-     "size": "$2,999,999,890 gross proceeds (9,677,419 common shares at $310), plus 1,451,612-share option",
-     "banks": [
-      {
-       "bank": "BofA",
-       "role": "Joint bookrunner"
-      },
-      {
-       "bank": "Citi",
-       "role": "Joint bookrunner"
-      },
-      {
-       "bank": "TD",
-       "role": "Joint bookrunner"
-      },
-      {
-       "bank": "CIBC",
-       "role": "Joint bookrunner"
-      }
-     ],
-     "source": "https://www.sec.gov/Archives/edgar/data/1030894/000110465926091994/tm2621135d3_424b5.htm"
-    },
-    {
-     "date": "2026-02-27",
-     "event": "Credit facility",
-     "size": null,
-     "banks": [
-      {
-       "bank": "BofA",
-       "role": "Administrative agent"
-      }
-     ],
-     "source": "https://www.sec.gov/Archives/edgar/data/1030894/000103089426000011/exhibit10292025.htm"
-    },
-    {
-     "date": "2026-04-28",
-     "event": "Credit facility",
-     "size": "Revolver commitments increased from $750 (amount truncated in excerpt)",
-     "banks": [
-      {
-       "bank": "BofA",
-       "role": "Administrative agent"
-      },
-      {
-       "bank": "Credit Agricole",
-       "role": "Lead arranger"
-      },
-      {
-       "bank": "TD",
-       "role": "Lead arranger"
-      },
-      {
-       "bank": "RBC",
-       "role": "Lender"
-      }
-     ],
-     "source": "https://www.sec.gov/Archives/edgar/data/1030894/000110465926049818/tm2612871d1_8k.htm"
-    },
-    {
-     "date": "2024-06-25",
-     "event": "Credit facility",
-     "size": null,
-     "banks": [
-      {
-       "bank": "BofA",
-       "role": "Administrative agent"
-      },
-      {
-       "bank": "Credit Agricole",
-       "role": "Lead arranger"
-      },
-      {
-       "bank": "RBC",
-       "role": "Lender"
-      },
-      {
-       "bank": "Citi",
-       "role": "Lender"
-      },
-      {
-       "bank": "TD",
-       "role": "Lender"
-      },
-      {
-       "bank": "CIBC",
-       "role": "Lender"
-      }
-     ],
-     "source": "https://www.sec.gov/Archives/edgar/data/1030894/000110465924074818/tm2418075d1_ex99-1.htm"
-    }
-   ],
+   "docs_scanned": 30,
+   "events": [],
    "built": "2026-12-13",
    "method": "edgar+llm"
   },
@@ -1397,7 +974,7 @@
     {
      "date": "2026-02-10",
      "event": "Credit facility",
-     "size": "increase of $50; maximum $100",
+     "size": "Increase of $50 to maximum $100 (as written in excerpt)",
      "banks": [
       {
        "bank": "National Bank",
@@ -1409,7 +986,7 @@
     {
      "date": "2026-02-10",
      "event": "Credit facility",
-     "size": "increase of $50,000; maximum $100,000",
+     "size": "Increase of $50,000 to maximum $100,000",
      "banks": [
       {
        "bank": "National Bank",
@@ -1421,7 +998,7 @@
     {
      "date": "2026-02-10",
      "event": "Credit facility",
-     "size": "increase of $50; maximum $100",
+     "size": "Increase of $50 to maximum $100 (as written in excerpt)",
      "banks": [
       {
        "bank": "National Bank",
@@ -1433,7 +1010,7 @@
     {
      "date": "2026-02-10",
      "event": "Credit facility",
-     "size": "increase of $50,000; maximum $100,000",
+     "size": "Increase of $50,000 to maximum $100,000",
      "banks": [
       {
        "bank": "National Bank",
@@ -1445,7 +1022,7 @@
     {
      "date": "2026-02-10",
      "event": "Credit facility",
-     "size": "increase of $50; maximum $100",
+     "size": "Increase of $50 to maximum $100 (as written in excerpt)",
      "banks": [
       {
        "bank": "National Bank",
@@ -1457,7 +1034,7 @@
     {
      "date": "2026-02-10",
      "event": "Credit facility",
-     "size": "increase of $50,000; maximum $100,000",
+     "size": "Increase of $50,000 to maximum $100,000",
      "banks": [
       {
        "bank": "National Bank",
@@ -1469,7 +1046,7 @@
     {
      "date": "2026-02-10",
      "event": "Credit facility",
-     "size": null,
+     "size": "Increase of $50 million to maximum $100 million",
      "banks": [
       {
        "bank": "National Bank",
@@ -1493,7 +1070,7 @@
     {
      "date": "2026-02-10",
      "event": "Credit facility",
-     "size": "increase of $50 million; maximum $100 million",
+     "size": "Increase of $50 million to maximum $100 million",
      "banks": [
       {
        "bank": "National Bank",
@@ -1505,7 +1082,7 @@
     {
      "date": "2026-02-10",
      "event": "Credit facility",
-     "size": "increase of $50 million; maximum $100 million",
+     "size": "Increase of $50 million to maximum $100 million",
      "banks": [
       {
        "bank": "National Bank",
@@ -1517,7 +1094,7 @@
     {
      "date": "2026-02-10",
      "event": "Credit facility",
-     "size": "increase of $50,000,000; maximum $100,000,000",
+     "size": "Increase of $50,000,000 to maximum $100,000,000",
      "banks": [
       {
        "bank": "National Bank",
@@ -1525,34 +1102,6 @@
       }
      ],
      "source": "https://www.sec.gov/Archives/edgar/data/1829959/000119312526056040/d49395dex991.htm"
-    },
-    {
-     "date": "2019-10-01",
-     "event": "IPO",
-     "size": null,
-     "banks": [
-      {
-       "bank": "Canaccord",
-       "role": "Underwriter"
-      }
-     ],
-     "source": "https://www.sec.gov/Archives/edgar/data/1829959/000162828024006515/dcboform40-fexxaifex991.htm"
-    },
-    {
-     "date": "2020-08-17",
-     "event": "Equity offering",
-     "size": null,
-     "banks": [
-      {
-       "bank": "Canaccord",
-       "role": "Underwriter"
-      },
-      {
-       "bank": "Eight Capital",
-       "role": "Underwriter"
-      }
-     ],
-     "source": "https://www.sec.gov/Archives/edgar/data/1829959/000162828024006515/dcboform40-fexxaifex991.htm"
     }
    ],
    "built": "2026-12-13",
@@ -1572,7 +1121,20 @@
    "us_ticker": "BHC",
    "cik": "0000885590",
    "docs_scanned": 20,
-   "events": [],
+   "events": [
+    {
+     "date": "2026-01-02",
+     "event": "Credit facility",
+     "size": null,
+     "banks": [
+      {
+       "bank": "J.P. Morgan",
+       "role": "Administrative agent"
+      }
+     ],
+     "source": "https://www.sec.gov/Archives/edgar/data/885590/000095010326000052/dp239511_ex1001.htm"
+    }
+   ],
    "built": "2026-12-13",
    "method": "edgar+llm"
   },
@@ -1592,7 +1154,7 @@
        "role": "Administrative agent"
       },
       {
-       "bank": "BMO",
+       "bank": "Bank of Montreal",
        "role": "Administrative agent"
       }
      ],
@@ -1609,18 +1171,6 @@
       }
      ],
      "source": "https://www.sec.gov/Archives/edgar/data/1690511/000119312525187682/d87725d6k.htm"
-    },
-    {
-     "date": "2016-12-02",
-     "event": "Credit facility",
-     "size": null,
-     "banks": [
-      {
-       "bank": "Credit Suisse",
-       "role": "Administrative agent"
-      }
-     ],
-     "source": "https://www.sec.gov/Archives/edgar/data/1690511/000119312525187682/d87725d6k.htm"
     }
    ],
    "built": "2026-12-13",
@@ -1630,7 +1180,7 @@
    "tsx": "QSR",
    "us_ticker": "QSR",
    "cik": "0001618756",
-   "docs_scanned": 25,
+   "docs_scanned": 30,
    "events": [],
    "built": "2026-12-13",
    "method": "edgar+llm"
