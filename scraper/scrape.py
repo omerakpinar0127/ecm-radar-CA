@@ -52,6 +52,9 @@ def google_news(query, days=3):
     root = ET.fromstring(fetch(url))
     for it in root.iter("item"):
         title = (it.findtext("title") or "").strip()
+        pub = it.find("source")
+        if pub is not None and pub.text and title.endswith(" - " + pub.text):
+            title = title[: -len(" - " + pub.text)].strip()
         link = (it.findtext("link") or "").strip()
         src = it.find("source")
         try:
@@ -60,6 +63,10 @@ def google_news(query, days=3):
             dt = datetime.now(timezone.utc)
         yield {"title": title, "link": link, "publisher": src.text if src is not None else "",
                "date": dt.strftime("%Y-%m-%d")}
+
+
+NOISE = re.compile(r"stock price, news, quote|interactive stock chart|issuer bid|stock options|dividend|"
+                   r"wall street|sell-off|stocks to watch|weekly losses", re.I)
 
 
 def rules(item, kind):
@@ -118,7 +125,7 @@ def main():
             try:
                 for it in google_news(q):
                     key = it["title"].lower()
-                    if key in seen:
+                    if key in seen or NOISE.search(it["title"]):
                         continue
                     seen.add(key)
                     it["kind"] = kind
@@ -128,6 +135,7 @@ def main():
             time.sleep(1)
     print(f"{len(new)} new headlines")
 
+    log = {"run": datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M UTC"), "new": len(new), "errors": []}
     labels = {}
     api_key = os.environ.get("ANTHROPIC_API_KEY")
     if api_key and new:
@@ -137,7 +145,12 @@ def main():
                 got = classify_llm(chunk, api_key)
                 labels.update({start + k: v for k, v in got.items()})
             except Exception as e:
-                print(f"LLM classify failed, using rules: {e}", file=sys.stderr)
+                detail = getattr(e, "read", lambda: b"")()[:300]
+                msg = f"LLM classify failed: {e} {detail!r}"
+                print(msg, file=sys.stderr)
+                log["errors"].append(msg)
+    log["llm"] = bool(api_key)
+    log["llm_labelled"] = len(labels)
 
     kept = []
     for n, it in enumerate(new):
@@ -156,6 +169,9 @@ def main():
     with open(OUT, "w") as f:
         json.dump({"updated": datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M UTC"), "items": items},
                   f, indent=1, ensure_ascii=False)
+    log["kept"] = len(kept)
+    with open(os.path.join(ROOT, "data", "run_log.json"), "w") as f:
+        json.dump(log, f, indent=1)
     print(f"kept {len(kept)}; total {len(items)}")
 
 
