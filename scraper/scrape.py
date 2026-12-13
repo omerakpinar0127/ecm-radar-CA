@@ -1,4 +1,4 @@
-# v1.2
+# v1.3
 """ECM Radar scraper.
 
 Pulls Canadian equity-deal and IPO-signal headlines from Google News RSS
@@ -101,7 +101,8 @@ def classify_llm(items, key):
         "about a future IPO; false for funds/ETFs, debt-only, or non-Canadian companies), issuer, type "
         "(one of: IPO, IPO filing, IPO signal, Bought deal, Marketed offering, Secondary, Private placement, "
         "Other), size_cad_m (number or null), upsized (bool), banks (list of underwriters named, else []), "
-        "summary (max 20 words, factual, only what the headline says). Return JSON only.\n\n"
+        "summary (max 20 words, factual, only what the headline says, no double quotes inside). "
+        "Output one JSON object per line (JSON Lines), nothing else.\n\n"
         + "\n".join(f"{n}. {it['title']} ({it['publisher']}, {it['date']})" for n, it in enumerate(items))
     )
     body = json.dumps({"model": MODEL, "max_tokens": 4000,
@@ -110,10 +111,19 @@ def classify_llm(items, key):
         "x-api-key": key, "anthropic-version": "2023-06-01", "content-type": "application/json"})
     resp = json.loads(raw)
     text = "".join(b.get("text", "") for b in resp.get("content", []) if b.get("type") == "text")
-    if "[" not in text:
-        raise ValueError(f"no JSON in response: {json.dumps(resp)[:300]}")
-    text = text[text.find("["): text.rfind("]") + 1]
-    return {int(o["i"]): o for o in json.loads(text)}
+    out = {}
+    for line in text.splitlines():
+        line = line.strip().rstrip(",")
+        if not line.startswith("{"):
+            continue
+        try:
+            o = json.loads(line)
+            out[int(o["i"])] = o
+        except Exception:
+            continue
+    if not out:
+        raise ValueError(f"no parsable lines: {text[:300]}")
+    return out
 
 
 def main():
@@ -143,8 +153,8 @@ def main():
     labels = {}
     api_key = os.environ.get("ANTHROPIC_API_KEY")
     if api_key and new:
-        for start in range(0, len(new), 40):
-            chunk = new[start:start + 40]
+        for start in range(0, len(new), 20):
+            chunk = new[start:start + 20]
             try:
                 got = classify_llm(chunk, api_key)
                 labels.update({start + k: v for k, v in got.items()})
