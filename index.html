@@ -142,7 +142,7 @@ select.in{border:0;font-family:var(--mono);font-size:12.5px;cursor:pointer}
     <div class="txt">
       <p><b>What this is.</b> An origination tool from the sell side's point of view: which Canadian issuers are likely to come to market, with what product, and which banks already have the relationship.</p>
       <p><b>1) Prospects.</b> Issuers with a sourced trigger (sponsor sell-down, acquisition funding, IPO filing, lock-up, management statement). Strength 1–5 is set by rule from the trigger type: IPO filed / live deal / repeated sponsor sell-down 5, sponsor overhang 4, strategic-holder sell-down / post-IPO supply / pending acquisition / IPO readiness 3, management statement 2, recently raised 1. Product, size and timing are analyst estimates and are labelled as such.</p>
-      <p><b>Bank lens.</b> Pick a bank and every prospect with a live trigger is tagged DEFEND (bank was on a recent equity syndicate), ADJACENT (relationship only through debt, lending or ATM-free DCM roles: the way in) or WHITESPACE (no relationship found in public data, which can also mean a data gap). Est. fee wallet = midpoint size × assumed gross spread (IPO 4.5%, primary 3.5%, secondary 3.0%, ATM 1.5%, convertible 4.0%). Spreads vary by deal; treat as order-of-magnitude.</p>
+      <p><b>Bank lens.</b> Pick a bank and every prospect with a live trigger is tagged DEFEND · LEAD (bank was lead-left, i.e. first-named bookrunner, on a recent equity deal), DEFEND (bank was a joint bookrunner or co-manager), ADJACENT (relationship only through debt, lending or ATM-free DCM roles: the way in) or WHITESPACE (no relationship found in public data, which can also mean a data gap). Est. fee wallet = midpoint size × assumed gross spread (IPO 4.5%, primary 3.5%, secondary 3.0%, ATM 1.5%, convertible 4.0%). Spreads vary by deal; treat as order-of-magnitude.</p>
       <p><b>2) Coverage.</b> Relationship strength by issuer and bank. Built automatically from SEC filings (EDGAR full-text search, roles extracted by an LLM), newswire syndicate lists and this site's deal tape. Weights: lead-left 5, joint bookrunner 4, ATM agent / admin agent / lead arranger 3, co-manager / underwriter 2, lender 1; equity roles ×1.5; older deals decay.</p>
       <p><b>3) Deals.</b> Verified Canadian equity offerings with bookrunner credit. <b>4) Live.</b> Newswire scraper, every 6h, LLM-classified, unverified until checked.</p>
       <p class="dm">Public sources only (no SEDAR+ scraping, no licensed data). Not affiliated with any financial institution. Not investment advice.</p>
@@ -181,7 +181,8 @@ const decay=d=>{const y=+(d||"2023").slice(0,4);return y>=2026?1:y==2025?.75:y==
 let REL={};
 function addRel(co,bank,role,event,date,src,note){const b=normBank(bank);if(!b)return;
   const w=(ROLEW[role]||1)*(EQ.test(event||"")?1.5:1)*decay(date);
-  (REL[co]=REL[co]||{});(REL[co][b]=REL[co][b]||{score:0,eq:0,items:[]});REL[co][b].score+=w;if(EQ.test(event||""))REL[co][b].eq+=w;REL[co][b].items.push({role,event,date,src,note})}
+  (REL[co]=REL[co]||{});const x=(REL[co][b]=REL[co][b]||{score:0,eq:0,ll:0,jb:0,cm:0,items:[]});x.score+=w;
+  if(EQ.test(event||"")){x.eq+=w;if(role==="Lead-left bookrunner")x.ll++;else if(role==="Joint bookrunner")x.jb++;else x.cm++}REL[co][b].items.push({role,event,date,src,note})}
 function buildRel(R,D,P){REL={};
   if(R&&R.companies)for(const[co,v]of Object.entries(R.companies))for(const e of v.events||[])for(const b of e.banks||[])addRel(co,b.bank,b.role,e.event,e.date,e.source,e.size);
   if(D)for(const d of D.deals){const co=d.issuer.replace(/\s*\(.*\)/,"");const ev=/IPO/i.test(d.type)?"IPO":/second/i.test(d.type)?"Secondary":"Equity offering";
@@ -201,24 +202,24 @@ function renderProspects(){
   const P=P0;if(!P)return;const F=P.fee_assumptions;
   P.prospects.forEach(p=>p.strength=strengthOf(p));
   const rows=P.prospects.map(p=>{const r=relOf(p.name),w=wallet(p,F),v=LENS&&r[LENS];
-    const lens=!LENS||p.strength<=1?"":v&&v.eq>0?"DEFEND":v?"ADJACENT":"WHITESPACE";return{p,r,w,lens}});
+    const lens=!LENS||p.strength<=1?"":v&&v.ll>0?"DEFEND · LEAD":v&&v.eq>0?"DEFEND":v?"ADJACENT":"WHITESPACE";return{p,r,w,lens}});
   rows.sort((a,b)=>(b.p.strength*(b.w||5))-(a.p.strength*(a.w||5)));
   let f="All";
   const head=()=>{if(!LENS)return`<div class="hl"><span>Prospects<b>${rows.length}</b></span><span>Hot / live<b class="g">${rows.filter(x=>x.p.strength>=5).length}</b></span><span>Est. wallet C$<b>${money(Math.round(rows.reduce((s,x)=>s+(x.p.strength>1&&x.w?x.w:0),0)))}</b></span><span>Lens<b class="dm">pick a bank above</b></span></div>`;
-    const d=rows.filter(x=>x.lens=="DEFEND"),ad=rows.filter(x=>x.lens=="ADJACENT"),ws=rows.filter(x=>x.lens=="WHITESPACE"),sum=a=>money(Math.round(a.reduce((s,x)=>s+(x.w||0),0)));
+    const d=rows.filter(x=>x.lens.startsWith("DEFEND")),ad=rows.filter(x=>x.lens=="ADJACENT"),ws=rows.filter(x=>x.lens=="WHITESPACE"),sum=a=>money(Math.round(a.reduce((s,x)=>s+(x.w||0),0)));
     return`<div class="hl"><span>${esc(LENS)} lens</span><span>Defend<b class="g">${d.length}</b> <b>C$${sum(d)}</b></span><span>Adjacent<b style="color:#7fb2ff">${ad.length}</b> <b>C$${sum(ad)}</b></span><span>Whitespace<b class="y">${ws.length}</b> <b>C$${sum(ws)}</b></span></div>`};
   const draw=()=>{
-    const list=rows.filter(x=>f==="All"||(f==="Defend"?x.lens=="DEFEND":f==="Adjacent"?x.lens=="ADJACENT":f==="Whitespace"?x.lens=="WHITESPACE":x.p.product.toUpperCase().includes(f.toUpperCase())));
+    const list=rows.filter(x=>f==="All"||(f==="Defend"?x.lens.startsWith("DEFEND"):f==="Adjacent"?x.lens=="ADJACENT":f==="Whitespace"?x.lens=="WHITESPACE":x.p.product.toUpperCase().includes(f.toUpperCase())));
     $("#prospects").innerHTML=head()+`<div class="flt"></div><div class="tbl pros"><div class="colh"><span>Strength</span><span>Issuer / Trigger</span><span>Product · Wallet</span></div>`+
     list.map(({p,r,w,lens})=>{const top=ranked(r).slice(0,8);
       return`<details class="r"><summary><span class="${p.strength>=4?"y":"am"}" style="letter-spacing:-1px">${"■".repeat(p.strength)}<span class="dm">${"□".repeat(5-p.strength)}</span></span>
-      <span class="c-n">${lens?`<span class="lens ${lens=="DEFEND"?"def":lens=="ADJACENT"?"adj":"ws"}">${lens}</span> `:""}${esc(p.name)}<small>${esc(p.trigger_type)} · ${esc(p.status)}</small></span>
+      <span class="c-n">${lens?`<span class="lens ${lens.startsWith("DEFEND")?"def":lens=="ADJACENT"?"adj":"ws"}">${lens}</span> `:""}${esc(p.name)}<small>${esc(p.trigger_type)} · ${esc(p.status)}</small></span>
       <span class="c-s"><span class="am">${esc(p.product.replace("Equity (acquisition funding)","Acq. equity"))}</span><br>${w?"C$"+money(Math.round(w*10)/10):'<span class="dm">—</span>'}</span></summary>
       <div class="body"><dl class="kv"><dt>Trigger</dt><dd>${esc(p.trigger)}</dd><dt>Owner</dt><dd>${esc(p.owner)}</dd>
       <dt>Likely product</dt><dd>${esc(p.product)} <span class="dm">(estimate)</span></dd>
       <dt>Size C$</dt><dd>${p.size_cad_m?money(p.size_cad_m[0])+"–"+money(p.size_cad_m[1]):"—"} ${w?`<span class="dm">· est. fees C$${money(Math.round(w*10)/10)}</span>`:""}</dd>
       <dt>Timing</dt><dd>${esc(p.timing)}</dd><dt>Angle</dt><dd>${esc(p.angle)}</dd>
-      <dt>Incumbents</dt><dd>${top.length?`<div class="chips">${top.map(([b,v])=>`<span class="chip ${b===LENS?"on":""}" title="equity ${v.eq.toFixed(1)} / total ${v.score.toFixed(1)}">${esc(b)}<b>${v.eq>0?"EQ ":"DCM "}${v.score.toFixed(1)}</b></span>`).join("")}</div>`:'<span class="dm">no public syndicate data yet</span>'}</dd></dl>
+      <dt>Incumbents</dt><dd>${top.length?`<div class="chips">${top.map(([b,v])=>`<span class="chip ${b===LENS?"on":""}" title="equity ${v.eq.toFixed(1)} / total ${v.score.toFixed(1)}">${esc(b)}<b>${v.eq>0?`LL${v.ll}·JB${v.jb}${v.cm?"·CM"+v.cm:""}`:"DCM"} ${v.score.toFixed(1)}</b></span>`).join("")}</div>`:'<span class="dm">no public syndicate data yet</span>'}</dd></dl>
       ${p.sources.map(u=>`<a class="lnk" href="${esc(u)}" target="_blank" rel="noopener">${host(u)}</a>`).join(" &nbsp;")}</div></details>`}).join("")+
     `</div><div class="legend">Strength: <span>5</span> filed / live / repeated pattern · <span>3</span> credible signal · <span>1</span> recently raised. Wallet = midpoint size × assumed spread (see Help).</div>`;
     filters("#prospects",LENS?["All","Defend","Adjacent","Whitespace"]:["All","IPO","Secondary","Acq. equity"],f,v=>{f=v=="Acq. equity"?"acquisition":v;draw()});
@@ -234,7 +235,7 @@ function renderCoverage(R){
   $("#coverage").innerHTML=`<div class="hl"><span>Issuers<b>${cos.length}</b></span><span>EDGAR events<b>${n}</b></span><span>Graph built<b>${esc((R&&R.updated)||"pending")}</b></span><span>● strong ◐ some ○ light</span></div>
   <div class="tbl mx"><table><tr><th>Issuer</th>${cols.map(c=>`<th>${esc(c.replace("National Bank","NBF").replace("Scotiabank","Scotia").replace("Morgan Stanley","MS").replace("Goldman Sachs","GS").replace("J.P. Morgan","JPM").replace("Wells Fargo","WF"))}</th>`).join("")}</tr>
   ${cos.map(([c,r])=>`<tr><td>${esc(c)}</td>${cols.map(b=>{const v=r[b];return`<td class="${b===LENS?"h":""} ${v&&v.score>=6?"y":"am"}" title="${v?esc(v.items.map(i=>i.role+" · "+i.event+" · "+(i.date||"")).join("\n")):""}">${v?dot(v.score):""}</td>`}).join("")}</tr>`).join("")}</table></div>
-  <div class="legend">Score per issuer–bank pair: role weight × <span>1.5 for equity</span> × recency. Hover a dot for the underlying roles. Sources: SEC EDGAR, newswires, deal tape.</div>`;
+  <div class="legend">Score per issuer–bank pair: role weight × <span>1.5 for equity</span> × recency. Hover a dot for the underlying roles. In Canada the big six sit on most large deals, so position matters more than presence: LL = lead-left (first-named bookrunner), JB = joint bookrunner, CM = co-manager. Sources: SEC EDGAR, newswires, deal tape.</div>`;
 }
 
 /* ---------- deals + league ---------- */

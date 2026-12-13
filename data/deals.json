@@ -58,7 +58,7 @@
    "source": "https://www.newswire.ca/news-releases/bird-announces-closing-of-253-million-bought-deal-public-offering-of-common-shares-and-the-exercise-in-full-of-over-allotment-option-897611270.html"
   },
   {
-   "date": "2026-10-08",
+   "date": "2026-09-22",
    "issuer": "Topaz Energy (secondary by Tourmaline)",
    "ticker": "TSX: TPZ",
    "type": "Bought deal secondary",
@@ -66,10 +66,24 @@
    "size_cad_m": 330.6,
    "price": 28.75,
    "status": "Closed",
-   "notes": "Tourmaline sold part of its Topaz stake; ~C$317.4M net to the seller. Tourmaline keeps the rest as an investment.",
-   "leads": [],
-   "syndicate": [],
-   "source": "https://www.newswire.ca/news-releases/tourmaline-and-topaz-announce-the-closing-of-330-6-million-bought-deal-secondary-offering-of-topaz-common-shares-821576147.html"
+   "notes": "Announced Sep 22 at C$287.5M (10M shares at C$28.75); closed Oct 8 at ~C$330.6M with the over-allotment exercised. Proceeds to Tourmaline for buybacks; Tourmaline left with ~5.4% of Topaz. Its second Topaz sell-down in a year (C$230M in Oct 2025, also led by Peters & Co. and Scotiabank).",
+   "leads": [
+    "Peters & Co.",
+    "Scotiabank"
+   ],
+   "syndicate": [
+    "BMO Capital Markets",
+    "National Bank Capital Markets",
+    "ATB Capital Markets",
+    "Canaccord Genuity",
+    "CIBC Capital Markets",
+    "J.P. Morgan",
+    "Raymond James",
+    "RBC Capital Markets",
+    "TD Securities",
+    "Tudor, Pickering, Holt & Co."
+   ],
+   "source": "https://boereport.com/2026/10/08/tourmaline-and-topaz-announces-the-closing-of-330-6-million-bought-deal-secondary-offering-of-topaz-common-shares/"
   },
   {
    "date": "2026-09-21",

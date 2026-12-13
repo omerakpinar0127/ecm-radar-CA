@@ -138,16 +138,42 @@
    "owner": "Waterous Energy Fund ~57%",
    "status": "Watch",
    "trigger_type": "Acquisition funding",
-   "trigger": "Agreed to buy Greenfire for C$2.7–2.9B incl. ~C$550M net debt (Nov 8). Cash option is uncapped (C$11/share); WEF takes stock. Closing early 2027.",
+   "trigger": "Agreed to buy Greenfire (Nov 8) for C$2.7–2.9B incl. ~C$550M net debt: 43–60M new Strathcona shares plus up to ~C$740M cash. WEF (57% of SCR, 72% of GFR) takes stock. Closing early 2027.",
    "product": "Equity (acquisition funding)",
    "size_cad_m": null,
    "timing": "Around closing, early 2027",
    "angle": "Cash needed for non-WEF holders who elect cash, plus a controlled float (WEF ~57%) that could expand via secondary later.",
    "sources": [
+    "https://boereport.com/?p=606847",
     "https://www.worldoil.com/news/2026/11/9/strathcona-to-acquire-greenfire-in-2-1-billion-oil-sands-deal/",
     "https://www.oilandgas360.com/strathcona-to-acquire-greenfire-in-2-1-billion-deal-expanding-canadian-oil-sands-production/"
    ],
-   "relationships": []
+   "relationships": [
+    {
+     "bank": "ATB",
+     "role": "Financial advisor",
+     "event": "M&A advisory",
+     "date": "2022-01-01",
+     "note": "Adviser on the Caltex acquisition (date approximate)",
+     "source": "https://hartenergy.com/new-financings/strathcona-resources-ltd-199854"
+    },
+    {
+     "bank": "BMO",
+     "role": "Financial advisor",
+     "event": "M&A advisory",
+     "date": "2022-01-01",
+     "note": "Adviser on the Caltex acquisition (date approximate)",
+     "source": "https://hartenergy.com/new-financings/strathcona-resources-ltd-199854"
+    },
+    {
+     "bank": "CIBC",
+     "role": "Financial advisor",
+     "event": "M&A advisory",
+     "date": "2022-01-01",
+     "note": "Adviser on the Caltex acquisition (date approximate)",
+     "source": "https://hartenergy.com/new-financings/strathcona-resources-ltd-199854"
+    }
+   ]
   },
   {
    "name": "American Barrick Gold",
@@ -156,16 +182,51 @@
    "owner": "Barrick Mining (selling 10–15%)",
    "status": "Filed",
    "trigger_type": "IPO filed",
-   "trigger": "Barrick filed with the SEC (Nov 10) to IPO its North American gold business; NYSE symbol ABGC. Proceeds to Barrick for return to shareholders.",
+   "trigger": "Filed an S-1 with the SEC (Nov 10) to IPO Barrick's North American gold business; NYSE: ABGC. Renaissance Capital estimates it could raise up to US$6B. Proceeds go to Barrick.",
    "product": "IPO",
    "size_cad_m": null,
    "timing": "Targeted end of 2026 / early 2027",
    "angle": "Canadian champion's carve-out with no indication of a TSX listing in the latest filing. Fight for the Canadian tranche / secondary TSX listing.",
    "sources": [
+    "https://www.renaissancecapital.com/IPO-Center/News/122666/gold-mining-carve-out-american-barrick-gold-files-for-an-estimated-6",
     "https://www.ctvnews.ca/business/article/barrick-mining-files-ipo-for-a-new-company-to-hold-its-north-american-gold-assets/",
-    "https://www.bloomberg.com/news/articles/2026-02-05/barrick-to-spin-off-north-american-gold-assets-through-ipo"
+    "https://www.bloomberg.com/news/articles/2026-02-05/barrick-to-spin-off-north-american-gold-assets-through-ipo",
+    "https://investingnews.com/barrick-names-gold-spinoff/"
    ],
-   "relationships": []
+   "relationships": [
+    {
+     "bank": "Goldman Sachs",
+     "role": "Lead-left bookrunner",
+     "event": "IPO",
+     "date": "2026-11-10",
+     "note": "Named on the S-1 / prospectus delivery",
+     "source": "https://investingnews.com/barrick-names-gold-spinoff/"
+    },
+    {
+     "bank": "BofA",
+     "role": "Joint bookrunner",
+     "event": "IPO",
+     "date": "2026-11-10",
+     "note": "Named on the S-1 / prospectus delivery",
+     "source": "https://investingnews.com/barrick-names-gold-spinoff/"
+    },
+    {
+     "bank": "Citi",
+     "role": "Joint bookrunner",
+     "event": "IPO",
+     "date": "2026-11-10",
+     "note": "Named on the S-1 / prospectus delivery",
+     "source": "https://investingnews.com/barrick-names-gold-spinoff/"
+    },
+    {
+     "bank": "RBC",
+     "role": "Joint bookrunner",
+     "event": "IPO",
+     "date": "2026-11-10",
+     "note": "Named on the S-1 / prospectus delivery",
+     "source": "https://investingnews.com/barrick-names-gold-spinoff/"
+    }
+   ]
   },
   {
    "name": "Cadillac Mines",
@@ -191,21 +252,39 @@
    "name": "Topaz Energy",
    "tsx": "TPZ",
    "sector": "Energy / Royalties",
-   "owner": "Tourmaline Oil (remaining stake)",
+   "owner": "Tourmaline Oil ~5.4% (8.43M shares) after Oct 2026 sale",
    "status": "Watch",
    "trigger_type": "Strategic holder sell-down",
-   "trigger": "Tourmaline sold C$330.6M of Topaz in a bought deal secondary (Oct 2026) and says it holds the rest for investment.",
+   "trigger": "Tourmaline has sold Topaz twice in a year (C$230M Oct 2025, C$330.6M Oct 2026) and calls it a long-term plan to reduce its position. ~5.4% left.",
    "product": "Secondary",
    "size_cad_m": [
-    250,
-    350
+    200,
+    250
    ],
    "timing": "2027",
-   "angle": "Parent has shown willingness to monetize; repeat secondary is the natural next step.",
+   "angle": "Last ~8.4M shares is one clean final block; same Peters & Co. / Scotiabank-led syndicate both times.",
    "sources": [
-    "https://www.newswire.ca/news-releases/tourmaline-and-topaz-announce-the-closing-of-330-6-million-bought-deal-secondary-offering-of-topaz-common-shares-821576147.html"
+    "https://boereport.com/2026/10/08/tourmaline-and-topaz-announces-the-closing-of-330-6-million-bought-deal-secondary-offering-of-topaz-common-shares/amp/",
+    "https://www.torys.com/work/2025/10/a41fff27-1195-4f69-90cf-f74a2c89752f"
    ],
-   "relationships": []
+   "relationships": [
+    {
+     "bank": "Peters & Co.",
+     "role": "Lead-left bookrunner",
+     "event": "Secondary",
+     "date": "2025-10-08",
+     "note": "C$230M secondary, co-led with Scotiabank",
+     "source": "https://www.torys.com/work/2025/10/a41fff27-1195-4f69-90cf-f74a2c89752f"
+    },
+    {
+     "bank": "Scotiabank",
+     "role": "Joint bookrunner",
+     "event": "Secondary",
+     "date": "2025-10-08",
+     "note": "C$230M secondary",
+     "source": "https://www.torys.com/work/2025/10/a41fff27-1195-4f69-90cf-f74a2c89752f"
+    }
+   ]
   },
   {
    "name": "Vale Base Metals",
