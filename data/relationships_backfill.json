@@ -1,0 +1,1029 @@
+{
+ "events": [
+  {
+   "issuer": "Keyera",
+   "date": "2026-06-17",
+   "event": "Equity offering",
+   "size": "$525 Million",
+   "source": "https://www.keyera.com/news-and-stories/news-releases/keyera-announces-525-million-bought-deal-offering-of-common-shares/",
+   "banks": [
+    {
+     "bank": "RBC",
+     "role": "Lead-left bookrunner"
+    },
+    {
+     "bank": "TD",
+     "role": "Joint bookrunner"
+    }
+   ],
+   "method": "backfill",
+   "verified": false
+  },
+  {
+   "issuer": "Keyera",
+   "date": "2025-06-17",
+   "event": "Equity offering",
+   "size": "$1.8 Billion",
+   "source": "https://www.keyera.com/investors/news/keyera-announces-1-8-billion-bought-deal-offering-of-subscription-receipts/",
+   "banks": [
+    {
+     "bank": "RBC",
+     "role": "Lead-left bookrunner"
+    },
+    {
+     "bank": "CIBC",
+     "role": "Joint bookrunner"
+    },
+    {
+     "bank": "National Bank",
+     "role": "Joint bookrunner"
+    },
+    {
+     "bank": "Scotiabank",
+     "role": "Joint bookrunner"
+    },
+    {
+     "bank": "TD",
+     "role": "Joint bookrunner"
+    }
+   ],
+   "method": "backfill",
+   "verified": false
+  },
+  {
+   "issuer": "AltaGas",
+   "date": "2025-11-03",
+   "event": "Equity offering",
+   "size": "$400 million bought deal of common shares (10,100,000 common shares at $39.65; closed at approximately $460 million including over-allotment)",
+   "source": "https://www.globenewswire.com/news-release/2025/11/03/3179842/0/en/AltaGas-to-Retain-MVP-as-Long-Term-Investment-Announces-400-Million-Bought-Deal-Financing.html",
+   "banks": [
+    {
+     "bank": "CIBC",
+     "role": "Lead-left bookrunner"
+    },
+    {
+     "bank": "TD",
+     "role": "Joint bookrunner"
+    },
+    {
+     "bank": "RBC",
+     "role": "Joint bookrunner"
+    },
+    {
+     "bank": "Scotiabank",
+     "role": "Joint bookrunner"
+    }
+   ],
+   "method": "backfill",
+   "verified": false
+  },
+  {
+   "issuer": "Tourmaline Oil",
+   "date": "2024-11-26",
+   "event": "Secondary",
+   "size": "$300 million (upsized from $242 million; 10,800,000 Topaz common shares at $27.80)",
+   "source": "https://boereport.com/2024/11/26/tourmaline-and-topaz-announce-upsize-to-previously-announced-bought-deal-secondary-offering-to-300-million/",
+   "banks": [
+    {
+     "bank": "Peters & Co.",
+     "role": "Lead-left bookrunner"
+    },
+    {
+     "bank": "BMO",
+     "role": "Joint bookrunner"
+    }
+   ],
+   "method": "backfill",
+   "verified": false
+  },
+  {
+   "issuer": "Tourmaline Oil",
+   "date": "2025-10-08",
+   "event": "Secondary",
+   "size": "$200 million (8,000,000 Topaz common shares at $25.10)",
+   "source": "https://boereport.com/2025/10/08/tourmaline-and-topaz-announce-200-million-bought-deal-secondary-offering-of-topaz-common-shares/",
+   "banks": [
+    {
+     "bank": "Peters & Co.",
+     "role": "Lead-left bookrunner"
+    },
+    {
+     "bank": "Scotiabank",
+     "role": "Joint bookrunner"
+    }
+   ],
+   "method": "backfill",
+   "verified": false
+  },
+  {
+   "issuer": "Tourmaline Oil",
+   "date": "2026-09-22",
+   "event": "Secondary",
+   "size": "$287.5 million (10,000,000 Topaz common shares at $28.75)",
+   "source": "https://boereport.com/2026/09/22/tourmaline-and-topaz-announce-287-5-million-bought-deal-secondary-offering-of-topaz-common-shares-and-tourmaline-announces-planned-share-repurchases-and-base-dividend-increase/",
+   "banks": [
+    {
+     "bank": "Peters & Co.",
+     "role": "Lead-left bookrunner"
+    },
+    {
+     "bank": "Scotiabank",
+     "role": "Joint bookrunner"
+    }
+   ],
+   "method": "backfill",
+   "verified": false
+  },
+  {
+   "issuer": "Topaz Energy",
+   "date": "2024-11-25",
+   "event": "Secondary",
+   "size": "$242 million (upsized to $300 million on 2024-11-26; closed at $345.28 million)",
+   "source": "https://www.newswire.ca/news-releases/tourmaline-and-topaz-announce-242-million-bought-deal-secondary-offering-of-topaz-common-shares-820567338.html",
+   "banks": [
+    {
+     "bank": "Peters & Co.",
+     "role": "Lead-left bookrunner"
+    },
+    {
+     "bank": "BMO",
+     "role": "Joint bookrunner"
+    },
+    {
+     "bank": "National Bank",
+     "role": "Co-manager"
+    },
+    {
+     "bank": "Scotiabank",
+     "role": "Co-manager"
+    },
+    {
+     "bank": "RBC",
+     "role": "Co-manager"
+    },
+    {
+     "bank": "CIBC",
+     "role": "Co-manager"
+    },
+    {
+     "bank": "TD",
+     "role": "Co-manager"
+    },
+    {
+     "bank": "ATB",
+     "role": "Co-manager"
+    },
+    {
+     "bank": "Canaccord",
+     "role": "Co-manager"
+    },
+    {
+     "bank": "Desjardins",
+     "role": "Co-manager"
+    },
+    {
+     "bank": "Tudor, Pickering, Holt & Co.",
+     "role": "Co-manager"
+    }
+   ],
+   "method": "backfill",
+   "verified": false
+  },
+  {
+   "issuer": "Topaz Energy",
+   "date": "2025-10-08",
+   "event": "Secondary",
+   "size": "$200 million",
+   "source": "https://boereport.com/2025/10/08/tourmaline-and-topaz-announce-200-million-bought-deal-secondary-offering-of-topaz-common-shares/",
+   "banks": [
+    {
+     "bank": "Peters & Co.",
+     "role": "Lead-left bookrunner"
+    },
+    {
+     "bank": "Scotiabank",
+     "role": "Joint bookrunner"
+    }
+   ],
+   "method": "backfill",
+   "verified": false
+  },
+  {
+   "issuer": "Topaz Energy",
+   "date": "2026-09-22",
+   "event": "Secondary",
+   "size": "$287.5 million",
+   "source": "https://boereport.com/2026/09/22/tourmaline-and-topaz-announce-287-5-million-bought-deal-secondary-offering-of-topaz-common-shares-and-tourmaline-announces-planned-share-repurchases-and-base-dividend-increase/",
+   "banks": [
+    {
+     "bank": "Peters & Co.",
+     "role": "Lead-left bookrunner"
+    },
+    {
+     "bank": "Scotiabank",
+     "role": "Joint bookrunner"
+    }
+   ],
+   "method": "backfill",
+   "verified": false
+  },
+  {
+   "issuer": "Emera",
+   "date": "2023-11-14",
+   "event": "ATM program",
+   "size": "up to C$600,000,000 of common shares",
+   "source": "https://investors.emera.com/news/news-details/2023/Emera-Renews-At-The-Market-Equity-Program/default.aspx",
+   "banks": [
+    {
+     "bank": "Scotiabank",
+     "role": "Sales agent"
+    },
+    {
+     "bank": "RBC",
+     "role": "Sales agent"
+    },
+    {
+     "bank": "CIBC",
+     "role": "Sales agent"
+    },
+    {
+     "bank": "TD",
+     "role": "Sales agent"
+    }
+   ],
+   "method": "backfill",
+   "verified": false
+  },
+  {
+   "issuer": "Emera",
+   "date": "2025-12-05",
+   "event": "ATM program",
+   "size": "up to C$600,000,000 of common shares",
+   "source": "https://investors.emera.com/news/news-details/2025/Emera-Renews-At-The-Market-Equity-Program/default.aspx",
+   "banks": [
+    {
+     "bank": "BMO",
+     "role": "Sales agent"
+    },
+    {
+     "bank": "RBC",
+     "role": "Sales agent"
+    },
+    {
+     "bank": "Scotiabank",
+     "role": "Sales agent"
+    }
+   ],
+   "method": "backfill",
+   "verified": false
+  },
+  {
+   "issuer": "Capital Power",
+   "date": "2024-12-10",
+   "event": "Equity offering",
+   "size": "$350 Million Bought Offering of Common Shares (5,960,000 common shares at $58.80; upsized to approximately $400 million on December 11, 2024)",
+   "source": "https://www.globenewswire.com/news-release/2024/12/10/2994976/0/en/Capital-Power-Announces-350-Million-Bought-Offering-of-Common-Shares.html",
+   "banks": [
+    {
+     "bank": "TD",
+     "role": "Lead-left bookrunner"
+    },
+    {
+     "bank": "Scotiabank",
+     "role": "Joint bookrunner"
+    }
+   ],
+   "method": "backfill",
+   "verified": false
+  },
+  {
+   "issuer": "Capital Power",
+   "date": "2025-04-14",
+   "event": "Equity offering",
+   "size": "$500 Million Offering of Common Shares (8,060,000 common shares at $43.45 for approximately $350 million public offering, plus 3,455,000 common shares for $150 million private placement to Alberta Investment Management Corporation; upsized on April 15, 2025 to 10,350,000 shares for approximately $450 million)",
+   "source": "https://www.capitalpower.com/media/media_releases/capital-power-announces-strategic-acquisition-of-two-flexible-generation-assets-in-pjm-and-a-500-million-offering-of-common-shares/",
+   "banks": [
+    {
+     "bank": "TD",
+     "role": "Lead-left bookrunner"
+    },
+    {
+     "bank": "CIBC",
+     "role": "Joint bookrunner"
+    }
+   ],
+   "method": "backfill",
+   "verified": false
+  },
+  {
+   "issuer": "Generation Mining",
+   "date": "2025-06-11",
+   "event": "Equity offering",
+   "size": "Announced as a bought deal of 27,027,027 Units at C$0.37 for up to C$10,000,000; closed June 24, 2025 at approximately $11.5 million including the full exercise of the Underwriters' option",
+   "source": "https://genmining.com/news/2025/generation-mining-closes-11.5-million-bought-deal-financing/",
+   "banks": [
+    {
+     "bank": "Stifel",
+     "role": "Lead-left bookrunner"
+    },
+    {
+     "bank": "Haywood",
+     "role": "Co-manager"
+    }
+   ],
+   "method": "backfill",
+   "verified": false
+  },
+  {
+   "issuer": "Generation Mining",
+   "date": "2026-01-07",
+   "event": "Equity offering",
+   "size": "Announced as $20,001,600 bought deal of 27,780,000 Units at $0.72; upsized to $30 million; closed January 15, 2026 at gross proceeds of $34,502,760 including full over-allotment exercise",
+   "source": "https://genmining.com/news/2026/generation-mining-closes-upsized-bought-deal-public-offering-for-gross-proceeds-of-approximately-34.5-million-including-full/",
+   "banks": [
+    {
+     "bank": "Stifel",
+     "role": "Lead-left bookrunner"
+    },
+    {
+     "bank": "BMO",
+     "role": "Co-manager"
+    },
+    {
+     "bank": "Haywood",
+     "role": "Co-manager"
+    }
+   ],
+   "method": "backfill",
+   "verified": false
+  },
+  {
+   "issuer": "Generation Mining",
+   "date": "2026-09-14",
+   "event": "Equity offering",
+   "size": "$200 million bought deal of 312,500,000 common shares at $0.64 per share (closing release cites $200 million gross proceeds for the Public Offering, plus a concurrent $240 million total with CGF private placement)",
+   "source": "https://genmining.com/news/2026/generation-mining-closes-bought-deal-public-offe-15459/",
+   "banks": [
+    {
+     "bank": "BMO",
+     "role": "Lead-left bookrunner"
+    },
+    {
+     "bank": "TD",
+     "role": "Co-manager"
+    },
+    {
+     "bank": "Haywood",
+     "role": "Co-manager"
+    },
+    {
+     "bank": "Jett Capital Advisors",
+     "role": "Co-manager"
+    },
+    {
+     "bank": "Stifel",
+     "role": "Co-manager"
+    },
+    {
+     "bank": "ING",
+     "role": "Co-manager"
+    },
+    {
+     "bank": "Velocity Trade Capital",
+     "role": "Co-manager"
+    },
+    {
+     "bank": "Ventum Financial",
+     "role": "Co-manager"
+    }
+   ],
+   "method": "backfill",
+   "verified": false
+  },
+  {
+   "issuer": "Cadillac Mines",
+   "date": "2026-07-20",
+   "event": "IPO",
+   "size": "approximately C$190 million gross proceeds to Cadillac Mines (treasury offering of 25,148,000 Offered Shares) and approximately C$173 million to selling shareholders (secondary offering of 25,080,000 Offered Shares); 50,228,000 Offered Shares in total at C$6.90 per common share and C$9.52 per special flow-through share",
+   "source": "https://www.bnnbloomberg.ca/press-releases/2026/07/20/cadillac-mines-corporation-launches-its-initial-public-offering/",
+   "banks": [
+    {
+     "bank": "BMO",
+     "role": "Lead-left bookrunner"
+    },
+    {
+     "bank": "National Bank",
+     "role": "Joint bookrunner"
+    },
+    {
+     "bank": "Stifel",
+     "role": "Joint bookrunner"
+    },
+    {
+     "bank": "Scotiabank",
+     "role": "Co-manager"
+    },
+    {
+     "bank": "Barclays",
+     "role": "Co-manager"
+    },
+    {
+     "bank": "CIBC",
+     "role": "Co-manager"
+    },
+    {
+     "bank": "Desjardins",
+     "role": "Co-manager"
+    },
+    {
+     "bank": "Ventum",
+     "role": "Co-manager"
+    }
+   ],
+   "method": "backfill",
+   "verified": false
+  },
+  {
+   "issuer": "Bird Construction",
+   "date": "2026-11-16",
+   "event": "Equity offering",
+   "size": "$200 million bought deal public offering of common shares (upsized to approximately $220 million; closed at approximately $253 million including full exercise of over-allotment option, 3,578,558 shares at $70.70)",
+   "source": "https://www.newswire.ca/news-releases/bird-announces-closing-of-253-million-bought-deal-public-offering-of-common-shares-and-the-exercise-in-full-of-over-allotment-option-897611270.html",
+   "banks": [
+    {
+     "bank": "Raymond James",
+     "role": "Lead-left bookrunner"
+    },
+    {
+     "bank": "Stifel",
+     "role": "Joint bookrunner"
+    },
+    {
+     "bank": "TD",
+     "role": "Joint bookrunner"
+    },
+    {
+     "bank": "BMO",
+     "role": "Co-manager"
+    },
+    {
+     "bank": "CIBC",
+     "role": "Co-manager"
+    },
+    {
+     "bank": "National Bank",
+     "role": "Co-manager"
+    },
+    {
+     "bank": "ATB",
+     "role": "Co-manager"
+    },
+    {
+     "bank": "Canaccord",
+     "role": "Co-manager"
+    }
+   ],
+   "method": "backfill",
+   "verified": false
+  },
+  {
+   "issuer": "Apotex Health",
+   "date": "2026-06-01",
+   "event": "IPO",
+   "size": "Launch of IPO; upsized and priced at 54,166,670 common shares at $24.00 for gross proceeds of $1,300,000,080 (later closed at 62,291,670 shares, $1,495,000,080 with over-allotment)",
+   "source": "https://www.apotex.com/global/news/news-release/2026/06/01/apotex-health-corp-launches-its-initial-public-offering",
+   "banks": [
+    {
+     "bank": "RBC",
+     "role": "Lead-left bookrunner"
+    },
+    {
+     "bank": "TD",
+     "role": "Joint bookrunner"
+    },
+    {
+     "bank": "Scotiabank",
+     "role": "Joint bookrunner"
+    },
+    {
+     "bank": "BMO",
+     "role": "Joint bookrunner"
+    },
+    {
+     "bank": "Jefferies",
+     "role": "Joint bookrunner"
+    }
+   ],
+   "method": "backfill",
+   "verified": false
+  },
+  {
+   "issuer": "Apotex Health",
+   "date": "2026-09-14",
+   "event": "Secondary",
+   "size": "$750 million bought deal secondary offering (upsized to $850 million on 2026-09-15; 25,000,000 common shares at $34.00)",
+   "source": "https://investors.apotex.com/2026-09-14-APOTEX-HEALTH-CORP-ANNOUNCES-750-MILLION-BOUGHT-DEAL-SECONDARY-OFFERING",
+   "banks": [
+    {
+     "bank": "RBC",
+     "role": "Lead-left bookrunner"
+    },
+    {
+     "bank": "TD",
+     "role": "Joint bookrunner"
+    },
+    {
+     "bank": "Scotiabank",
+     "role": "Joint bookrunner"
+    },
+    {
+     "bank": "BMO",
+     "role": "Joint bookrunner"
+    },
+    {
+     "bank": "Jefferies",
+     "role": "Joint bookrunner"
+    }
+   ],
+   "method": "backfill",
+   "verified": false
+  },
+  {
+   "issuer": "Apotex Health",
+   "date": "2026-12-07",
+   "event": "Secondary",
+   "size": "Approximately $653 million bought deal secondary offering and concurrent block trade (14,296,901 common shares at $36.25 under the bought deal)",
+   "source": "https://www.newswire.ca/news-releases/apotex-health-corp-announces-approximately-653-million-bought-deal-secondary-offering-and-concurrent-block-trade-816189613.html",
+   "banks": [
+    {
+     "bank": "RBC",
+     "role": "Lead-left bookrunner"
+    },
+    {
+     "bank": "TD",
+     "role": "Joint bookrunner"
+    },
+    {
+     "bank": "Scotiabank",
+     "role": "Joint bookrunner"
+    },
+    {
+     "bank": "BMO",
+     "role": "Joint bookrunner"
+    },
+    {
+     "bank": "Jefferies",
+     "role": "Joint bookrunner"
+    }
+   ],
+   "method": "backfill",
+   "verified": false
+  },
+  {
+   "issuer": "Groupe Dynamite",
+   "date": "2024-11-20",
+   "event": "IPO",
+   "size": "14,285,715 subordinate voting shares at a price of $21 per share",
+   "source": "https://investors.groupedynamite.com/2024-11-20-GROUPE-DYNAMITE-PRICES-INITIAL-PUBLIC-OFFERING-OF-SUBORDINATE-VOTING-SHARES",
+   "banks": [
+    {
+     "bank": "Goldman Sachs",
+     "role": "Lead-left bookrunner"
+    },
+    {
+     "bank": "BMO",
+     "role": "Joint bookrunner"
+    },
+    {
+     "bank": "RBC",
+     "role": "Joint bookrunner"
+    },
+    {
+     "bank": "TD",
+     "role": "Joint bookrunner"
+    },
+    {
+     "bank": "Barclays",
+     "role": "Joint bookrunner"
+    },
+    {
+     "bank": "Desjardins",
+     "role": "Joint bookrunner"
+    },
+    {
+     "bank": "National Bank",
+     "role": "Joint bookrunner"
+    },
+    {
+     "bank": "Scotia",
+     "role": "Joint bookrunner"
+    },
+    {
+     "bank": "Canaccord",
+     "role": "Co-manager"
+    },
+    {
+     "bank": "CIBC",
+     "role": "Co-manager"
+    },
+    {
+     "bank": "Stifel",
+     "role": "Co-manager"
+    }
+   ],
+   "method": "backfill",
+   "verified": false
+  },
+  {
+   "issuer": "Groupe Dynamite",
+   "date": "2026-04-20",
+   "event": "Secondary",
+   "size": "2,700,000 subordinate voting shares at an offering price of $93.00 per Offered Share, for aggregate gross proceeds of approximately $251 million",
+   "source": "https://www.globenewswire.com/news-release/2026/04/20/3277522/0/en/groupe-dynamite-announces-251-million-secondary-offering-of-subordinate-voting-shares-and-51-million-share-buyback.html",
+   "banks": [
+    {
+     "bank": "BMO",
+     "role": "Lead-left bookrunner"
+    },
+    {
+     "bank": "Desjardins",
+     "role": "Joint bookrunner"
+    },
+    {
+     "bank": "National Bank",
+     "role": "Joint bookrunner"
+    },
+    {
+     "bank": "RBC",
+     "role": "Joint bookrunner"
+    },
+    {
+     "bank": "TD",
+     "role": "Joint bookrunner"
+    },
+    {
+     "bank": "Canaccord",
+     "role": "Co-manager"
+    },
+    {
+     "bank": "Stifel",
+     "role": "Co-manager"
+    },
+    {
+     "bank": "Barclays",
+     "role": "Co-manager"
+    },
+    {
+     "bank": "CIBC",
+     "role": "Co-manager"
+    },
+    {
+     "bank": "Goldman Sachs",
+     "role": "Co-manager"
+    },
+    {
+     "bank": "Raymond James",
+     "role": "Co-manager"
+    },
+    {
+     "bank": "Scotiabank",
+     "role": "Co-manager"
+    },
+    {
+     "bank": "UBS",
+     "role": "Co-manager"
+    }
+   ],
+   "method": "backfill",
+   "verified": false
+  },
+  {
+   "issuer": "Definity Financial",
+   "date": "2025-05-27",
+   "event": "Equity offering",
+   "size": "approximately $281 million (4,210,000 Common Shares at $66.65, bought deal private placement)",
+   "source": "https://www.newswire.ca/news-releases/definity-financial-corporation-announces-agreement-to-acquire-canadian-operations-of-travelers-for-3-3-billion-and-concurrent-351-million-private-placements-of-common-shares-819655680.html",
+   "banks": [
+    {
+     "bank": "RBC",
+     "role": "Lead-left bookrunner"
+    }
+   ],
+   "method": "backfill",
+   "verified": false
+  },
+  {
+   "issuer": "Definity Financial",
+   "date": "2025-05-28",
+   "event": "Equity offering",
+   "size": "approximately $309 million (4,631,000 Common Shares at $66.65, bought deal basis; upsized from the May 27 deal, with a concurrent HOOPP private placement of approximately $77 million; total described as $385 million)",
+   "source": "https://www.definityfinancial.com/English/newsroom/news-releases/news-details/2025/Definity-Announces-Increased-Size-of-Previously-Announced-Private-Placements-of-Common-Shares-to-385-million/default.aspx",
+   "banks": [
+    {
+     "bank": "RBC",
+     "role": "Lead-left bookrunner"
+    }
+   ],
+   "method": "backfill",
+   "verified": false
+  },
+  {
+   "issuer": "Chartwell Retirement Residences",
+   "date": "2026-12-10",
+   "event": "Equity offering",
+   "size": "$750 million bought deal of 37,130,000 Trust Units at $20.20 per unit, with an over-allotment option of up to an additional 15%",
+   "source": "https://www.globenewswire.com/news-release/2026/12/10/3419641/0/en/chartwell-retirement-residences-to-acquire-portfolio-of-27-retirement-residences-for-2-55-billion-from-psp-investments-and-announces-750-million-bought-deal-offering-of-trust-units.html",
+   "banks": [
+    {
+     "bank": "CIBC",
+     "role": "Lead-left bookrunner"
+    },
+    {
+     "bank": "TD",
+     "role": "Joint bookrunner"
+    },
+    {
+     "bank": "RBC",
+     "role": "Joint bookrunner"
+    },
+    {
+     "bank": "Scotiabank",
+     "role": "Joint bookrunner"
+    }
+   ],
+   "method": "backfill",
+   "verified": false
+  },
+  {
+   "issuer": "Chartwell Retirement Residences",
+   "date": "2025-08-07",
+   "event": "ATM program",
+   "size": "ATM program increased (amending agreement to the November 14, 2024 equity distribution agreement); aggregate sale price increased to $500 million per Canadian Lawyer summary",
+   "source": "https://s23.q4cdn.com/371771841/files/doc_financials/2025/q2/v2/Q2-2025_Results-Press-Release-August-7-2025.pdf",
+   "banks": [
+    {
+     "bank": "TD",
+     "role": "Sales agent"
+    },
+    {
+     "bank": "Scotiabank",
+     "role": "Sales agent"
+    }
+   ],
+   "method": "backfill",
+   "verified": false
+  },
+  {
+   "issuer": "Chartwell Retirement Residences",
+   "date": "2025-11-06",
+   "event": "ATM program",
+   "size": "up to $500.0 million of Trust Units",
+   "source": "https://www.newswire.ca/news-releases/chartwell-announces-third-quarter-2025-results-provides-an-update-on-growth-and-portfolio-optimization-activities-and-renews-at-the-market-program-899262099.html",
+   "banks": [
+    {
+     "bank": "TD",
+     "role": "Sales agent"
+    },
+    {
+     "bank": "Scotiabank",
+     "role": "Sales agent"
+    },
+    {
+     "bank": "RBC",
+     "role": "Sales agent"
+    }
+   ],
+   "method": "backfill",
+   "verified": false
+  },
+  {
+   "issuer": "Chartwell Retirement Residences",
+   "date": "2026-05-07",
+   "event": "ATM program",
+   "size": "up to $500.0 million of Trust Units",
+   "source": "https://finance.yahoo.com/sectors/healthcare/articles/chartwell-announces-strong-first-quarter-211000948.html",
+   "banks": [
+    {
+     "bank": "TD",
+     "role": "Sales agent"
+    },
+    {
+     "bank": "Scotiabank",
+     "role": "Sales agent"
+    },
+    {
+     "bank": "RBC",
+     "role": "Sales agent"
+    }
+   ],
+   "method": "backfill",
+   "verified": false
+  },
+  {
+   "issuer": "Rockpoint Gas Storage",
+   "date": "2025-10-08",
+   "event": "IPO",
+   "size": "32,000,000 class \"A\" common shares at a price of C$22.00 per Class A Share for gross proceeds of approximately C$704,000,000 (upsized from 22,000,000 shares)",
+   "source": "https://energynow.ca/2025/10/rockpoint-gas-storage-inc-prices-upsized-initial-public-offering/",
+   "banks": [
+    {
+     "bank": "RBC",
+     "role": "Lead-left bookrunner"
+    },
+    {
+     "bank": "J.P. Morgan",
+     "role": "Joint bookrunner"
+    },
+    {
+     "bank": "Wells Fargo",
+     "role": "Co-manager"
+    },
+    {
+     "bank": "BMO",
+     "role": "Co-manager"
+    },
+    {
+     "bank": "CIBC",
+     "role": "Co-manager"
+    },
+    {
+     "bank": "National Bank",
+     "role": "Co-manager"
+    },
+    {
+     "bank": "Scotiabank",
+     "role": "Co-manager"
+    },
+    {
+     "bank": "TD",
+     "role": "Co-manager"
+    },
+    {
+     "bank": "ATB",
+     "role": "Co-manager"
+    },
+    {
+     "bank": "Desjardins",
+     "role": "Co-manager"
+    },
+    {
+     "bank": "Peters & Co.",
+     "role": "Co-manager"
+    }
+   ],
+   "method": "backfill",
+   "verified": false
+  },
+  {
+   "issuer": "Rockpoint Gas Storage",
+   "date": "2026-02-17",
+   "event": "Secondary",
+   "size": "C$427 MILLION SECONDARY BOUGHT DEAL OFFERING: 15,260,000 Class A Shares at C$28.00 per Class A Share (total gross proceeds of approximately C$427 million; 1,140,000-share over-allotment option; closed at C$459 million including over-allotment)",
+   "source": "https://www.torys.com/en/work/2026/02/b54e1c25-9f29-4ba7-a740-15a159bf999b",
+   "banks": [
+    {
+     "bank": "RBC",
+     "role": "Lead-left bookrunner"
+    },
+    {
+     "bank": "J.P. Morgan",
+     "role": "Joint bookrunner"
+    },
+    {
+     "bank": "BMO",
+     "role": "Co-manager"
+    },
+    {
+     "bank": "CIBC",
+     "role": "Co-manager"
+    },
+    {
+     "bank": "National Bank",
+     "role": "Co-manager"
+    },
+    {
+     "bank": "Scotiabank",
+     "role": "Co-manager"
+    },
+    {
+     "bank": "TD",
+     "role": "Co-manager"
+    },
+    {
+     "bank": "Wells Fargo",
+     "role": "Co-manager"
+    },
+    {
+     "bank": "ATB",
+     "role": "Co-manager"
+    },
+    {
+     "bank": "Desjardins",
+     "role": "Co-manager"
+    },
+    {
+     "bank": "Peters & Co.",
+     "role": "Co-manager"
+    }
+   ],
+   "method": "backfill",
+   "verified": false
+  },
+  {
+   "issuer": "Elevate Service Group",
+   "date": "2026-12-03",
+   "event": "Equity offering",
+   "size": "$15,000,000 (6,000,000 common shares at $2.50; bought deal LIFE offering)",
+   "source": "https://stockhouse.com/news/press-releases/2026/12/03/elevate-service-group-announces-15-million-bought-deal-life-offering",
+   "banks": [
+    {
+     "bank": "Beacon",
+     "role": "Lead-left bookrunner"
+    }
+   ],
+   "method": "backfill",
+   "verified": false
+  },
+  {
+   "issuer": "Elevate Service Group",
+   "date": "2026-12-04",
+   "event": "Equity offering",
+   "size": "$18,000,000 (7,200,000 common shares at $2.50; upsized bought deal LIFE offering)",
+   "source": "https://stockhouse.com/news/press-releases/2026/12/04/elevate-service-group-announces-upsize-of-bought-deal-life-offering-to-18",
+   "banks": [
+    {
+     "bank": "Beacon",
+     "role": "Lead-left bookrunner"
+    },
+    {
+     "bank": "Raymond James",
+     "role": "Co-manager"
+    },
+    {
+     "bank": "Canaccord",
+     "role": "Co-manager"
+    }
+   ],
+   "method": "backfill",
+   "verified": false
+  },
+  {
+   "issuer": "Elevate Service Group",
+   "date": "2026-06-25",
+   "event": "Equity offering",
+   "size": "$7 million (3,685,000 common shares at $1.90; bought deal private placement)",
+   "source": "https://finance.yahoo.com/markets/stocks/articles/elevate-group-announces-7-million-201100690.html",
+   "banks": [
+    {
+     "bank": "Beacon",
+     "role": "Lead-left bookrunner"
+    }
+   ],
+   "method": "backfill",
+   "verified": false
+  }
+ ],
+ "done": [
+  "Keyera",
+  "AltaGas",
+  "Tourmaline Oil",
+  "Topaz Energy",
+  "Emera",
+  "Hydro One",
+  "Capital Power",
+  "Northland Power",
+  "Generation Mining",
+  "Cadillac Mines",
+  "Bird Construction",
+  "Apotex Health",
+  "Groupe Dynamite",
+  "Element Fleet Management",
+  "Definity Financial",
+  "Chartwell Retirement Residences",
+  "Rockpoint Gas Storage",
+  "Elevate Service Group",
+  "Strathcona Resources"
+ ],
+ "updated": "2026-12-13 20:01 UTC",
+ "log": [
+  "Keyera: 2 financings",
+  "AltaGas: 1 financings",
+  "Tourmaline Oil: 3 financings",
+  "Topaz Energy: 3 financings",
+  "Emera: 2 financings",
+  "Hydro One: 0 financings",
+  "Capital Power: 2 financings",
+  "Northland Power: 0 financings",
+  "Generation Mining: 3 financings",
+  "Cadillac Mines: 1 financings",
+  "Bird Construction: 1 financings",
+  "Apotex Health: 3 financings",
+  "Groupe Dynamite: 2 financings",
+  "Element Fleet Management: 0 financings",
+  "Definity Financial: 2 financings",
+  "Chartwell Retirement Residences: 4 financings",
+  "Rockpoint Gas Storage: 2 financings",
+  "Elevate Service Group: 3 financings",
+  "Strathcona Resources: 0 financings"
+ ]
+}
