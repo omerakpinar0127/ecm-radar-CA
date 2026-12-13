@@ -1,3 +1,4 @@
+# v1.1
 """ECM Radar scraper.
 
 Pulls Canadian equity-deal and IPO-signal headlines from Google News RSS
