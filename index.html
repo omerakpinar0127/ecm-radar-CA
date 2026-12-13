@@ -3,174 +3,193 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>ECM Radar · Canada</title>
-<meta name="description" content="Canadian equity capital markets tracker: recent deals, an IPO pipeline radar from public signals, and a live auto-updating feed.">
-<meta name="theme-color" content="#0f1720">
+<title>ECMR · Canada Equity Monitor</title>
+<meta name="description" content="Canadian ECM monitor: equity deals, IPO pipeline signals, live newswire feed.">
+<meta name="theme-color" content="#000000">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#f6f5f1;--card:#fff;--ink:#14181d;--mute:#69707a;--line:#e4e1d9;--acc:#0b6e5f;--acc2:#e8f3f0;--warn:#a15c00;--warnbg:#fbf1e2;--hot:#b3261e}
-@media (prefers-color-scheme:dark){:root{--bg:#0f1720;--card:#17212c;--ink:#eef1f4;--mute:#97a1ad;--line:#26323f;--acc:#4fc3a9;--acc2:#16302c;--warn:#f0b35a;--warnbg:#2e2414;--hot:#ff7a70}}
-*{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.45 -apple-system,BlinkMacSystemFont,"Segoe UI",Inter,Roboto,sans-serif;-webkit-font-smoothing:antialiased}
-header{padding:22px 18px 8px;max-width:760px;margin:0 auto}
-h1{font:700 26px/1.1 Georgia,"Times New Roman",serif;margin:0;letter-spacing:-.3px}
-h1 span{color:var(--acc)}
-.sub{color:var(--mute);font-size:13px;margin-top:6px}
-nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
-nav .in{max-width:760px;margin:0 auto;display:flex;gap:4px;padding:8px 12px;overflow-x:auto;scrollbar-width:none}
-nav button{flex:0 0 auto;border:0;background:none;color:var(--mute);font:600 14px/1 inherit;padding:9px 12px;border-radius:999px;cursor:pointer}
-nav button.on{background:var(--ink);color:var(--bg)}
-main{max-width:760px;margin:0 auto;padding:14px 12px 40px}
-.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-bottom:14px}
-.stat{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px 12px}
-.stat b{display:block;font-size:19px;font-variant-numeric:tabular-nums}
-.stat small{color:var(--mute);font-size:11.5px}
-.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px;margin-bottom:10px}
-.row{display:flex;justify-content:space-between;gap:10px;align-items:flex-start}
-.name{font-weight:700;font-size:16px}
-.meta{color:var(--mute);font-size:12.5px;margin-top:2px}
-.size{font-weight:700;font-size:17px;white-space:nowrap;font-variant-numeric:tabular-nums}
-.tags{display:flex;flex-wrap:wrap;gap:5px;margin-top:9px}
-.tag{font-size:11.5px;padding:3px 8px;border-radius:999px;background:var(--acc2);color:var(--acc);font-weight:600}
-.tag.w{background:var(--warnbg);color:var(--warn)}
-.tag.g{background:transparent;border:1px solid var(--line);color:var(--mute);font-weight:500}
-.notes{margin:9px 0 0;font-size:13.5px}
-.banks{font-size:12.5px;margin-top:8px;color:var(--mute)}
-.banks b{color:var(--ink);font-weight:600}
-a{color:var(--acc)}
-.src{font-size:12px;margin-top:8px;display:inline-block}
-details{margin-top:8px}
-summary{cursor:pointer;font-size:13px;color:var(--acc);font-weight:600}
-.sig{border-left:3px solid var(--line);padding:4px 0 4px 10px;margin:8px 0;font-size:13.5px}
-.sig .t{font-size:11.5px;color:var(--mute);text-transform:uppercase;letter-spacing:.4px;font-weight:600}
-.sig.neg{border-color:var(--warn)}
-.score{display:flex;gap:3px;margin-top:4px}
-.score i{width:14px;height:6px;border-radius:3px;background:var(--line)}
-.score i.f{background:var(--acc)}
-.score.hot i.f{background:var(--hot)}
-.why{font-size:13.5px;margin-top:9px}
-.note{font-size:12.5px;color:var(--mute);margin:2px 2px 12px}
-.filters{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:10px}
-.filters button{border:1px solid var(--line);background:var(--card);color:var(--ink);font:500 12.5px inherit;padding:6px 10px;border-radius:999px;cursor:pointer}
-.filters button.on{border-color:var(--acc);color:var(--acc);font-weight:700}
-.bar{height:8px;border-radius:4px;background:var(--acc);margin-top:5px}
-.lt{display:grid;grid-template-columns:1fr auto;gap:2px 10px;align-items:center}
-.empty{text-align:center;color:var(--mute);padding:30px 10px;font-size:14px}
-footer{max-width:760px;margin:0 auto;padding:0 18px 30px;color:var(--mute);font-size:11.5px;line-height:1.5}
+:root{--bg:#000;--amb:#ffa028;--wht:#e8e8e8;--dim:#8a8a8a;--grn:#4af626;--red:#ff4040;--blu:#1e4e9c;--bar:#0d1f3d;--yel:#f5e400;--line:#2a2a2a}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{background:var(--bg)}
+body{color:var(--wht);font:12.5px/1.45 "IBM Plex Mono",Menlo,Consolas,monospace;-webkit-font-smoothing:antialiased;text-transform:none}
+a{color:var(--amb);text-decoration:none}
+.wrap{max-width:900px;margin:0 auto}
+/* top bars */
+.top{display:flex;justify-content:space-between;background:var(--amb);color:#000;font-weight:700;padding:3px 8px;font-size:12px}
+.cmd{display:flex;gap:8px;align-items:center;padding:6px 8px;border-bottom:1px solid var(--line);font-size:13px}
+.cmd .in{color:var(--yel);font-weight:600}
+.cmd .go{background:var(--yel);color:#000;font-weight:700;padding:0 5px}
+.cmd .cur{display:inline-block;width:7px;height:13px;background:var(--yel);vertical-align:-2px;animation:b 1s steps(1) infinite}
+@keyframes b{50%{opacity:0}}
+.fk{display:flex;overflow-x:auto;scrollbar-width:none;border-bottom:1px solid var(--line);position:sticky;top:0;background:#000;z-index:5}
+.fk button{flex:0 0 auto;border:0;background:none;color:var(--amb);font:600 12.5px "IBM Plex Mono",monospace;padding:8px 10px;cursor:pointer;border-right:1px solid var(--line)}
+.fk button b{color:var(--wht);font-weight:600}
+.fk button.on{background:var(--amb);color:#000}
+.fk button.on b{color:#000}
+.hdr{background:var(--blu);color:#fff;font-weight:600;padding:3px 8px;display:flex;justify-content:space-between;margin-top:8px}
+.sub{color:var(--dim);padding:4px 8px 6px;font-size:11.5px}
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(3,1fr);border-bottom:1px solid var(--line)}
+.stats div{padding:6px 8px;border-right:1px solid var(--line)}
+.stats div:last-child{border-right:0}
+.stats small{display:block;color:var(--amb);font-size:10.5px;letter-spacing:.3px}
+.stats b{font-size:16px;font-weight:600}
+/* filters */
+.flt{display:flex;gap:0;border-bottom:1px solid var(--line);overflow-x:auto}
+.flt button{border:0;border-right:1px solid var(--line);background:none;color:var(--dim);font:500 11.5px "IBM Plex Mono",monospace;padding:5px 9px;cursor:pointer}
+.flt button.on{color:var(--yel);background:#1a1a00}
+/* rows */
+.colh{display:grid;grid-template-columns:62px 1fr 76px;gap:6px;padding:4px 8px;color:var(--amb);font-size:10.5px;border-bottom:1px solid var(--line);letter-spacing:.3px}
+details.r{border-bottom:1px solid var(--line)}
+details.r:nth-of-type(even){background:#0a0a0a}
+details.r summary{list-style:none;display:grid;grid-template-columns:62px 1fr 76px;gap:6px;padding:6px 8px;cursor:pointer}
+details.r summary::-webkit-details-marker{display:none}
+details.r[open] summary{background:var(--bar)}
+.c-d{color:var(--dim)}
+.c-n{color:var(--wht);font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.c-n small{display:block;color:var(--dim);font-weight:400;font-size:11px}
+.c-s{text-align:right;color:var(--wht);font-weight:600;font-variant-numeric:tabular-nums}
+.c-s small{display:block;font-weight:400;font-size:11px}
+.g{color:var(--grn)}.rd{color:var(--red)}.y{color:var(--yel)}.am{color:var(--amb)}.dm{color:var(--dim)}
+.body{padding:4px 8px 10px 76px;font-size:12px}
+.kv{display:grid;grid-template-columns:96px 1fr;gap:1px 8px;margin-top:4px}
+.kv dt{color:var(--amb)}
+.kv dd{color:var(--wht)}
+.sig{margin-top:7px;padding-left:8px;border-left:2px solid var(--blu)}
+.sig.neg{border-color:var(--red)}
+.sig .t{color:var(--amb);font-size:11px}
+.lnk{display:inline-block;margin-top:6px;color:var(--amb)}
+.lnk:before{content:"> "}
+.score{letter-spacing:-1px}
+/* banks */
+.bk{display:grid;grid-template-columns:22px 1fr 54px 80px;gap:6px;padding:5px 8px;border-bottom:1px solid var(--line);align-items:center}
+.bk .bar{height:4px;background:var(--amb);margin-top:3px}
+.txt{padding:8px;font-size:12px;border-bottom:1px solid var(--line)}
+.txt p{margin-bottom:8px}
+.txt b{color:var(--amb);font-weight:600}
+.empty{padding:20px 8px;color:var(--dim)}
+footer{color:var(--dim);font-size:10.5px;padding:10px 8px 30px;border-top:1px solid var(--line);margin-top:14px}
 .hidden{display:none}
+@media (max-width:420px){.body{padding-left:8px}.kv{grid-template-columns:84px 1fr}}
 </style>
 </head>
 <body>
-<header>
-  <h1>ECM Radar <span>·</span> Canada</h1>
-  <div class="sub">Canadian equity deals, IPO pipeline signals, and a live feed. Built by Omer Akpinar · <span id="upd"></span></div>
-</header>
-<nav><div class="in">
-  <button data-t="deals" class="on">Deals</button>
-  <button data-t="pipeline">IPO Pipeline</button>
-  <button data-t="live">Live feed</button>
-  <button data-t="banks">Banks</button>
-  <button data-t="about">About</button>
-</div></nav>
-<main>
+<div class="wrap">
+  <div class="top"><span>ECMR · CANADA EQUITY MONITOR</span><span id="clk"></span></div>
+  <div class="cmd"><span class="in">ECMR CA</span><span class="go">&lt;GO&gt;</span><span class="cur"></span><span class="dm" style="margin-left:auto;font-size:11px">O. AKPINAR</span></div>
+  <div class="fk">
+    <button data-t="deals" class="on"><b>1)</b> DEALS</button>
+    <button data-t="pipeline"><b>2)</b> IPO PIPE</button>
+    <button data-t="live"><b>3)</b> LIVE</button>
+    <button data-t="banks"><b>4)</b> BANKS</button>
+    <button data-t="about"><b>5)</b> HELP</button>
+  </div>
   <section id="deals"></section>
   <section id="pipeline" class="hidden"></section>
   <section id="live" class="hidden"></section>
   <section id="banks" class="hidden"></section>
   <section id="about" class="hidden">
-    <div class="card">
-      <div class="name">What this is</div>
-      <p class="notes"><b>Deals</b>: notable Canadian equity offerings (IPOs, bought deals, secondaries), each checked against its press release or filing.</p>
-      <p class="notes"><b>IPO Pipeline</b>: companies showing public signs of a future listing, such as filings, management statements, standalone management teams, or sponsor hold periods. Scored 1–5 on how concrete the signals are. Counter-signals are shown too.</p>
-      <p class="notes"><b>Live feed</b>: a scraper runs every 6 hours on GitHub Actions. It pulls newswire and news headlines, classifies them with an LLM (falling back to keyword rules), and publishes them here marked <i>auto-detected</i> until checked.</p>
-      <p class="notes"><b>Banks</b>: lead/bookrunner appearances across the deals tracked here. It reflects this sample only and is not a market league table.</p>
-      <p class="notes" style="color:var(--mute)">Public sources only. Not affiliated with any financial institution. Not investment advice.</p>
+    <div class="hdr"><span>HELP</span><span>ECMR</span></div>
+    <div class="txt">
+      <p><b>1) DEALS</b> Canadian equity offerings: IPOs, bought deals, secondaries. Every entry checked against its press release or filing. Tap a row for detail.</p>
+      <p><b>2) IPO PIPE</b> Companies showing public signs of a future listing: filings, management statements, standalone teams, sponsor hold periods. Scored 1–5 on how concrete the signals are. Counter-signals shown in red.</p>
+      <p><b>3) LIVE</b> Scraper runs every 6h on GitHub Actions. Pulls newswire and news headlines, classifies them with an LLM (keyword rules as fallback). Everything is AUTO until verified by hand.</p>
+      <p><b>4) BANKS</b> Lead/bookrunner credit across tracked deals, size split equally among bookrunners. Sample only, not a market league table.</p>
+      <p class="dm">Public sources only. Not affiliated with any financial institution or data provider. Not investment advice.</p>
     </div>
   </section>
-</main>
-<footer>Sources linked on every entry. Sizes in C$ millions unless noted; deal sizes include over-allotment where exercised.</footer>
+  <footer>ECMR · Built by Omer Akpinar · Sources linked on every entry · C$ unless noted · Sizes include over-allotment where exercised · <span id="upd"></span></footer>
+</div>
 <script>
 const $=s=>document.querySelector(s);
 const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
-const money=m=>m==null?"":(m>=1000?`C$${(m/1000).toFixed(m%1000?2:1).replace(/\.?0+$/,"")}B`:`C$${m%1?m.toFixed(1):m}M`);
-const fdate=d=>d?new Date(d+"T12:00:00").toLocaleDateString("en-CA",{month:"short",day:"numeric",year:"numeric"}):"";
-const host=u=>{try{return new URL(u).hostname.replace(/^www\./,"")}catch{return"source"}};
+const money=m=>m==null?"—":(m>=1000?(m/1000).toFixed(2).replace(/0$/,"")+"B":(m%1?m.toFixed(1):m)+"M");
+const MON=["JAN","FEB","MAR","APR","MAY","JUN","JUL","AUG","SEP","OCT","NOV","DEC"];
+const fd=d=>{if(!d)return"—";const[y,m,dd]=d.split("-");return`${dd} ${MON[+m-1]} ${y.slice(2)}`};
+const host=u=>{try{return new URL(u).hostname.replace(/^www\./,"").toUpperCase()}catch{return"SOURCE"}};
 async function j(p){try{const r=await fetch(p+"?v="+Date.now());return await r.json()}catch(e){return null}}
 
-document.querySelectorAll("nav button").forEach(b=>b.onclick=()=>{
-  document.querySelectorAll("nav button").forEach(x=>x.classList.toggle("on",x===b));
-  document.querySelectorAll("main section").forEach(s=>s.classList.toggle("hidden",s.id!==b.dataset.t));
-  scrollTo({top:0});
-});
+function tick(){const n=new Date();$("#clk").textContent=n.toLocaleString("en-CA",{timeZone:"America/Toronto",hour:"2-digit",minute:"2-digit",second:"2-digit",hour12:false})+" TOR"}
+tick();setInterval(tick,1000);
+
+const keys={1:"deals",2:"pipeline",3:"live",4:"banks",5:"about"};
+function go(t){document.querySelectorAll(".fk button").forEach(x=>x.classList.toggle("on",x.dataset.t===t));
+  document.querySelectorAll("section").forEach(s=>s.classList.toggle("hidden",s.id!==t));
+  $(".cmd .in").textContent="ECMR CA "+({deals:"DEALS",pipeline:"PIPE",live:"LIVE",banks:"BANKS",about:"HELP"})[t]}
+document.querySelectorAll(".fk button").forEach(b=>b.onclick=()=>go(b.dataset.t));
+addEventListener("keydown",e=>{if(keys[e.key])go(keys[e.key])});
+
+function filters(id,opts,cur,cb){const el=$(id+" .flt");el.innerHTML=opts.map(o=>`<button class="${o===cur?"on":""}">${o}</button>`).join("");
+  el.querySelectorAll("button").forEach(b=>b.onclick=()=>cb(b.textContent))}
 
 function renderDeals(D){
   const ds=D.deals.slice().sort((a,b)=>b.date.localeCompare(a.date));
-  const tot=ds.reduce((s,d)=>s+(d.size_cad_m||0),0), ipos=ds.filter(d=>d.type.startsWith("IPO")).length;
-  let f="All";
-  const types=["All","IPO","Bought deal","Secondary"];
+  const tot=ds.reduce((s,d)=>s+(d.size_cad_m||0),0), ipo=ds.filter(d=>d.type.startsWith("IPO")).length;
+  $("#deals").innerHTML=`<div class="hdr"><span>CANADIAN EQUITY OFFERINGS</span><span>${ds.length} DEALS</span></div>
+  <div class="stats"><div><small>DEALS</small><b>${ds.length}</b></div><div><small>RAISED C$</small><b>${money(tot)}</b></div><div><small>IPOs</small><b>${ipo}</b></div></div>
+  <div class="flt"></div><div class="colh"><span>DATE</span><span>ISSUER / TYPE</span><span style="text-align:right">SIZE C$</span></div><div class="rows"></div>`;
+  let f="ALL";
   const draw=()=>{
-    const list=ds.filter(d=>f==="All"||d.type.toLowerCase().includes(f.toLowerCase()));
-    $("#deals").innerHTML=`
-    <div class="stats"><div class="stat"><b>${ds.length}</b><small>deals tracked</small></div>
-    <div class="stat"><b>${money(tot)}</b><small>total raised</small></div>
-    <div class="stat"><b>${ipos}</b><small>IPOs</small></div></div>
-    <div class="filters">${types.map(t=>`<button class="${t===f?"on":""}" data-f="${t}">${t}</button>`).join("")}</div>
-    ${list.map(d=>`<div class="card">
-      <div class="row"><div><div class="name">${esc(d.issuer)}</div>
-      <div class="meta">${esc(d.ticker)} · ${esc(d.sector)} · ${fdate(d.date)}</div></div>
-      <div class="size">${money(d.size_cad_m)}</div></div>
-      <div class="tags"><span class="tag">${esc(d.type)}</span>${d.price?`<span class="tag g">C$${d.price.toFixed(2)}/sh</span>`:""}<span class="tag g">${esc(d.status)}</span>${/upsiz/i.test(d.notes+d.status)?`<span class="tag w">Upsized</span>`:""}</div>
-      <p class="notes">${esc(d.notes)}</p>
-      ${d.leads.length||d.syndicate.length?`<div class="banks">${d.leads.length?`<b>Lead / bookrunners:</b> ${d.leads.map(esc).join(", ")}`:""}${d.syndicate.length?`<br><b>Syndicate:</b> ${d.syndicate.map(esc).join(", ")}`:""}</div>`:`<div class="banks">Syndicate not listed in source</div>`}
-      <a class="src" href="${esc(d.source)}" target="_blank" rel="noopener">Source: ${host(d.source)} ↗</a></div>`).join("")}`;
-    $("#deals").querySelectorAll(".filters button").forEach(b=>b.onclick=()=>{f=b.dataset.f;draw()});
-  };
-  draw();
+    filters("#deals",["ALL","IPO","BOUGHT DEAL","SECONDARY"],f,v=>{f=v;draw()});
+    $("#deals .rows").innerHTML=ds.filter(d=>f==="ALL"||d.type.toUpperCase().includes(f)).map(d=>{
+      const up=/upsiz/i.test(d.notes+d.status);
+      return `<details class="r"><summary><span class="c-d">${fd(d.date)}</span>
+      <span class="c-n">${esc(d.issuer.toUpperCase())}<small>${esc(d.ticker)} · ${esc(d.type.toUpperCase())}</small></span>
+      <span class="c-s">${money(d.size_cad_m)}<small class="${up?"g":"dm"}">${up?"▲ UPSIZED":d.price?"@"+d.price.toFixed(2):""}</small></span></summary>
+      <div class="body"><dl class="kv">
+        <dt>SECTOR</dt><dd>${esc(d.sector)}</dd>
+        <dt>PRICE</dt><dd>${d.price?"C$"+d.price.toFixed(2):"—"}</dd>
+        <dt>STATUS</dt><dd>${esc(d.status)}</dd>
+        <dt>BOOKRUNNERS</dt><dd>${d.leads.length?d.leads.map(esc).join(", "):'<span class="dm">not listed in source</span>'}</dd>
+        ${d.syndicate.length?`<dt>SYNDICATE</dt><dd>${d.syndicate.map(esc).join(", ")}</dd>`:""}
+        <dt>NOTES</dt><dd>${esc(d.notes)}</dd></dl>
+        <a class="lnk" href="${esc(d.source)}" target="_blank" rel="noopener">${host(d.source)}</a></div></details>`}).join("");
+  };draw();
 }
 
 function renderPipeline(P){
   const cs=P.companies.slice().sort((a,b)=>b.score-a.score);
-  $("#pipeline").innerHTML=`<p class="note">${esc(P.note)} Score: 1 = early chatter, 5 = filed.</p>`+cs.map(c=>`
-  <div class="card">
-    <div class="row"><div><div class="name">${esc(c.name)}</div>
-    <div class="meta">${esc(c.hq)} · ${esc(c.sector)}</div></div>
-    <div style="text-align:right"><span class="tag ${c.score>=5?"w":""}">${esc(c.stage)}</span>
-    <div class="score ${c.score>=4?"hot":""}">${[1,2,3,4,5].map(i=>`<i class="${i<=c.score?"f":""}"></i>`).join("")}</div></div></div>
-    <div class="banks"><b>Ownership:</b> ${esc(c.owner)}</div>
-    <p class="why">${esc(c.why_it_matters)}</p>
-    <details><summary>${c.signals.length} signal${c.signals.length>1?"s":""} + sources</summary>
-    ${c.signals.map(s=>`<div class="sig ${/counter/i.test(s.type)?"neg":""}"><div class="t">${esc(s.type)}${s.date?" · "+fdate(s.date):""}</div>${esc(s.text)} <a href="${esc(s.source)}" target="_blank" rel="noopener">${host(s.source)} ↗</a></div>`).join("")}
-    <div class="banks"><b>Known bank relationships (public):</b> ${c.banks_public.length?c.banks_public.map(esc).join(", "):"none disclosed yet"}</div>
-    </details>
-  </div>`).join("");
+  $("#pipeline").innerHTML=`<div class="hdr"><span>IPO PIPELINE RADAR</span><span>${cs.length} NAMES</span></div>
+  <div class="sub">${esc(P.note)} SCORE 1 = EARLY CHATTER · 5 = FILED.</div>
+  <div class="colh"><span>SCORE</span><span>COMPANY / SECTOR</span><span style="text-align:right">STAGE</span></div>`+
+  cs.map(c=>`<details class="r"><summary><span class="score ${c.score>=4?"y":"am"}">${"■".repeat(c.score)}<span class="dm">${"□".repeat(5-c.score)}</span></span>
+    <span class="c-n">${esc(c.name.toUpperCase())}<small>${esc(c.sector)} · ${esc(c.hq)}</small></span>
+    <span class="c-s ${c.score>=5?"y":"am"}">${esc(c.stage.toUpperCase())}</span></summary>
+    <div class="body"><dl class="kv"><dt>OWNER</dt><dd>${esc(c.owner)}</dd><dt>WHY</dt><dd>${esc(c.why_it_matters)}</dd>
+    <dt>BANKS (PUB)</dt><dd>${c.banks_public.length?c.banks_public.map(esc).join(", "):'<span class="dm">none disclosed</span>'}</dd></dl>
+    ${c.signals.map(s=>`<div class="sig ${/counter/i.test(s.type)?"neg":""}"><div class="t">${esc(s.type.toUpperCase())}${s.date?" · "+fd(s.date):""}</div>${esc(s.text)}<br><a class="lnk" href="${esc(s.source)}" target="_blank" rel="noopener">${host(s.source)}</a></div>`).join("")}
+    </div></details>`).join("");
 }
 
 function renderLive(A){
   const items=(A&&A.items)||[];
-  if(!items.length){$("#live").innerHTML=`<div class="empty">The scraper hasn't run yet. It runs every 6 hours on GitHub Actions and items show up here automatically.</div>`;return}
-  let f="All";
+  $("#live").innerHTML=`<div class="hdr"><span>LIVE NEWSWIRE FEED</span><span>${items.length?esc(A.updated||""):"AWAITING FIRST RUN"}</span></div>
+  <div class="sub">AUTO-DETECTED. NOT VERIFIED. CHECK SOURCE.</div><div class="flt"></div><div class="rows"></div>`;
+  if(!items.length){$("#live .rows").innerHTML=`<div class="empty">NO DATA. SCRAPER RUNS EVERY 6H VIA GITHUB ACTIONS.</div>`;return}
+  let f="ALL";
   const draw=()=>{
-    const list=items.filter(i=>f==="All"||(f==="Deals"?i.kind==="deal":i.kind==="ipo")).slice(0,80);
-    $("#live").innerHTML=`<p class="note">Auto-detected from newswires and news, updated ${esc(A.updated||"")}. Not yet verified, so always check the source.</p>
-    <div class="filters">${["All","Deals","IPO signals"].map(t=>`<button class="${t===f?"on":""}" data-f="${t}">${t}</button>`).join("")}</div>`+
-    list.map(i=>`<div class="card"><div class="row"><div><div class="name" style="font-size:14.5px">${esc(i.issuer||i.title)}</div>
-    <div class="meta">${esc(i.publisher)} · ${fdate(i.date)}</div></div><div class="size" style="font-size:15px">${money(i.size_cad_m)}</div></div>
-    <p class="notes">${esc(i.summary||i.title)}</p>
-    <div class="tags"><span class="tag">${esc(i.type||"Signal")}</span>${i.upsized?`<span class="tag w">Upsized</span>`:""}<span class="tag g">${i.verified?"Verified":"Auto-detected"}</span>${(i.banks||[]).map(b=>`<span class="tag g">${esc(b)}</span>`).join("")}</div>
-    <a class="src" href="${esc(i.link)}" target="_blank" rel="noopener">Read ↗</a></div>`).join("");
-    $("#live").querySelectorAll(".filters button").forEach(b=>b.onclick=()=>{f=b.dataset.f;draw()});
-  };
-  draw();
+    filters("#live",["ALL","DEALS","IPO SIGNALS"],f,v=>{f=v;draw()});
+    $("#live .rows").innerHTML=items.filter(i=>f==="ALL"||(f==="DEALS"?i.kind==="deal":i.kind==="ipo")).slice(0,100).map(i=>`
+    <details class="r"><summary><span class="c-d">${fd(i.date)}</span>
+    <span class="c-n">${esc((i.issuer||i.title).toUpperCase())}<small>${esc((i.type||"SIGNAL").toUpperCase())} · ${esc(i.publisher)}</small></span>
+    <span class="c-s">${money(i.size_cad_m)}<small class="${i.upsized?"g":"dm"}">${i.upsized?"▲ UPSIZED":i.verified?"VERIFIED":"AUTO"}</small></span></summary>
+    <div class="body"><dl class="kv"><dt>HEADLINE</dt><dd>${esc(i.title)}</dd>${i.summary?`<dt>SUMMARY</dt><dd>${esc(i.summary)}</dd>`:""}
+    ${(i.banks||[]).length?`<dt>BANKS</dt><dd>${i.banks.map(esc).join(", ")}</dd>`:""}<dt>METHOD</dt><dd>${i.method==="llm"?"LLM CLASSIFIED":"KEYWORD RULES"}</dd></dl>
+    <a class="lnk" href="${esc(i.link)}" target="_blank" rel="noopener">OPEN SOURCE</a></div></details>`).join("");
+  };draw();
 }
 
 function renderBanks(D){
-  const norm=b=>b.replace(/\s*\(.*\)/,"").replace(/ Capital Markets| Canada$/,"").replace("National Bank","National Bank").trim();
+  const norm=b=>b.replace(/\s*\(.*\)/,"").replace(/ Capital Markets| Canada$/,"").trim().toUpperCase();
   const m={};
   D.deals.forEach(d=>d.leads.forEach(b=>{const k=norm(b);m[k]=m[k]||{n:0,v:0};m[k].n++;m[k].v+=(d.size_cad_m||0)/d.leads.length}));
-  const rows=Object.entries(m).sort((a,b)=>b[1].v-a[1].v);
-  const max=rows.length?rows[0][1].v:1;
-  $("#banks").innerHTML=`<p class="note">Lead/bookrunner credit across the ${D.deals.length} deals tracked here. Deal size is split equally among leads. A sample, not a market league table.</p>
-  <div class="card">${rows.map(([k,v])=>`<div class="lt" style="margin-bottom:10px"><div><b style="font-size:14px">${esc(k)}</b> <span class="meta">${v.n} deal${v.n>1?"s":""}</span>
-  <div class="bar" style="width:${Math.max(4,v.v/max*100)}%"></div></div><div class="size" style="font-size:14px">${money(Math.round(v.v))}</div></div>`).join("")}</div>`;
+  const rows=Object.entries(m).sort((a,b)=>b[1].v-a[1].v);const max=rows.length?rows[0][1].v:1;
+  $("#banks").innerHTML=`<div class="hdr"><span>BOOKRUNNER CREDIT</span><span>${D.deals.length} DEALS</span></div>
+  <div class="sub">EQUAL SPLIT AMONG BOOKRUNNERS. SAMPLE OF TRACKED DEALS, NOT A MARKET LEAGUE TABLE.</div>
+  <div class="bk am" style="font-size:10.5px"><span>#</span><span>BANK</span><span style="text-align:right">DEALS</span><span style="text-align:right">CREDIT C$</span></div>`+
+  rows.map(([k,v],i)=>`<div class="bk"><span class="dm">${i+1}</span><span>${esc(k)}<div class="bar" style="width:${Math.max(3,v.v/max*100)}%"></div></span><span style="text-align:right">${v.n}</span><span style="text-align:right;font-weight:600">${money(Math.round(v.v))}</span></div>`).join("");
 }
 
 (async()=>{
@@ -178,7 +197,7 @@ function renderBanks(D){
   if(D){renderDeals(D);renderBanks(D)}
   if(P)renderPipeline(P);
   renderLive(A);
-  $("#upd").textContent="updated "+((A&&A.updated)||(D&&D.updated)||"");
+  $("#upd").textContent="DATA "+((A&&A.updated)||(D&&D.updated)||"");
 })();
 </script>
 </body>
