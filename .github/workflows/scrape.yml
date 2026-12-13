@@ -1,4 +1,6 @@
 name: Update ECM feed
+# GitHub's cron is unreliable on new repos, so each run stays alive ~6h and refreshes the
+# feed itself every hour. A newer run (schedule or push) replaces the old loop.
 on:
   schedule:
     - cron: "17 * * * *"
@@ -7,23 +9,29 @@ on:
     paths: ["scraper/scrape.py", "scraper/syndicate.py", ".github/workflows/scrape.yml"]
 permissions:
   contents: write
+concurrency:
+  group: feed
+  cancel-in-progress: true
 jobs:
   scrape:
     runs-on: ubuntu-latest
+    timeout-minutes: 360
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - name: Run scraper
+      - name: Hourly loop
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
         run: |
-          python scraper/scrape.py
-          python scraper/syndicate.py || echo "syndicate step failed"
-      - name: Commit changes
-        run: |
           git config user.name "ecm-radar-bot"
           git config user.email "actions@users.noreply.github.com"
-          git add data/auto.json data/run_log.json data/relationships_live.json data/spend || true
-          git diff --cached --quiet || (git commit -m "Update auto feed" && git pull --rebase && git push)
+          for i in 1 2 3 4 5 6; do
+            git pull -q --rebase -X theirs || true
+            python scraper/scrape.py || echo "scrape failed"
+            python scraper/syndicate.py || echo "syndicate step failed"
+            git add data/auto.json data/run_log.json data/relationships_live.json data/spend || true
+            git diff --cached --quiet || (git commit -qm "Update auto feed" && git pull -q --rebase -X theirs && git push -q) || echo "push failed"
+            [ $i -lt 6 ] && sleep 3300
+          done
