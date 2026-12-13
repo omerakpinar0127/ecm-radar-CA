@@ -233,11 +233,18 @@ function renderCoverage(R){
   const cos=Object.entries(REL).map(([c,r])=>[c,r,Object.values(r).reduce((s,v)=>s+v.score,0)]).sort((a,b)=>b[2]-a[2]);
   const others={};cos.forEach(([c,r])=>Object.entries(r).forEach(([b,v])=>{if(!BIG6.includes(b))others[b]=(others[b]||0)+v.score}));
   const cols=BIG6.concat(Object.entries(others).sort((a,b)=>b[1]-a[1]).slice(0,4).map(x=>x[0]));
-  const n=Object.values(R&&R.companies||{}).reduce((s,v)=>s+(v.events||[]).length,0);
-  $("#coverage").innerHTML=`<div class="hl"><span>Issuers<b>${cos.length}</b></span><span>EDGAR events<b>${n}</b></span><span>Auto syndicates<b>${(window.__L&&window.__L.events.length)||0}</b></span><span>Graph built<b>${esc((R&&R.updated)||"pending")}</b></span><span>● strong ◐ some ○ light</span></div>
-  <div class="tbl mx"><table><tr><th>Issuer</th>${cols.map(c=>`<th>${esc(c.replace("National Bank","NBF").replace("Scotiabank","Scotia").replace("Morgan Stanley","MS").replace("Goldman Sachs","GS").replace("J.P. Morgan","JPM").replace("Wells Fargo","WF"))}</th>`).join("")}</tr>
-  ${cos.map(([c,r])=>`<tr><td>${esc(c)}</td>${cols.map(b=>{const v=r[b];return`<td class="${b===LENS?"h":""} ${v&&v.score>=6?"y":"am"}" title="${v?esc(v.items.map(i=>i.role+" · "+i.event+" · "+(i.date||"")).join("\n")):""}">${v?dot(v.score):""}</td>`}).join("")}</tr>`).join("")}</table></div>
-  <div class="legend">Score per issuer–bank pair: role weight × <span>1.5 for equity</span> × recency. Hover a dot for the underlying roles. In Canada the big six sit on most large deals, so position matters more than presence: LL = lead-left (first-named bookrunner), JB = joint bookrunner, CM = co-manager. Sources: SEC EDGAR, newswires, deal tape.</div>`;
+  const short=c=>c.replace("National Bank","NBF").replace("Scotiabank","Scotia").replace("Morgan Stanley","MS").replace("Goldman Sachs","GS").replace("J.P. Morgan","JPM").replace("Wells Fargo","WF").replace("Raymond James","RJ").replace("Jefferies","JEF");
+  const n=Object.values(R&&R.companies||{}).reduce((s,v)=>s+(v.events||[]).length,0)+((window.__L&&window.__L.events.length)||0);
+  $("#coverage").innerHTML=`<div class="hl"><span>Issuers<b>${cos.length}</b></span><span>Financing events<b>${n}</b></span><span>Built<b>${esc((R&&R.updated)||"pending")}</b></span><span>● led · ◐ bookrunner · ○ co-manager / debt</span></div>
+  <div class="legend" style="padding-top:0">Rows = issuers, columns = banks. A dot means the bank has worked with the issuer in public records. <span>Tap a row</span> to see every role and source.</div>
+  <div class="tbl mx"><table id="mxt"><tr><th>Issuer</th>${cols.map(c=>`<th>${esc(short(c))}</th>`).join("")}</tr>
+  ${cos.map(([c,r],i)=>`<tr class="mxr" data-i="${i}" style="cursor:pointer"><td>▸ ${esc(c)}</td>${cols.map(b=>{const v=r[b];return`<td class="${b===LENS?"h":""} ${v&&v.ll?"y":"am"}">${v?(v.ll?"●":v.eq>0&&v.jb?"◐":"○"):""}</td>`}).join("")}</tr>
+  <tr class="mxd hidden" id="mxd${i}"><td colspan="${cols.length+1}" style="text-align:left;background:#05101f;padding:6px 10px">
+  ${ranked(r).map(([b,v])=>`<div style="margin:3px 0"><b class="${b===LENS?"y":"am"}">${esc(b)}</b> <span class="dm">score ${v.score.toFixed(1)}${v.eq>0?` · LL${v.ll} JB${v.jb} CM${v.cm}`:" · debt/advisory only"}</span>
+  ${v.items.sort((a,b)=>(b.date||"").localeCompare(a.date||"")).map(it=>`<div style="padding-left:12px;font-size:12.5px">${esc(it.role)} · ${esc(it.event||"")} · ${fd(it.date)}${it.note?` · <span class="dm">${esc(String(it.note).slice(0,70))}</span>`:""}${it.src?` <a class="lnk" style="margin:0" href="${esc(it.src)}" target="_blank" rel="noopener">${host(it.src)}</a>`:""}</div>`).join("")}</div>`).join("")}
+  </td></tr>`).join("")}</table></div>
+  <div class="legend">● = lead-left on an equity deal · ◐ = joint bookrunner · ○ = co-manager, lender, debt or advisory only. Scores weight role × <span>1.5 for equity</span> × recency. Sources: SEC EDGAR, newswires (auto-extracted), deal tape.</div>`;
+  document.querySelectorAll("#mxt .mxr").forEach(tr=>tr.onclick=()=>{const d=$("#mxd"+tr.dataset.i);d.classList.toggle("hidden");tr.firstChild.textContent=(d.classList.contains("hidden")?"▸ ":"▾ ")+tr.firstChild.textContent.slice(2)});
 }
 
 /* ---------- deals + league ---------- */
