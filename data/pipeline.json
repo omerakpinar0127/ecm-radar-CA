@@ -1,0 +1,30 @@
+{
+  "updated": "2026-12-13",
+  "note": "Verified entries only. Each signal links to its public source. Bank relationships are listed only when publicly disclosed.",
+  "companies": [
+    {"name":"American Barrick Gold (Barrick's North American assets)","hq":"Toronto (parent)","sector":"Mining / Gold","owner":"Barrick Mining (retains control; plans to sell 10–15%)",
+     "stage":"Filed","score":5,
+     "signals":[
+       {"type":"Formal filing","date":"2026-11-10","text":"Filed with the SEC for a US IPO; NYSE symbol ABGC. Proceeds go to Barrick, which expects to return them to shareholders.","source":"https://www.ctvnews.ca/business/article/barrick-mining-files-ipo-for-a-new-company-to-hold-its-north-american-gold-assets/"},
+       {"type":"Dedicated management","date":"2026-04-28","text":"Named a standalone executive team (COO Tim Cribb, CFO Wessel Hamman); at that point targeted a primary NYSE listing with a secondary TSX listing.","source":"https://www.mining-technology.com/news/barrick-north-american-gold-assets-ipo/"}
+     ],
+     "why_it_matters":"A Canadian champion's carve-out where the latest filing gives no indication of a Canadian listing. A live case study in why Canadian issuers choose US venues.",
+     "banks_public":[]},
+    {"name":"Vale Base Metals","hq":"Toronto","sector":"Mining / Copper & nickel","owner":"Vale ~90%, Manara Minerals ~10%",
+     "stage":"Preparing","score":4,
+     "signals":[
+       {"type":"CEO statement","date":"2026-03-03","text":"CEO Shaun Usmar said the unit aims to be IPO-ready by midyear 2026, ahead of the earlier 2027 target. Vale holds the final call.","source":"https://www.mining.com/web/vale-base-metals-aims-to-be-ipo-ready-by-midyear-ceo-says"},
+       {"type":"Portfolio reshaping","date":"2026-02-26","text":"Advancing a ~$200M Thompson transaction (keeps a 19% stake) while positioning to be IPO-ready by mid-to-late 2026.","source":"https://www.kitco.com/news/video/2026-02-26/vale-base-metals-advances-200m-thompson-deal-targets-700k-tons-copper-as-ipo-readiness-approaches"},
+       {"type":"Counter-signal","date":"","text":"Vale's CFO has said the company is 'not in a rush' to IPO the unit, despite it being IPO-ready.","source":"https://thelogic.co/briefing/vale-still-waiting-for-a-market-window-for-mega-ipo/"}
+     ],
+     "why_it_matters":"Potentially one of the largest Canadian-headquartered listings in years; the board chair has floated a ~US$40B valuation. Copper exposure fits the current market.",
+     "banks_public":[]},
+    {"name":"1Password","hq":"Toronto","sector":"Technology / Security software","owner":"Private, VC-backed",
+     "stage":"Watch","score":2,
+     "signals":[
+       {"type":"CEO statement","date":"2026-11-16","text":"CEO David Faugno told CRN that 2027 could present an opportunity to consider going public.","source":"https://news.crunchbase.com/public/ipo/startup-predictions-2027-openai-anduril-oura-whoop-discord/"}
+     ],
+     "why_it_matters":"One of Canada's most valuable private software companies. The venue question (TSX vs. Nasdaq vs. dual) is the ECM debate.",
+     "banks_public":[]}
+  ]
+}

@@ -1,0 +1,158 @@
+{
+ "updated": "2026-12-13",
+ "deals": [
+  {
+   "date": "2026-12-09",
+   "issuer": "Q-Gold Resources",
+   "ticker": "TSXV: QGR",
+   "type": "Bought deal",
+   "sector": "Mining",
+   "size_cad_m": 5.0,
+   "price": 0.13,
+   "status": "Closed",
+   "notes": "38.5M shares at C$0.13; 15% over-allotment option. Proceeds for Quartz Mountain Gold Project.",
+   "leads": [
+    "BMO Capital Markets"
+   ],
+   "syndicate": [
+    "SCP Resource Finance"
+   ],
+   "source": "https://www.globenewswire.com/news-release/2026/12/05/3415926/0/en/q-gold-resources-announces-filing-of-prospectus-supplement-for-c-5-million-bought-deal-financing.html"
+  },
+  {
+   "date": "2026-12-04",
+   "issuer": "Elevate Service Group",
+   "ticker": "TSXV: SERV",
+   "type": "Bought deal (LIFE)",
+   "sector": "Industrials / Services",
+   "size_cad_m": 18.0,
+   "price": 2.5,
+   "status": "Upsized, closing ~Dec 15",
+   "notes": "Upsized from C$15M to C$18M a day after launch; 7.2M shares at C$2.50 to fund facility-services acquisitions.",
+   "leads": [
+    "Beacon Securities"
+   ],
+   "syndicate": [
+    "Raymond James",
+    "Canaccord Genuity"
+   ],
+   "source": "https://www.newsfilecorp.com/release/327300/Elevate-Service-Group-Announces-Upsize-of-Bought-Deal-LIFE-Offering-to-18-Million"
+  },
+  {
+   "date": "2026-11-20",
+   "issuer": "Bird Construction",
+   "ticker": "TSX: BDT",
+   "type": "Bought deal",
+   "sector": "Industrials / Construction",
+   "size_cad_m": 253.0,
+   "price": 70.7,
+   "status": "Closed",
+   "notes": "Launched at C$200M, upsized to ~C$220M, closed ~C$253M with the over-allotment exercised in full (3,578,558 shares). Funds the Kel-Gor acquisition.",
+   "leads": [
+    "Raymond James",
+    "Stifel"
+   ],
+   "syndicate": [
+    "TD Securities (co-lead)"
+   ],
+   "source": "https://www.newswire.ca/news-releases/bird-announces-closing-of-253-million-bought-deal-public-offering-of-common-shares-and-the-exercise-in-full-of-over-allotment-option-897611270.html"
+  },
+  {
+   "date": "2026-10-08",
+   "issuer": "Topaz Energy (secondary by Tourmaline)",
+   "ticker": "TSX: TPZ",
+   "type": "Bought deal secondary",
+   "sector": "Energy / Royalties",
+   "size_cad_m": 330.6,
+   "price": 28.75,
+   "status": "Closed",
+   "notes": "Tourmaline sold part of its Topaz stake; ~C$317.4M net to the seller. Tourmaline keeps the rest as an investment.",
+   "leads": [],
+   "syndicate": [],
+   "source": "https://www.newswire.ca/news-releases/tourmaline-and-topaz-announce-the-closing-of-330-6-million-bought-deal-secondary-offering-of-topaz-common-shares-821576147.html"
+  },
+  {
+   "date": "2026-09-21",
+   "issuer": "Generation Mining",
+   "ticker": "TSX: GENM",
+   "type": "Bought deal + concurrent PP",
+   "sector": "Mining / Critical minerals",
+   "size_cad_m": 240.0,
+   "price": null,
+   "status": "Closed",
+   "notes": "Public offering plus a concurrent private placement with Canada Growth Fund, C$240M combined.",
+   "leads": [
+    "BMO Capital Markets"
+   ],
+   "syndicate": [
+    "TD Securities",
+    "Haywood",
+    "Stifel Canada",
+    "ING",
+    "Velocity Trade",
+    "Ventum",
+    "Jett Capital"
+   ],
+   "source": "https://genmining.com/site/assets/files/4709/sept_21-_2026_genm_-_press_release_announcing_closing_of_offering_final.pdf"
+  },
+  {
+   "date": "2026-09-15",
+   "issuer": "Enbridge",
+   "ticker": "TSX: ENB",
+   "type": "Bought deal",
+   "sector": "Energy / Midstream",
+   "size_cad_m": 2600.0,
+   "price": 66.85,
+   "status": "Closed",
+   "notes": "38.9M shares at C$66.85 to fund announced acquisitions; 15% over-allotment option. RBC and CIBC led; Scotiabank, BMO, TD and National Bank were joint bookrunners. Date approximate (mid-September).",
+   "leads": [
+    "RBC Capital Markets",
+    "CIBC Capital Markets",
+    "Scotiabank",
+    "BMO Capital Markets",
+    "TD Securities",
+    "National Bank Capital Markets"
+   ],
+   "syndicate": [],
+   "source": "https://www.sec.gov/Archives/edgar/data/895728/000110465926106404/tm2624881d5_ex99-1.htm"
+  },
+  {
+   "date": "2026-07-23",
+   "issuer": "Cadillac Mines",
+   "ticker": "TSX: CADY",
+   "type": "IPO",
+   "sector": "Mining / Gold",
+   "size_cad_m": 346.6,
+   "price": 6.9,
+   "status": "Priced",
+   "notes": "50.2M shares (primary + secondary) at a fixed C$6.90; Agnico Eagle investing C$60M in a concurrent private placement; all-secondary greenshoe.",
+   "leads": [
+    "BMO Capital Markets",
+    "National Bank Capital Markets",
+    "Stifel"
+   ],
+   "syndicate": [],
+   "source": "https://www.ifre.com/equities/2459502/ifr-us-ecm-calendar"
+  },
+  {
+   "date": "2026-06-09",
+   "issuer": "Apotex Health",
+   "ticker": "TSX: APTX",
+   "type": "IPO",
+   "sector": "Healthcare / Pharma",
+   "size_cad_m": 1300.0,
+   "price": 24.0,
+   "status": "Priced",
+   "notes": "Largest TSX IPO since Definity (Nov 2021). Upsized, priced at the top of C$20–24, pricing accelerated a day; +12.5% on day one. SK Capital sold alongside treasury shares.",
+   "leads": [
+    "RBC Capital Markets",
+    "TD Securities",
+    "Scotiabank",
+    "BMO Capital Markets",
+    "Jefferies"
+   ],
+   "syndicate": [],
+   "source": "https://www.ifre.com/equities/2441994/apotex-c1.3bn-debut-is-largest-tsx-ipo-in-five-years"
+  }
+ ]
+}
