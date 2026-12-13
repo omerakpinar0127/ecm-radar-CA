@@ -10,11 +10,12 @@
    "trigger": "TC Energy proposed the Alberta Growth Connector, a roughly 370 km, 48-inch pipeline that would initially add about 1 Bcf/d on NGTL. It is also advancing about $1.2 billion of already-sanctioned NGTL expansions, and new service offerings could launch as early as January 2027. The project has no announced capex, no sanction and no financing plan yet.",
    "product": "Primary follow-on",
    "size_cad_m": null,
-   "timing": "Watch for sanction after the January 2027 open season; any equity need would likely come in 2027 or later.",
+   "timing": "No equity trigger. Service offerings could launch as early as January 2027, and sanction depends on commercial support and approvals. Any financing is not before 2028.",
    "angle": "Get in front of the NGTL growth capex cycle by pitching a flexible funding toolkit (ATM, hybrids, minority-interest or asset-level equity) ahead of project sanction.",
    "confidence": "low",
    "sources": [
-    "https://www.sec.gov/Archives/edgar/data/0001232384/000123238426000064/a11162026-tcenergyoutlin.htm"
+    "https://www.sec.gov/Archives/edgar/data/0001232384/000123238426000064/a11162026-tcenergyoutlin.htm",
+    "https://www.tcenergy.com/announcements/2026/2026-11-16-tc-energy-outlines-next-phase-of-ngtl-system-growth/"
    ],
    "evidence": [
     {
@@ -27,7 +28,17 @@
    "auto": true,
    "verified": false,
    "first_seen": "2026-12-13",
-   "last_seen": "2026-12-13"
+   "last_seen": "2026-12-13",
+   "check": {
+    "verdict": "partly",
+    "note": "The Nov 16, 2026 release confirms the ~370 km, 48-inch, ~1 Bcf/d, ~$1.2B sanctioned and January 2027 offerings, and no cost is disclosed. But the evidence headline's 12 Dec date, the 'open season' wording and any equity trigger are not supported. This is routine regulated-utility growth, so it is a weak ECM trigger.",
+    "source": "https://www.tcenergy.com/announcements/2026/2026-11-16-tc-energy-outlines-next-phase-of-ngtl-system-growth/",
+    "date": "2026-12-13",
+    "model": "claude-sonnet-5-5"
+   },
+   "original": {
+    "timing": "Watch for sanction after the January 2027 open season; any equity need would likely come in 2027 or later."
+   }
   },
   {
    "name": "AltaGas",
@@ -43,7 +54,8 @@
    "angle": "With a $1.9B 2027 capex plan and a $250M net sanction for REEF Opti II, a bought deal or ATM could keep leverage inside the target range while REEF Phase I, Opti I and Opti II are built.",
    "confidence": "low",
    "sources": [
-    "https://6ix.com/news/altagas-announces-2027-guidance-six-percent-dividend-increase-and-positive-fid-on-reef-optimization-ii"
+    "https://6ix.com/news/altagas-announces-2027-guidance-six-percent-dividend-increase-and-positive-fid-on-reef-optimization-ii",
+    "https://www.altagas.ca/newsroom/news-releases/altagas-announces-2027-guidance-six-percent-dividend-increase-and-positive"
    ],
    "evidence": [
     {
@@ -56,7 +68,14 @@
    "auto": true,
    "verified": false,
    "first_seen": "2026-12-13",
-   "last_seen": "2026-12-13"
+   "last_seen": "2026-12-13",
+   "check": {
+    "verdict": "partly",
+    "note": "The 8 Dec 2026 FID, Vopak, 65,000 bbl/d, ~$500M gross ($250M net), early-2030 in-service, $1.9B capital and ~$700M Midstream all check out. But the release funds the program from internal cash flow and EBITDA-backed capacity, so it is not an equity trigger, and C$?M is unsized.",
+    "source": "https://www.altagas.ca/newsroom/news-releases/altagas-announces-2027-guidance-six-percent-dividend-increase-and-positive",
+    "date": "2026-12-13",
+    "model": "claude-sonnet-5-5"
+   }
   },
   {
    "name": "Cameco",
@@ -68,11 +87,12 @@
    "trigger": "Westinghouse, which is 49% owned by Cameco and 51% by Brookfield, confidentially submitted a draft Form S-1 to the SEC on July 31, 2026. The share count and price range are not set, and the IPO had not priced as of Dec 1, 2026. Bloomberg reported it is seeking a valuation above US$50B (Cameco's 49% would be about US$24.5B at that value), while the Motley Fool says analysts see closer to US$30B.",
    "product": "IPO",
    "size_cad_m": null,
-   "timing": "Pricing date not announced; the IPO could be in the next 12 months, though one Desjardins analyst said the timeline could run to 2029.",
+   "timing": "No pricing date. Bloomberg (Sep 18) said a public filing was targeted as soon as October, but unpriced as of Dec 2026. Terms and size not set; subject to market conditions.",
    "angle": "Pitch a lead-left or bookrunner role on the Westinghouse US IPO. Also pitch a possible Cameco secondary or partial monetization alongside it, and Brookfield's participation, none of which has been announced.",
    "confidence": "medium",
    "sources": [
-    "https://www.world-nuclear-news.org/articles/cameco-announces-go-public-plans-for-westinghouse"
+    "https://www.world-nuclear-news.org/articles/cameco-announces-go-public-plans-for-westinghouse",
+    "https://www.cameco.com/media/news/cameco-announces-westinghouses-confidential-submission-of-draft-registration-statement"
    ],
    "evidence": [
     {
@@ -85,7 +105,17 @@
    "auto": true,
    "verified": false,
    "first_seen": "2026-12-13",
-   "last_seen": "2026-12-13"
+   "last_seen": "2026-12-13",
+   "check": {
+    "verdict": "partly",
+    "note": "Confidential S-1 on July 31, 2026 is confirmed. Bloomberg's US$50B+ target and 49%/51% split check out; US$24.5B is arithmetic. Analysts at US$30B is unverified (Fool gives a US$30–50B range). Offering size/terms not set. Desjardins 2029 claim not found. It is a US-listed IPO of an affiliate, not a Cameco equity raise.",
+    "source": "https://www.cameco.com/media/news/cameco-announces-westinghouses-confidential-submission-of-draft-registration-statement",
+    "date": "2026-12-13",
+    "model": "claude-sonnet-5-5"
+   },
+   "original": {
+    "timing": "Pricing date not announced; the IPO could be in the next 12 months, though one Desjardins analyst said the timeline could run to 2029."
+   }
   },
   {
    "name": "Celestica",
@@ -126,9 +156,9 @@
    "trigger": "Enbridge expects to deploy approximately $11 billion of growth capital in 2027 against a $38 billion secured capital program, and says it will keep debt-to-EBITDA at 4.5-5.0x. Its funding plan names hybrid debt, capital recycling and partnerships, and the company previously used at-the-market share issuance in 2024 as part of a U.S. funding plan.",
    "product": "ATM program",
    "size_cad_m": null,
-   "timing": "Funding plan for 2027; investor day March 31, 2027",
-   "angle": "With about $11B of 2027 growth capex against a 4.5-5.0x leverage cap, pitch an ATM program or a mandatory convertible as a low-cost way to fund the equity portion, since the release does not quantify the equity share.",
-   "confidence": "medium",
+   "timing": "Not a convertible trigger. At most a possible hybrid (junior subordinated notes) or asset-sale/partnership funding around the Tallgrass close in late Q1/early Q2 2027.",
+   "angle": "Pitch a hybrid or equity-linked funding toolkit, including preferred shares or convertible-style capital, to complement capital recycling and partnerships if the $38B secured backlog and Tallgrass close push leverage toward the top of the 4.5-5.0x range.",
+   "confidence": "low",
    "sources": [
     "https://www.sec.gov/Archives/edgar/data/895728/000110465926133818/tm2630833d4_ex99-1.htm"
    ],
@@ -148,7 +178,17 @@
    "auto": true,
    "verified": false,
    "first_seen": "2026-12-13",
-   "last_seen": "2026-12-13"
+   "last_seen": "2026-12-13",
+   "check": {
+    "verdict": "partly",
+    "note": "All numbers and dates match the 8-K: $11B growth capital, $12B debt with $9B refinancing, hybrid/recycling/partnerships, 4.5-5.0x, FTC close timing. But it is routine guidance. No equity or convertible is named, and no size is given.",
+    "source": "https://www.sec.gov/Archives/edgar/data/895728/000110465926133818/tm2630833d4_ex99-1.htm",
+    "date": "2026-12-13",
+    "model": "claude-sonnet-5-5"
+   },
+   "original": {
+    "timing": "2027, around the Tallgrass close (late Q1/early Q2 2027) and the $11B growth capital program"
+   }
   },
   {
    "name": "South Bow",
@@ -160,11 +200,12 @@
    "trigger": "South Bow and Bridger are proposing a roughly 500,000 bpd Alberta-to-Wyoming line that would connect to a planned line to Cushing. Bridger's Canada-Wyoming segment was previously put at about US$2B, and South Bow's share and final cost are not confirmed. South Bow is at 4.3x net debt/normalized EBITDA (Q3 2026) against a roughly 4x target, and its CFO said equity, hybrids or other capital would be considered once additional debt capacity is used.",
    "product": "Equity (acquisition funding)",
    "size_cad_m": null,
-   "timing": "FID targeted 2027, so any financing is likely 2027 or later, once permit durability is confirmed",
+   "timing": "No near-term equity need. Pre-FID spend is about C$130M over 2026-27, and any funding decision comes after FID and permit certainty, so 2027 at the earliest and likely later.",
    "angle": "Position early with a funding plan for South Bow's share of the Wyoming/Cushing build, such as a bought deal or hybrid and equity mix, that keeps leverage on the path to 4x and protects its credit rating.",
    "confidence": "low",
    "sources": [
-    "https://www.briefs.co/news/canada-says-u-s-calls-will-determine-if-a-keystone-style-pip/"
+    "https://www.briefs.co/news/canada-says-u-s-calls-will-determine-if-a-keystone-style-pip/",
+    "https://www.nasdaq.com/press-release/south-bow-reports-third-quarter-2026-results-provides-2027-outlook-and-declares"
    ],
    "evidence": [
     {
@@ -177,7 +218,17 @@
    "auto": true,
    "verified": false,
    "first_seen": "2026-12-13",
-   "last_seen": "2026-12-13"
+   "last_seen": "2026-12-13",
+   "check": {
+    "verdict": "partly",
+    "note": "The South Bow–Bridger Guernsey-to-Cushing project is real, but it was announced June 30, 2026, not Dec 10. The 4.3x leverage is confirmed. The 500k bpd, US$2B, 2027 FID and CFO equity quote are unverified. Equity trigger is speculative, since pre-FID spend is only about $130M.",
+    "source": "https://www.nasdaq.com/press-release/south-bow-reports-third-quarter-2026-results-provides-2027-outlook-and-declares",
+    "date": "2026-12-13",
+    "model": "claude-sonnet-5-5"
+   },
+   "original": {
+    "timing": "FID targeted 2027, so any financing is likely 2027 or later, once permit durability is confirmed"
+   }
   },
   {
    "name": "Cenovus Energy",
@@ -196,7 +247,8 @@
    "angle": "Net debt sits $1.0–1.5B above the $4B target with short-term borrowings still to be termed out. Pitch a contingency plan (base shelf in place to Dec 2028) in case oil prices soften and free cash flow does not close the gap.",
    "confidence": "low",
    "sources": [
-    "https://www.sec.gov/Archives/edgar/data/0001475260/000147526026000041/q32026managementsdiscussio.htm"
+    "https://www.sec.gov/Archives/edgar/data/0001475260/000147526026000041/q32026managementsdiscussio.htm",
+    "https://www.sec.gov/Archives/edgar/data/0001475260/000147526026000047/cve-athclosingnrel.htm"
    ],
    "evidence": [
     {
@@ -209,7 +261,14 @@
    "auto": true,
    "verified": false,
    "first_seen": "2026-12-13",
-   "last_seen": "2026-12-13"
+   "last_seen": "2026-12-13",
+   "check": {
+    "verdict": "partly",
+    "note": "Closing on Dec 3, C$4.3B cash, 31.7M shares, short-term-borrowing funding, C$5.0–5.5B pro forma net debt, C$4B target and C$3.0B Q3 net debt all verified. Equity trigger unsupported: leverage is under 0.5x AFF, buybacks are ongoing, and a base shelf exists but no equity need is stated.",
+    "source": "https://www.sec.gov/Archives/edgar/data/0001475260/000147526026000047/cve-athclosingnrel.htm",
+    "date": "2026-12-13",
+    "model": "claude-sonnet-5-5"
+   }
   },
   {
    "name": "Fortis",
@@ -260,11 +319,12 @@
    "trigger": "Emera announced on Oct 6, 2026 a predominantly all-share acquisition of ATCO and Canadian Utilities, valued at about C$14.3B, with no cash consideration or acquisition debt described. As part of the deal ATCO's industrial services businesses (housing, defence, ports, retail energy) will be spun out into a new listed company, New ATCO, and some Emera shares will be issued to New ATCO. Sentgraf, ATCO's controlling holder, will receive all of New ATCO's voting shares. Closing is expected by the end of 2027.",
    "product": "Secondary",
    "size_cad_m": null,
-   "timing": "Around closing (targeted by end of 2027); mostly outside the 12-month window, so a watch-list item",
+   "timing": "Closing targeted by end-2027 (not verified in sources I checked); any New ATCO/Emera share sell-down would come after closing",
    "angle": "Pitch a possible monetization of the Emera shares issued to New ATCO, or of the ATCO/Sentgraf holdings, as a block or secondary after closing. Alternatively pitch New ATCO as a new listing with its own capital needs.",
    "confidence": "low",
    "sources": [
-    "https://www.businesswire.com/news/home/20261006894074/en/Emera-ATCO-and-Canadian-Utilities-Announce-Transformational-Agreement-to-Create-Canadian-Utility-and-Energy-Infrastructure-Powerhouse"
+    "https://www.businesswire.com/news/home/20261006894074/en/Emera-ATCO-and-Canadian-Utilities-Announce-Transformational-Agreement-to-Create-Canadian-Utility-and-Energy-Infrastructure-Powerhouse",
+    "https://investors.emera.com/news/news-details/2026/Emera-ATCO-and-Canadian-Utilities-Announce-Transformational-Agreement-to-Create-Canadian-Utility-and-Energy-Infrastructure-Powerhouse/default.aspx"
    ],
    "evidence": [
     {
@@ -277,7 +337,17 @@
    "auto": true,
    "verified": false,
    "first_seen": "2026-12-13",
-   "last_seen": "2026-12-13"
+   "last_seen": "2026-12-13",
+   "check": {
+    "verdict": "partly",
+    "note": "Event, date, C$14.3B, all-share structure, New ATCO and Sentgraf voting shares are confirmed. Closing by end-2027 wasn't seen in the sources I checked. A spin-out is not a secondary offering, and no size is sourced.",
+    "source": "https://investors.emera.com/news/news-details/2026/Emera-ATCO-and-Canadian-Utilities-Announce-Transformational-Agreement-to-Create-Canadian-Utility-and-Energy-Infrastructure-Powerhouse/default.aspx",
+    "date": "2026-12-13",
+    "model": "claude-sonnet-5-5"
+   },
+   "original": {
+    "timing": "Around closing (targeted by end of 2027); mostly outside the 12-month window, so a watch-list item"
+   }
   },
   {
    "name": "Barrick Mining",
@@ -320,11 +390,12 @@
    "trigger": "Hudbay and Mitsubishi sanctioned the Copper World project on Oct. 21 with initial growth capital of US$2.07B (US$1.84B net of the stream payment), and first production is targeted for H2 2029. Funding comes from Mitsubishi's US$600M initial investment, a US$230M Wheaton stream deposit, about US$650M of project debt and roughly US$500M of Hudbay contributions starting in 2028. Mitsubishi plans a further US$423M of equity, and Hudbay's own share is about a quarter of the capital.",
    "product": "Primary follow-on",
    "size_cad_m": null,
-   "timing": "2027-2028, ahead of Hudbay's first Copper World contribution in 2028",
+   "timing": "Hudbay contributions (~US$500M) start 2028; first production H2 2029, not 2028. No equity raise indicated.",
    "angle": "Pre-position a bought deal or convertible to cover Hudbay's roughly US$500M Copper World share, plus any cost overrun (capex rose 59%) or sanction-driven re-rating window, while the balance sheet stays flexible.",
    "confidence": "low",
    "sources": [
-    "https://www.mining.com/hudbay-mitsubishi-approve-copper-world-construction/"
+    "https://www.mining.com/hudbay-mitsubishi-approve-copper-world-construction/",
+    "https://www.sec.gov/Archives/edgar/data/0001322422/000106299326005462/exhibit99-1.htm"
    ],
    "evidence": [
     {
@@ -337,7 +408,17 @@
    "auto": true,
    "verified": false,
    "first_seen": "2026-12-13",
-   "last_seen": "2026-12-13"
+   "last_seen": "2026-12-13",
+   "check": {
+    "verdict": "partly",
+    "note": "Event and all numbers match Oct 21 release (US$2.07B, $600M, $230M, ~$650M, ~$500M from 2028, $423M Mitsubishi, H2 2029). But funding is already planned, leverage is low, and no equity raise is signalled; routine, not a trigger.",
+    "source": "https://www.sec.gov/Archives/edgar/data/0001322422/000106299326005462/exhibit99-1.htm",
+    "date": "2026-12-13",
+    "model": "claude-sonnet-5-5"
+   },
+   "original": {
+    "timing": "2027-2028, ahead of Hudbay's first Copper World contribution in 2028"
+   }
   },
   {
    "name": "Generation Mining",
@@ -474,7 +555,7 @@
    "trigger": "The CPUC issued an unopposed proposed decision authorizing Rockpoint to acquire a controlling interest in Wild Goose and Lodi at a future date. The decision is still subject to final CPUC approval, which the applicants expect at the next regularly scheduled meeting. Brookfield Infrastructure Fund II holds 60% of each asset, and Rockpoint holds 40%. Brookfield can require Rockpoint to buy all or part of its stake after Oct 15, 2026, paid in cash, class A shares or a mix at Rockpoint's election. No purchase price or financing plan has been disclosed, and the January 2026 filing said no transaction was currently planned.",
    "product": "Equity (acquisition funding)",
    "size_cad_m": null,
-   "timing": "Final CPUC decision likely within weeks. Any Brookfield exercise would follow, so likely within 12 months.",
+   "timing": "Final CPUC decision expected at its next regular meeting. Brookfield's exercise timing is undisclosed, so treat any equity raise as speculative, not a near-term trigger.",
    "angle": "Pitch a pre-positioned equity funding solution, such as a bought deal or a Brookfield block or secondary, so Rockpoint can pay cash for Brookfield's 60% stakes and limit leverage or share issuance if the Exchange Right is exercised.",
    "confidence": "medium",
    "sources": [
@@ -491,7 +572,17 @@
    "auto": true,
    "verified": false,
    "first_seen": "2026-12-13",
-   "last_seen": "2026-12-13"
+   "last_seen": "2026-12-13",
+   "check": {
+    "verdict": "partly",
+    "note": "The proposed decision, unopposed status, 60/40 split, post-Oct 15, 2026 exchange right and next-meeting expectation all check out. No price or size is disclosed. The equity trigger and 12-month timing are speculation, since Rockpoint can settle in shares or cash.",
+    "source": "https://www.newswire.ca/news-releases/rockpoint-gas-storage-inc-announces-receipt-of-proposed-decision-by-california-public-utilities-commission-regarding-potential-future-acquisition-of-controlling-interest-in-wild-goose-and-lodi-890112216.html",
+    "date": "2026-12-13",
+    "model": "claude-sonnet-5-5"
+   },
+   "original": {
+    "timing": "Final CPUC decision likely within weeks. Any Brookfield exercise would follow, so likely within 12 months."
+   }
   },
   {
    "name": "Elevate Service Group",
@@ -535,7 +626,7 @@
    "trigger": "Leverage is above target, with a peak expected at year-end 2026, and no new equity plan is disclosed after the June 2026 bought deal. A supply event is possible but not confirmed.",
    "product": "Primary follow-on",
    "size_cad_m": null,
-   "timing": "2027-2028 deleveraging window",
+   "timing": "No equity trigger identified; Keyera targets a return to its leverage range in 2028 through deleveraging, not new equity",
    "angle": "Returning from 3.6x to the 2.5-3.0x range by 2028 alongside 2027 growth capex may require equity; no sized offering is disclosed.",
    "confidence": "low",
    "sources": [
@@ -558,7 +649,17 @@
    "verified": false,
    "first_seen": "2026-12-13",
    "last_seen": "2026-12-13",
-   "origin": "earnings"
+   "origin": "earnings",
+   "check": {
+    "verdict": "partly",
+    "note": "Q3 release (Nov 10, 2026) confirms deleveraging and a return to target in 2028. The CFO says leverage peaks at year-end 2026. The June 2026 bought deal is real: C$604M including over-allotment, after C$525M announced. The 3.6x leverage and the C$2B liquidity figures were not found. Having no new equity plan makes this routine deleveraging, not an ECM trigger. No size is supported.",
+    "source": "https://www.keyera.com/news-and-stories/news-releases/keyera-announces-2026-third-quarter-results-and-2027-guidance/",
+    "date": "2026-12-13",
+    "model": "claude-sonnet-5-5"
+   },
+   "original": {
+    "timing": "2027-2028 deleveraging window"
+   }
   },
   {
    "name": "TransAlta",
@@ -5376,5 +5477,21 @@
    "output_tokens": 43147,
    "calls": 30
   }
+ },
+ "verify_run": {
+  "date": "2026-12-13",
+  "log": [
+   "TC Energy (Capex funding need): partly - The Nov 16, 2026 release confirms the ~370 km, 48-inch, ~1 Bcf/d, ~$1.2B sanctioned and January 2027 offerings, and no cost is disclosed. But the evidence headline's 12 Dec date, the 'open season' wording and any equity trigger are not supported. This is routine regulated-utility growth, so it is a weak ECM trigger.",
+   "AltaGas (Capex funding need): partly - The 8 Dec 2026 FID, Vopak, 65,000 bbl/d, ~$500M gross ($250M net), early-2030 in-service, $1.9B capital and ~$700M Midstream all check out. But the release funds the program from internal cash flow and EBITDA-backed capacity, so it is not an equity trigger, and C$?M is unsized.",
+   "Cameco (IPO filed): partly - Confidential S-1 on July 31, 2026 is confirmed. Bloomberg's US$50B+ target and 49%/51% split check out; US$24.5B is arithmetic. Analysts at US$30B is unverified (Fool gives a US$30–50B range). Offering size/terms not set. Desjardins 2029 claim not found. It is a US-listed IPO of an affiliate, not a Cameco equity raise.",
+   "Enbridge (Capex funding need): partly - All numbers and dates match the 8-K: $11B growth capital, $12B debt with $9B refinancing, hybrid/recycling/partnerships, 4.5-5.0x, FTC close timing. But it is routine guidance. No equity or convertible is named, and no size is given.",
+   "South Bow (Capex funding need): partly - The South Bow–Bridger Guernsey-to-Cushing project is real, but it was announced June 30, 2026, not Dec 10. The 4.3x leverage is confirmed. The 500k bpd, US$2B, 2027 FID and CFO equity quote are unverified. Equity trigger is speculative, since pre-FID spend is only about $130M.",
+   "Cenovus Energy (Leverage above target): partly - Closing on Dec 3, C$4.3B cash, 31.7M shares, short-term-borrowing funding, C$5.0–5.5B pro forma net debt, C$4B target and C$3.0B Q3 net debt all verified. Equity trigger unsupported: leverage is under 0.5x AFF, buybacks are ongoing, and a base shelf exists but no equity need is stated.",
+   "Emera (Spin-off / carve-out): partly - Event, date, C$14.3B, all-share structure, New ATCO and Sentgraf voting shares are confirmed. Closing by end-2027 wasn't seen in the sources I checked. A spin-out is not a secondary offering, and no size is sourced.",
+   "Hudbay Minerals (Capex funding need): partly - Event and all numbers match Oct 21 release (US$2.07B, $600M, $230M, ~$650M, ~$500M from 2028, $423M Mitsubishi, H2 2029). But funding is already planned, leverage is low, and no equity raise is signalled; routine, not a trigger.",
+   "Rockpoint Gas Storage (Acquisition funding): partly - The proposed decision, unopposed status, 60/40 split, post-Oct 15, 2026 exchange right and next-meeting expectation all check out. No price or size is disclosed. The equity trigger and 12-month timing are speculation, since Rockpoint can settle in shares or cash.",
+   "Keyera (Leverage above target): partly - Q3 release (Nov 10, 2026) confirms deleveraging and a return to target in 2028. The CFO says leverage peaks at year-end 2026. The June 2026 bought deal is real: C$604M including over-allotment, after C$525M announced. The 3.6x leverage and the C$2B liquidity figures were not found. Having no new equity plan makes this routine deleveraging, not an ECM trigger. No size is supported."
+  ],
+  "pending": 3
  }
 }
