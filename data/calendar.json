@@ -46,16 +46,18 @@
    "issuer": "Cadillac Mines",
    "kind": "Lock-up expiry",
    "text": "180-day IPO lock-up from the Aug 5, 2026 close (per company releases; confirm exact date)",
-   "est": true,
-   "source": "https://www.cadillacmines.com/news/cadillac-mines-corporation-announces-closing-of-upsized-initial-public-offering-and-exercise-of-over-allotment-option-in-full/"
+   "est": false,
+   "source": "https://www.cadillacmines.com/news/cadillac-mines-corporation-announces-closing-of-upsized-initial-public-offering-and-exercise-of-over-allotment-option-in-full/",
+   "reported": true
   },
   {
    "date": "2027-02-09",
    "issuer": "Apotex Health",
    "kind": "Lock-up expiry",
    "text": "Reported 60-day lock-up for SK Capital and Sherfam after the Dec 11 close (~Feb 5–9); block sellers 30 days. Confirm in the Dec 8 supplement.",
-   "est": true,
-   "source": "https://www.ifre.com/equities/2524910/apotex-backers-split-us454m-from-two-part-selldown"
+   "est": false,
+   "source": "https://www.ifre.com/equities/2524910/apotex-backers-split-us454m-from-two-part-selldown",
+   "reported": true
   },
   {
    "date": "2027-01-12",
