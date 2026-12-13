@@ -187,6 +187,42 @@
    "leads": [],
    "syndicate": [],
    "source": "https://www.cantechletter.com/newswires/apotex-health-corp-announces-approximately-653-million-bought-deal-secondary-offering-and-concurrent-block-trade/"
+  },
+  {
+   "date": "2026-12-10",
+   "issuer": "Chartwell Retirement Residences",
+   "ticker": "TSX: CSH.UN",
+   "type": "Bought deal",
+   "sector": "Real Estate / Seniors housing",
+   "size_cad_m": 750.0,
+   "price": 20.2,
+   "status": "Announced, closing ~Dec 17",
+   "notes": "37.13M trust units at C$20.20 to part-fund the C$2.55B Revera portfolio acquisition from PSP; 15% over-allotment option; C$1.9B committed debt alongside.",
+   "leads": [
+    "CIBC Capital Markets",
+    "TD Securities",
+    "RBC Capital Markets",
+    "Scotiabank"
+   ],
+   "syndicate": [],
+   "source": "https://www.globenewswire.com/news-release/2026/12/10/3419641/0/en/chartwell-retirement-residences-to-acquire-portfolio-of-27-retirement-residences-for-2-55-billion-from-psp-investments-and-announces-750-million-bought-deal-offering-of-trust-units.html"
+  },
+  {
+   "date": "2026-02-17",
+   "issuer": "Rockpoint Gas Storage (secondary)",
+   "ticker": "TSX: RGSI",
+   "type": "Bought deal secondary",
+   "sector": "Energy / Gas storage",
+   "size_cad_m": 459.0,
+   "price": 28.0,
+   "status": "Closed",
+   "notes": "Brookfield affiliates sold 16.4M Class A shares incl. full over-allotment; no proceeds to Rockpoint. Brookfield keeps all Class B shares and majority voting control.",
+   "leads": [
+    "RBC Capital Markets",
+    "J.P. Morgan"
+   ],
+   "syndicate": [],
+   "source": "https://www.torys.com/work/2026/02/b54e1c25-9f29-4ba7-a740-15a159bf999b"
   }
  ]
 }

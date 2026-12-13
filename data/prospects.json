@@ -1,90 +1,280 @@
 {
  "updated": "2026-12-13",
  "note": "Each trigger is sourced. Likely product, size and timing are analyst judgements (labelled). Incumbent banks come from public filings and press releases only.",
- "fee_assumptions": {"IPO": 0.045, "Primary follow-on": 0.035, "Secondary": 0.03, "ATM program": 0.015, "Convertible": 0.04, "Equity (acquisition funding)": 0.035},
+ "fee_assumptions": {
+  "IPO": 0.045,
+  "Primary follow-on": 0.035,
+  "Secondary": 0.03,
+  "ATM program": 0.015,
+  "Convertible": 0.04,
+  "Equity (acquisition funding)": 0.035
+ },
  "prospects": [
-  {"name":"Apotex Health","tsx":"APTX","sector":"Healthcare / Pharma","owner":"SK Capital ~38.6% after Dec 2026 sale; Sherfam; management",
-   "status":"Hot","trigger_type":"Sponsor sell-down","strength":5,
-   "trigger":"SK Capital has sold down in three steps in six months: IPO (Jun), C$850M secondary (Sep, C$34), ~C$653M secondary + block (Dec, C$36.25). Each priced higher than the last.",
-   "product":"Secondary","size_cad_m":[500,850],"timing":"Q1–Q2 2027 (pattern-based estimate)",
-   "angle":"Sponsor has gone roughly every three months at rising prices; 38.6% stake left is a multi-year supply of blocks.",
-   "sources":["https://dealroom.co/news/179716-apotex-shareholders-sell-364m-in-latest-post-ipo-block-sale/","https://www.cantechletter.com/newswires/apotex-health-corp-announces-approximately-653-million-bought-deal-secondary-offering-and-concurrent-block-trade/"],
-   "relationships":[]},
-  {"name":"Chartwell Retirement Residences","tsx":"CSH.UN","sector":"Real Estate / Seniors housing","owner":"Widely held REIT",
-   "status":"Live deal","trigger_type":"Acquisition funding","strength":5,
-   "trigger":"Announced C$2.55B acquisition of 27 Revera residences from PSP (Dec 10) with a concurrent C$750M bought deal at C$20.20 (closing ~Dec 17) and C$1.9B of committed debt. Acquisition expected to close Q3 2027.",
-   "product":"Equity (acquisition funding)","size_cad_m":[750,750],"timing":"Now; follow-on debt take-out before Q3 2027 close",
-   "angle":"C$1.9B of committed debt will need to be termed out (debentures/mortgages) before closing; existing C$500M ATM gives a second equity lever.",
-   "sources":["https://stockhouse.com/news/press-releases/2026/12/10/chartwell-retirement-residences-to-acquire-portfolio-of-27-retirement-residences","https://www.osler.com/?p=131459","https://www.canadianlawyermag.com/cl-plus/deals/3623"],
-   "relationships":[
-     {"bank":"TD","role":"Lead arranger","event":"Debt offering","date":"2026-11-16","note":"C$250M Series G debentures, co-led with CIBC and Scotiabank","source":"https://www.osler.com/?p=131459"},
-     {"bank":"CIBC","role":"Lead arranger","event":"Debt offering","date":"2026-11-16","note":"C$250M Series G debentures","source":"https://www.osler.com/?p=131459"},
-     {"bank":"Scotiabank","role":"Lead arranger","event":"Debt offering","date":"2026-11-16","note":"C$250M Series G debentures","source":"https://www.osler.com/?p=131459"},
-     {"bank":"TD","role":"Sales agent","event":"ATM program","date":"2025-11-06","note":"C$500M ATM; agents' affiliates are also Chartwell lenders","source":"https://www.canadianlawyermag.com/cl-plus/deals/3623"}]},
-  {"name":"Rockpoint Gas Storage","tsx":"RGSI","sector":"Energy / Gas storage","owner":"Brookfield: all 79.8M Class B shares, ~60% of votes",
-   "status":"Watch","trigger_type":"Sponsor overhang","strength":4,
-   "trigger":"Brookfield sold all its Class A shares in a C$459M bought deal secondary (Feb 2026, C$28) but still owns every Class B share and ~60% of votes.",
-   "product":"Secondary","size_cad_m":[400,500],"timing":"2027, if Brookfield exchanges and sells Class B (structure to confirm)",
-   "angle":"Same playbook as the Feb deal: float expansion via sponsor sell-down. Size likely similar to February.",
-   "sources":["https://www.torys.com/work/2026/02/b54e1c25-9f29-4ba7-a740-15a159bf999b","https://boereport.com/2026/02/17/rockpoint-gas-storage-inc-announces-c427-million-secondary-bought-deal-offering/amp/"],
-   "relationships":[
-     {"bank":"RBC","role":"Lead-left bookrunner","event":"Secondary","date":"2026-02-17","note":"C$459M bought deal secondary, joint lead bookrunner","source":"https://boereport.com/2026/02/17/rockpoint-gas-storage-inc-announces-c427-million-secondary-bought-deal-offering/amp/"},
-     {"bank":"J.P. Morgan","role":"Joint bookrunner","event":"Secondary","date":"2026-02-17","note":"C$459M bought deal secondary, joint lead bookrunner","source":"https://boereport.com/2026/02/17/rockpoint-gas-storage-inc-announces-c427-million-secondary-bought-deal-offering/amp/"}]},
-  {"name":"Strathcona Resources","tsx":"SCR","sector":"Energy / Oil sands","owner":"Waterous Energy Fund ~57%",
-   "status":"Watch","trigger_type":"Acquisition funding","strength":3,
-   "trigger":"Agreed to buy Greenfire for C$2.7–2.9B incl. ~C$550M net debt (Nov 8). Cash option is uncapped (C$11/share); WEF takes stock. Closing early 2027.",
-   "product":"Equity (acquisition funding)","size_cad_m":null,"timing":"Around closing, early 2027",
-   "angle":"Cash needed for non-WEF holders who elect cash, plus a controlled float (WEF ~57%) that could expand via secondary later.",
-   "sources":["https://www.worldoil.com/news/2026/11/9/strathcona-to-acquire-greenfire-in-2-1-billion-oil-sands-deal/","https://www.oilandgas360.com/strathcona-to-acquire-greenfire-in-2-1-billion-deal-expanding-canadian-oil-sands-production/"],
-   "relationships":[]},
-  {"name":"American Barrick Gold","tsx":null,"sector":"Mining / Gold","owner":"Barrick Mining (selling 10–15%)",
-   "status":"Filed","trigger_type":"IPO filed","strength":5,
-   "trigger":"Barrick filed with the SEC (Nov 10) to IPO its North American gold business; NYSE symbol ABGC. Proceeds to Barrick for return to shareholders.",
-   "product":"IPO","size_cad_m":null,"timing":"Targeted end of 2026 / early 2027",
-   "angle":"Canadian champion's carve-out with no indication of a TSX listing in the latest filing. Fight for the Canadian tranche / secondary TSX listing.",
-   "sources":["https://www.ctvnews.ca/business/article/barrick-mining-files-ipo-for-a-new-company-to-hold-its-north-american-gold-assets/","https://www.bloomberg.com/news/articles/2026-02-05/barrick-to-spin-off-north-american-gold-assets-through-ipo"],
-   "relationships":[]},
-  {"name":"Cadillac Mines","tsx":"CADY","sector":"Mining / Gold","owner":"IPO selling shareholders; Agnico Eagle (C$60M concurrent PP)",
-   "status":"Watch","trigger_type":"Post-IPO supply","strength":3,
-   "trigger":"C$346.6M IPO in July 2026 (primary + secondary). Selling shareholders remain; developer with capex ahead.",
-   "product":"Secondary","size_cad_m":[100,250],"timing":"After lock-up (typically 120–180 days; verify in prospectus)",
-   "angle":"Two levers: remaining selling shareholders after lock-up, and primary equity for development.",
-   "sources":["https://www.ifre.com/equities/2459502/ifr-us-ecm-calendar"],
-   "relationships":[]},
-  {"name":"Topaz Energy","tsx":"TPZ","sector":"Energy / Royalties","owner":"Tourmaline Oil (remaining stake)",
-   "status":"Watch","trigger_type":"Strategic holder sell-down","strength":3,
-   "trigger":"Tourmaline sold C$330.6M of Topaz in a bought deal secondary (Oct 2026) and says it holds the rest for investment.",
-   "product":"Secondary","size_cad_m":[250,350],"timing":"2027",
-   "angle":"Parent has shown willingness to monetize; repeat secondary is the natural next step.",
-   "sources":["https://www.newswire.ca/news-releases/tourmaline-and-topaz-announce-the-closing-of-330-6-million-bought-deal-secondary-offering-of-topaz-common-shares-821576147.html"],
-   "relationships":[]},
-  {"name":"Vale Base Metals","tsx":null,"sector":"Mining / Copper & nickel","owner":"Vale ~90%, Manara ~10%",
-   "status":"Preparing","trigger_type":"IPO readiness","strength":3,
-   "trigger":"CEO said the unit aims to be IPO-ready by mid-2026; Vale's CFO says it is 'not in a rush'.",
-   "product":"IPO","size_cad_m":null,"timing":"Vale's call; no filing yet",
-   "angle":"Potentially the largest Toronto-HQ listing in years; copper exposure.",
-   "sources":["https://www.mining.com/web/vale-base-metals-aims-to-be-ipo-ready-by-midyear-ceo-says","https://thelogic.co/briefing/vale-still-waiting-for-a-market-window-for-mega-ipo/"],
-   "relationships":[]},
-  {"name":"Bird Construction","tsx":"BDT","sector":"Industrials / Construction","owner":"Widely held",
-   "status":"Cooldown","trigger_type":"Recently raised","strength":1,
-   "trigger":"Raised ~C$253M (Nov 2026) to fund Kel-Gor, now closed; dividend up 50%.",
-   "product":"Primary follow-on","size_cad_m":null,"timing":"Next window after integration",
-   "angle":"Relationship maintenance; next M&A will need equity again.",
-   "sources":["https://www.newswire.ca/news-releases/bird-announces-closing-of-253-million-bought-deal-public-offering-of-common-shares-and-the-exercise-in-full-of-over-allotment-option-897611270.html"],
-   "relationships":[]},
-  {"name":"Enbridge","tsx":"ENB","sector":"Energy / Midstream","owner":"Widely held",
-   "status":"Cooldown","trigger_type":"Recently raised","strength":1,
-   "trigger":"C$2.6B bought deal (Sep 2026) to fund announced acquisitions; regular US notes issuance.",
-   "product":"Primary follow-on","size_cad_m":null,"timing":"Next large M&A",
-   "angle":"All big-six banks were bookrunners; RBC and CIBC led. Defend, not hunt.",
-   "sources":["https://www.sec.gov/Archives/edgar/data/895728/000110465926106404/tm2624881d5_ex99-1.htm"],
-   "relationships":[]},
-  {"name":"1Password","tsx":null,"sector":"Technology / Security software","owner":"Private, VC-backed",
-   "status":"Watch","trigger_type":"Management statement","strength":2,
-   "trigger":"CEO told CRN that 2027 could present an opportunity to consider going public.",
-   "product":"IPO","size_cad_m":null,"timing":"2027 at the earliest; venue open (TSX/Nasdaq/dual)",
-   "angle":"Venue question is the pitch: case for a dual listing with a Canadian tranche.",
-   "sources":["https://news.crunchbase.com/public/ipo/startup-predictions-2027-openai-anduril-oura-whoop-discord/"],
-   "relationships":[]}
+  {
+   "name": "Apotex Health",
+   "tsx": "APTX",
+   "sector": "Healthcare / Pharma",
+   "owner": "SK Capital ~38.6% after Dec 2026 sale; Sherfam; management",
+   "status": "Hot",
+   "trigger_type": "Sponsor sell-down",
+   "trigger": "SK Capital has sold down in three steps in six months: IPO (Jun), C$850M secondary (Sep, C$34), ~C$653M secondary + block (Dec, C$36.25). Each priced higher than the last.",
+   "product": "Secondary",
+   "size_cad_m": [
+    500,
+    850
+   ],
+   "timing": "Q1–Q2 2027 (pattern-based estimate)",
+   "angle": "Sponsor has gone roughly every three months at rising prices; 38.6% stake left is a multi-year supply of blocks.",
+   "sources": [
+    "https://dealroom.co/news/179716-apotex-shareholders-sell-364m-in-latest-post-ipo-block-sale/",
+    "https://www.cantechletter.com/newswires/apotex-health-corp-announces-approximately-653-million-bought-deal-secondary-offering-and-concurrent-block-trade/"
+   ],
+   "relationships": []
+  },
+  {
+   "name": "Chartwell Retirement Residences",
+   "tsx": "CSH.UN",
+   "sector": "Real Estate / Seniors housing",
+   "owner": "Widely held REIT",
+   "status": "Live deal",
+   "trigger_type": "Acquisition funding",
+   "trigger": "Announced C$2.55B acquisition of 27 Revera residences from PSP (Dec 10) with a concurrent C$750M bought deal at C$20.20 (closing ~Dec 17) and C$1.9B of committed debt. Acquisition expected to close Q3 2027.",
+   "product": "Equity (acquisition funding)",
+   "size_cad_m": [
+    750,
+    750
+   ],
+   "timing": "Now; follow-on debt take-out before Q3 2027 close",
+   "angle": "C$1.9B of committed debt will need to be termed out (debentures/mortgages) before closing; existing C$500M ATM gives a second equity lever.",
+   "sources": [
+    "https://stockhouse.com/news/press-releases/2026/12/10/chartwell-retirement-residences-to-acquire-portfolio-of-27-retirement-residences",
+    "https://www.osler.com/?p=131459",
+    "https://www.canadianlawyermag.com/cl-plus/deals/3623"
+   ],
+   "relationships": [
+    {
+     "bank": "TD",
+     "role": "Lead arranger",
+     "event": "Debt offering",
+     "date": "2026-11-16",
+     "note": "C$250M Series G debentures, co-led with CIBC and Scotiabank",
+     "source": "https://www.osler.com/?p=131459"
+    },
+    {
+     "bank": "CIBC",
+     "role": "Lead arranger",
+     "event": "Debt offering",
+     "date": "2026-11-16",
+     "note": "C$250M Series G debentures",
+     "source": "https://www.osler.com/?p=131459"
+    },
+    {
+     "bank": "Scotiabank",
+     "role": "Lead arranger",
+     "event": "Debt offering",
+     "date": "2026-11-16",
+     "note": "C$250M Series G debentures",
+     "source": "https://www.osler.com/?p=131459"
+    },
+    {
+     "bank": "TD",
+     "role": "Sales agent",
+     "event": "ATM program",
+     "date": "2025-11-06",
+     "note": "C$500M ATM; agents' affiliates are also Chartwell lenders",
+     "source": "https://www.canadianlawyermag.com/cl-plus/deals/3623"
+    },
+    {
+     "bank": "TD",
+     "role": "Lead-left bookrunner",
+     "event": "Equity offering",
+     "date": "2024-07-01",
+     "note": "C$300M bought deal (2024), led by TD, Scotiabank, RBC",
+     "source": "https://www.thecanadianpressnews.ca/globenewswire_press_releases/chartwell-retirement-residences-announces-acquisition-of-ownership-interests-in-10-modern-residences-comprising-3-233/article_4257010e-8128-59dd-8f4d-9296547a9651.html"
+    },
+    {
+     "bank": "Scotiabank",
+     "role": "Joint bookrunner",
+     "event": "Equity offering",
+     "date": "2024-07-01",
+     "note": "C$300M bought deal (2024)",
+     "source": "https://www.thecanadianpressnews.ca/globenewswire_press_releases/chartwell-retirement-residences-announces-acquisition-of-ownership-interests-in-10-modern-residences-comprising-3-233/article_4257010e-8128-59dd-8f4d-9296547a9651.html"
+    },
+    {
+     "bank": "RBC",
+     "role": "Joint bookrunner",
+     "event": "Equity offering",
+     "date": "2024-07-01",
+     "note": "C$300M bought deal (2024)",
+     "source": "https://www.thecanadianpressnews.ca/globenewswire_press_releases/chartwell-retirement-residences-announces-acquisition-of-ownership-interests-in-10-modern-residences-comprising-3-233/article_4257010e-8128-59dd-8f4d-9296547a9651.html"
+    }
+   ]
+  },
+  {
+   "name": "Rockpoint Gas Storage",
+   "tsx": "RGSI",
+   "sector": "Energy / Gas storage",
+   "owner": "Brookfield: all 79.8M Class B shares, ~60% of votes",
+   "status": "Watch",
+   "trigger_type": "Sponsor overhang",
+   "trigger": "Brookfield sold all its Class A shares in a C$459M bought deal secondary (Feb 2026, C$28) but still owns every Class B share and ~60% of votes.",
+   "product": "Secondary",
+   "size_cad_m": [
+    400,
+    500
+   ],
+   "timing": "2027, if Brookfield exchanges and sells Class B (structure to confirm)",
+   "angle": "Same playbook as the Feb deal: float expansion via sponsor sell-down. Size likely similar to February.",
+   "sources": [
+    "https://www.torys.com/work/2026/02/b54e1c25-9f29-4ba7-a740-15a159bf999b",
+    "https://boereport.com/2026/02/17/rockpoint-gas-storage-inc-announces-c427-million-secondary-bought-deal-offering/amp/"
+   ],
+   "relationships": []
+  },
+  {
+   "name": "Strathcona Resources",
+   "tsx": "SCR",
+   "sector": "Energy / Oil sands",
+   "owner": "Waterous Energy Fund ~57%",
+   "status": "Watch",
+   "trigger_type": "Acquisition funding",
+   "trigger": "Agreed to buy Greenfire for C$2.7–2.9B incl. ~C$550M net debt (Nov 8). Cash option is uncapped (C$11/share); WEF takes stock. Closing early 2027.",
+   "product": "Equity (acquisition funding)",
+   "size_cad_m": null,
+   "timing": "Around closing, early 2027",
+   "angle": "Cash needed for non-WEF holders who elect cash, plus a controlled float (WEF ~57%) that could expand via secondary later.",
+   "sources": [
+    "https://www.worldoil.com/news/2026/11/9/strathcona-to-acquire-greenfire-in-2-1-billion-oil-sands-deal/",
+    "https://www.oilandgas360.com/strathcona-to-acquire-greenfire-in-2-1-billion-deal-expanding-canadian-oil-sands-production/"
+   ],
+   "relationships": []
+  },
+  {
+   "name": "American Barrick Gold",
+   "tsx": null,
+   "sector": "Mining / Gold",
+   "owner": "Barrick Mining (selling 10–15%)",
+   "status": "Filed",
+   "trigger_type": "IPO filed",
+   "trigger": "Barrick filed with the SEC (Nov 10) to IPO its North American gold business; NYSE symbol ABGC. Proceeds to Barrick for return to shareholders.",
+   "product": "IPO",
+   "size_cad_m": null,
+   "timing": "Targeted end of 2026 / early 2027",
+   "angle": "Canadian champion's carve-out with no indication of a TSX listing in the latest filing. Fight for the Canadian tranche / secondary TSX listing.",
+   "sources": [
+    "https://www.ctvnews.ca/business/article/barrick-mining-files-ipo-for-a-new-company-to-hold-its-north-american-gold-assets/",
+    "https://www.bloomberg.com/news/articles/2026-02-05/barrick-to-spin-off-north-american-gold-assets-through-ipo"
+   ],
+   "relationships": []
+  },
+  {
+   "name": "Cadillac Mines",
+   "tsx": "CADY",
+   "sector": "Mining / Gold",
+   "owner": "IPO selling shareholders; Agnico Eagle (C$60M concurrent PP)",
+   "status": "Watch",
+   "trigger_type": "Post-IPO supply",
+   "trigger": "C$346.6M IPO in July 2026 (primary + secondary). Selling shareholders remain; developer with capex ahead.",
+   "product": "Secondary",
+   "size_cad_m": [
+    100,
+    250
+   ],
+   "timing": "After lock-up (typically 120–180 days; verify in prospectus)",
+   "angle": "Two levers: remaining selling shareholders after lock-up, and primary equity for development.",
+   "sources": [
+    "https://www.ifre.com/equities/2459502/ifr-us-ecm-calendar"
+   ],
+   "relationships": []
+  },
+  {
+   "name": "Topaz Energy",
+   "tsx": "TPZ",
+   "sector": "Energy / Royalties",
+   "owner": "Tourmaline Oil (remaining stake)",
+   "status": "Watch",
+   "trigger_type": "Strategic holder sell-down",
+   "trigger": "Tourmaline sold C$330.6M of Topaz in a bought deal secondary (Oct 2026) and says it holds the rest for investment.",
+   "product": "Secondary",
+   "size_cad_m": [
+    250,
+    350
+   ],
+   "timing": "2027",
+   "angle": "Parent has shown willingness to monetize; repeat secondary is the natural next step.",
+   "sources": [
+    "https://www.newswire.ca/news-releases/tourmaline-and-topaz-announce-the-closing-of-330-6-million-bought-deal-secondary-offering-of-topaz-common-shares-821576147.html"
+   ],
+   "relationships": []
+  },
+  {
+   "name": "Vale Base Metals",
+   "tsx": null,
+   "sector": "Mining / Copper & nickel",
+   "owner": "Vale ~90%, Manara ~10%",
+   "status": "Preparing",
+   "trigger_type": "IPO readiness",
+   "trigger": "CEO said the unit aims to be IPO-ready by mid-2026; Vale's CFO says it is 'not in a rush'.",
+   "product": "IPO",
+   "size_cad_m": null,
+   "timing": "Vale's call; no filing yet",
+   "angle": "Potentially the largest Toronto-HQ listing in years; copper exposure.",
+   "sources": [
+    "https://www.mining.com/web/vale-base-metals-aims-to-be-ipo-ready-by-midyear-ceo-says",
+    "https://thelogic.co/briefing/vale-still-waiting-for-a-market-window-for-mega-ipo/"
+   ],
+   "relationships": []
+  },
+  {
+   "name": "Bird Construction",
+   "tsx": "BDT",
+   "sector": "Industrials / Construction",
+   "owner": "Widely held",
+   "status": "Cooldown",
+   "trigger_type": "Recently raised",
+   "trigger": "Raised ~C$253M (Nov 2026) to fund Kel-Gor, now closed; dividend up 50%.",
+   "product": "Primary follow-on",
+   "size_cad_m": null,
+   "timing": "Next window after integration",
+   "angle": "Relationship maintenance; next M&A will need equity again.",
+   "sources": [
+    "https://www.newswire.ca/news-releases/bird-announces-closing-of-253-million-bought-deal-public-offering-of-common-shares-and-the-exercise-in-full-of-over-allotment-option-897611270.html"
+   ],
+   "relationships": []
+  },
+  {
+   "name": "Enbridge",
+   "tsx": "ENB",
+   "sector": "Energy / Midstream",
+   "owner": "Widely held",
+   "status": "Cooldown",
+   "trigger_type": "Recently raised",
+   "trigger": "C$2.6B bought deal (Sep 2026) to fund announced acquisitions; regular US notes issuance.",
+   "product": "Primary follow-on",
+   "size_cad_m": null,
+   "timing": "Next large M&A",
+   "angle": "All big-six banks were bookrunners; RBC and CIBC led. Defend, not hunt.",
+   "sources": [
+    "https://www.sec.gov/Archives/edgar/data/895728/000110465926106404/tm2624881d5_ex99-1.htm"
+   ],
+   "relationships": []
+  },
+  {
+   "name": "1Password",
+   "tsx": null,
+   "sector": "Technology / Security software",
+   "owner": "Private, VC-backed",
+   "status": "Watch",
+   "trigger_type": "Management statement",
+   "trigger": "CEO told CRN that 2027 could present an opportunity to consider going public.",
+   "product": "IPO",
+   "size_cad_m": null,
+   "timing": "2027 at the earliest; venue open (TSX/Nasdaq/dual)",
+   "angle": "Venue question is the pitch: case for a dual listing with a Canadian tranche.",
+   "sources": [
+    "https://news.crunchbase.com/public/ipo/startup-predictions-2027-openai-anduril-oura-whoop-discord/"
+   ],
+   "relationships": []
+  }
  ]
 }
