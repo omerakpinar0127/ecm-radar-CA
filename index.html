@@ -32,6 +32,7 @@ a{color:var(--amb);text-decoration:none}
 #intro .go{opacity:0;animation:inln .4s forwards;margin-top:26px;color:#fff;font-size:13px;letter-spacing:.12em}
 #intro .go span{animation:b 1.1s steps(1) 1s infinite}
 @keyframes inln{to{opacity:1;transform:none}}
+.cyc{font:12px/1.6 var(--mono);color:#666;display:flex;flex-wrap:wrap;align-items:center;gap:2px 4px}.cyc i{font-style:normal;color:#333}.cyc .past{color:#8a6a3a}.cyc .cur{color:var(--amb);font-weight:600}.cyc b{color:#fff;font-weight:400}
 /* window chrome */
 .top{display:flex;justify-content:space-between;align-items:center;background:#1b1b1b;color:#ddd;padding:4px 8px;font-size:12.5px;border-bottom:1px solid #333}
 .top .sel{border:1px solid #555;background:#2a2a2a;padding:0 6px;color:#eee}
@@ -197,6 +198,8 @@ select.in{border:0;font-family:var(--mono);font-size:12.5px;cursor:pointer}
       <div class="hr"><span class="rd">Stale ×0.6</span><span>No new signal in 60+ days.</span></div>
       <div class="hr"><span>Window</span><span>Open ×1.15 (near 52w high, up 3m) · Closed ×0.8 (25%+ off high or down 15%+ in 3m).</span></div>
 
+      <div class="hr"><span>Cycle</span><span>Every finished deal seeds the next window. Holder deals: Signal → In market → Priced → Lock-up → Next sale. Company raises: … → Cooldown → Next raise. Programs (ATM): Set up → Active → Expiry → Renewal.</span></div>
+
       <div class="hh">BANK LENS</div>
       <div class="hr"><span class="g">DEFEND · LEAD</span><span>Bank led their equity. Protect it.</span></div>
       <div class="hr"><span class="g">DEFEND</span><span>Bank was in their equity syndicate.</span></div>
@@ -213,7 +216,7 @@ select.in{border:0;font-family:var(--mono);font-size:12.5px;cursor:pointer}
     </div>
   </section>
   <div class="sugg"><div>Suggested Functions</div><div><b>LENS</b>Re-rank prospects for one bank</div><div><b>NEWS</b>Newswire feed + auto syndicates, hourly</div></div>
-  <footer class="legend">ECMR · <span class="am">site v2026-12-13 20:20</span> · Font: Bergoom (SIL OFL) · Sources linked on every entry · C$ unless noted · Sizes include over-allotment where exercised · <span id="upd"></span></footer>
+  <footer class="legend">ECMR · <span class="am">site v2026-12-13 20:40</span> · Font: Bergoom (SIL OFL) · Sources linked on every entry · C$ unless noted · Sizes include over-allotment where exercised · <span id="upd"></span></footer>
 </div>
 <script>
 const $=s=>document.querySelector(s);
@@ -264,6 +267,27 @@ const relOf=name=>{const k=Object.keys(REL).find(k=>k.toLowerCase()===name.toLow
 const ranked=r=>Object.entries(r).sort((a,b)=>b[1].score-a[1].score);
 const dot=s=>s>=6?"●":s>=2.5?"◐":s>0?"○":"";
 
+
+/* ---------- deal cycle: every finished deal seeds the next window ---------- */
+function cycleOf(p){
+  const today=new Date().toISOString().slice(0,10);
+  const tt=(p.trigger_type||"")+" "+(p.product||"");
+  const kind=/ATM|equity program/i.test(tt)?"program":/Secondary|sell-down|Sponsor|Post-IPO|holder|\bIPO\b/i.test(tt)?"holder":"issuer";
+  const cal=ALLCAL.filter(e=>sameCo(e.issuer,p.name)).sort((a,b)=>a.date.localeCompare(b.date));
+  if(kind==="program"){
+    const ex=cal.find(e=>/ATM expiry|Shelf expiry/.test(e.kind)&&e.date>=today);
+    const i=ex&&daysAgo(ex.date)>=-30?2:1;
+    return{kind,labels:["Set up","Active","Expiry","Renewal"],i,next:ex?fd(ex.date):"",nextAt:2}}
+  const done=DEALEV.filter(e=>sameCo(e.issuer,p.name)&&e.stage==="done"&&e.date<=today).sort((a,b)=>b.date.localeCompare(a.date))[0];
+  const st=p.as.st;
+  if(kind==="holder"){
+    const lk=cal.find(e=>/Lock-up expiry|Projected sell-down/.test(e.kind)&&e.date>=today);
+    const i=st==="In market"?1:st==="Just priced"?2:lk?3:done?4:0;
+    return{kind,labels:["Signal","In market","Priced","Lock-up","Next sale"],i,next:lk?"~"+fd(lk.date):i===4?"window open":"",nextAt:4}}
+  const i=st==="In market"?1:st==="Just priced"?2:st==="Cooldown"?3:0;
+  return{kind,labels:["Signal","In market","Priced","Cooldown","Next raise"],i,next:i===3&&done?"~"+fd(new Date(new Date(done.date).getTime()+60*864e5).toISOString().slice(0,10)):i>=2?"on new trigger":"",nextAt:4}}
+function cycleHTML(p){const c=cycleOf(p);
+  return `<span class="cyc">${c.labels.map((l,k)=>`<span class="${k===c.i?"cur":k<c.i?"past":""}">${k===c.i?"●":k<c.i?"●":"○"} ${l}${k===c.nextAt&&c.next?` <b>${esc(c.next)}</b>`:""}</span>`).join('<i>─</i>')}</span>`}
 /* ---------- auto-status ---------- */
 let DEALEV=[],CALEV=[],ALLCAL=[];
 const sameCo=(a,b)=>{a=normCo(a).toLowerCase();b=normCo(b).toLowerCase();return a&&b&&(a===b||a.startsWith(b)||b.startsWith(a))};
@@ -319,6 +343,7 @@ function renderProspects(){
       <span class="c-s">${(()=>{const m=mk(p);return m?`<span class="${m.window==="Open"?"g":m.window==="Closed"?"rd":"dm"}" title="market window">${m.window==="Open"?"▲":m.window==="Closed"?"▼":"■"}</span> `:""})()}<span class="am">${esc(p.product.replace("Equity (acquisition funding)","Acq. equity"))}</span><br>${w?"C$"+money(Math.round(w*10)/10):'<span class="dm">—</span>'}</span></summary>
       <div class="body"><dl class="kv">${(()=>{const m=mk(p);if(!m)return"";const last=DEALEV.filter(e=>sameCo(e.issuer,p.name)).sort((a,b)=>b.date.localeCompare(a.date))[0];
         return`<dt>Market window</dt><dd><b class="${m.window==="Open"?"g":m.window==="Closed"?"rd":"am"}">${m.window}</b> <span class="dm">· ${m.pct_off_52w_high}% below 52w high · 3m ${m.ret_3m>0?"+":""}${m.ret_3m}% · 1m ${m.ret_1m>0?"+":""}${m.ret_1m}%${last?` · last raise ${daysAgo(last.date)}d ago`:""} (as of ${esc(m.as_of)})</span></dd>`})()}
+      <dt>Cycle</dt><dd>${cycleHTML(p)}</dd>
       <dt>Status</dt><dd><b>${esc(p.as.st)}</b> <span class="dm">· ${esc(p.as.why)} (auto)</span></dd><dt>Trigger</dt><dd>${esc(p.trigger)}</dd><dt>Owner</dt><dd>${esc(p.owner)}</dd>
       <dt>Likely product</dt><dd>${esc(p.product)} <span class="dm">(estimate)</span></dd>
       <dt>Size C$</dt><dd>${p.size_cad_m?money(p.size_cad_m[0])+"–"+money(p.size_cad_m[1]):"—"} ${w?`<span class="dm">· est. fees C$${money(Math.round(w*10)/10)}</span>`:""}</dd>
