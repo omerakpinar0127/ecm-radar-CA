@@ -1,0 +1,105 @@
+{
+ "note": "Would the radar's trigger rules have flagged each 2026 Canadian equity deal over C$100M before launch? Lead time = launch date minus date of the first public signal the rules would catch.",
+ "rows": [
+  {
+   "deal": "Apotex Health IPO",
+   "launch": "2026-06-09",
+   "type": "IPO",
+   "signal": "Bloomberg reports SK Capital planning a Toronto IPO",
+   "signal_date": "2026-02-23",
+   "rule": "IPO talk / readiness",
+   "result": "Flagged",
+   "source": "https://ca.investing.com/news/stock-market-news/apotex-eyes-up-to-730-million-toronto-ipo-in-first-half--bloomberg-93CH-4473164"
+  },
+  {
+   "deal": "Rockpoint secondary (Brookfield)",
+   "launch": "2026-02-17",
+   "type": "Secondary",
+   "signal": "Brookfield retains control after Oct 2025 IPO",
+   "signal_date": "2025-10-15",
+   "rule": "Sponsor overhang",
+   "result": "Flagged",
+   "source": "https://www.torys.com/work/2026/02/b54e1c25-9f29-4ba7-a740-15a159bf999b"
+  },
+  {
+   "deal": "Cadillac Mines IPO",
+   "launch": "2026-07-23",
+   "type": "IPO",
+   "signal": "First public report was the launch itself",
+   "signal_date": "2026-07-20",
+   "rule": "none",
+   "result": "Missed",
+   "source": "https://www.bloomberg.com/news/articles/2026-07-20/gold-miner-cadillac-backers-seek-258-million-in-canada-ipo"
+  },
+  {
+   "deal": "Celestica US$3B primary",
+   "launch": "2026-08-05",
+   "type": "Primary",
+   "signal": "Announced alongside capex-driven demand outlook",
+   "signal_date": "2026-08-05",
+   "rule": "Capex funding need (soft before)",
+   "result": "Concurrent",
+   "source": "https://www.sec.gov/Archives/edgar/data/0001030894/000110465926091215/tm2621135d5_fwp.htm"
+  },
+  {
+   "deal": "Enbridge C$2.6B bought deal",
+   "launch": "2026-09-09",
+   "type": "Acquisition equity",
+   "signal": "Tallgrass acquisition announced the same day",
+   "signal_date": "2026-09-09",
+   "rule": "Acquisition funding",
+   "result": "Concurrent",
+   "source": "https://www.enbridge.com/media-center/news/details?id=123889"
+  },
+  {
+   "deal": "Apotex secondary (Sep)",
+   "launch": "2026-09-15",
+   "type": "Secondary",
+   "signal": "SK Capital still majority holder after IPO close",
+   "signal_date": "2026-06-16",
+   "rule": "Sponsor overhang",
+   "result": "Flagged",
+   "source": "https://investors.apotex.com/2026-06-16-APOTEX-HEALTH-CORP-ANNOUNCES-CLOSING-OF-UPSIZED-INITIAL-PUBLIC-OFFERING-AND-EXERCISE-OF-OVER-ALLOTMENT-OPTION-IN-FULL?asPDF=1"
+  },
+  {
+   "deal": "Topaz secondary (Tourmaline)",
+   "launch": "2026-09-22",
+   "type": "Secondary",
+   "signal": "Tourmaline's Oct 2025 sell-down and stated plan to keep reducing",
+   "signal_date": "2025-10-08",
+   "rule": "Strategic holder sell-down",
+   "result": "Flagged",
+   "source": "https://www.torys.com/work/2025/10/a41fff27-1195-4f69-90cf-f74a2c89752f"
+  },
+  {
+   "deal": "Bird Construction C$253M",
+   "launch": "2026-11-16",
+   "type": "Acquisition equity",
+   "signal": "Kel-Gor acquisition funding (verify whether announced same day)",
+   "signal_date": "2026-11-16",
+   "rule": "Acquisition funding",
+   "result": "Concurrent",
+   "source": "https://www.newswire.ca/news-releases/bird-announces-closing-of-253-million-bought-deal-public-offering-of-common-shares-and-the-exercise-in-full-of-over-allotment-option-897611270.html"
+  },
+  {
+   "deal": "Apotex secondary + block (Dec)",
+   "launch": "2026-12-07",
+   "type": "Secondary",
+   "signal": "Second sell-down in Sep; SK Capital still ~45%",
+   "signal_date": "2026-09-18",
+   "rule": "Sponsor sell-down pattern",
+   "result": "Flagged",
+   "source": "https://dealroom.co/news/179716-apotex-shareholders-sell-364m-in-latest-post-ipo-block-sale/"
+  },
+  {
+   "deal": "Chartwell C$750M bought deal",
+   "launch": "2026-12-10",
+   "type": "Acquisition equity",
+   "signal": "Revera acquisition announced the same day",
+   "signal_date": "2026-12-10",
+   "rule": "Acquisition funding",
+   "result": "Concurrent",
+   "source": "https://www.globenewswire.com/news-release/2026/12/10/3419641/0/en/chartwell-retirement-residences-to-acquire-portfolio-of-27-retirement-residences-for-2-55-billion-from-psp-investments-and-announces-750-million-bought-deal-offering-of-trust-units.html"
+  }
+ ]
+}

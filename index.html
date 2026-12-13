@@ -130,6 +130,7 @@ select.in{border:0;font-family:var(--mono);font-size:12.5px;cursor:pointer}
       <button data-t="calendar"><b>3)</b> Calendar</button>
       <button data-t="deals"><b>4)</b> Deals</button>
       <button data-t="live"><b>5)</b> Live</button>
+      <button data-t="backtest"><b>6)</b> Backtest</button>
       <button data-t="about"><b>97)</b> Help</button>
     </div>
     <div class="rtitle"><span>Page 1</span><span id="rt" style="color:#fff;font-size:14px;margin:0">Origination Call List</span></div>
@@ -140,6 +141,7 @@ select.in{border:0;font-family:var(--mono);font-size:12.5px;cursor:pointer}
   <section id="calendar" class="hidden"></section>
   <section id="deals" class="hidden"></section>
   <section id="live" class="hidden"></section>
+  <section id="backtest" class="hidden"></section>
   <section id="about" class="hidden">
     <div class="txt">
       <p><b>What this is.</b> An origination tool from the sell side's point of view: which Canadian issuers are likely to come to market, with what product, and which banks already have the relationship.</p>
@@ -164,8 +166,8 @@ async function j(p){try{const r=await fetch(p+"?v="+Date.now());if(!r.ok)return 
 function tick(){$("#clk").textContent=new Date().toLocaleString("en-CA",{timeZone:"America/Toronto",hour:"2-digit",minute:"2-digit",second:"2-digit",hour12:false})+" TOR"}
 tick();setInterval(tick,1000);
 
-const T={prospects:["ECMR CA Prospects","Origination Call List"],coverage:["ECMR CA Coverage","Relationship Map"],calendar:["ECMR CA Calendar","Catalysts & Sell-down Windows"],deals:["ECMR CA Deals","Canadian Equity Offerings"],live:["ECMR CA Live","Live Newswire Feed"],about:["ECMR CA Help","Help"]};
-const keys={1:"prospects",2:"coverage",3:"calendar",4:"deals",5:"live",9:"about"};
+const T={prospects:["ECMR CA Prospects","Origination Call List"],coverage:["ECMR CA Coverage","Relationship Map"],calendar:["ECMR CA Calendar","Catalysts & Sell-down Windows"],backtest:["ECMR CA Backtest","Would It Have Called It?"],deals:["ECMR CA Deals","Canadian Equity Offerings"],live:["ECMR CA Live","Live Newswire Feed"],about:["ECMR CA Help","Help"]};
+const keys={1:"prospects",2:"coverage",3:"calendar",4:"deals",5:"live",6:"backtest",9:"about"};
 function go(t){document.querySelectorAll(".fk button").forEach(x=>x.classList.toggle("on",x.dataset.t===t));
   document.querySelectorAll("section").forEach(s=>s.classList.toggle("hidden",s.id!==t));
   $("#tbox").textContent=T[t][0];$("#rt").textContent=T[t][1]}
@@ -284,6 +286,22 @@ function renderCalendar(D,C){
   <div class="legend">Projected windows are a simple average of past gaps, not a forecast. Lock-up terms must be checked in each prospectus.</div>`;
 }
 
+/* ---------- backtest ---------- */
+function renderBacktest(B){if(!B)return;
+  const rows=B.rows.map(r=>({...r,lead:Math.round((new Date(r.launch)-new Date(r.signal_date))/864e5)})).sort((a,b)=>a.launch.localeCompare(b.launch));
+  const fl=rows.filter(r=>r.result==="Flagged"),co=rows.filter(r=>r.result==="Concurrent"),mi=rows.filter(r=>r.result==="Missed");
+  const avg=fl.length?Math.round(fl.reduce((s,r)=>s+r.lead,0)/fl.length):0;
+  const sup=rows.filter(r=>/Secondary/.test(r.type)),supF=sup.filter(r=>r.result==="Flagged").length;
+  const acq=rows.filter(r=>/Acquisition|Primary/.test(r.type)),acqF=acq.filter(r=>r.result==="Flagged").length;
+  $("#backtest").innerHTML=`<div class="hl"><span>Deals<b>${rows.length}</b></span><span>Flagged early<b class="g">${fl.length}</b></span><span>Avg lead<b class="g">${avg} days</b></span><span>Concurrent<b class="y">${co.length}</b></span><span>Missed<b class="rd">${mi.length}</b></span></div>
+  <div class="tbl" style="margin-top:6px"><div class="txt"><p><b>Finding.</b> Holder-driven supply is predictable: <b class="g">${supF}/${sup.length}</b> secondaries were flagged (flagged deals averaged <b class="g">${avg} days</b> of lead time), because sponsor and strategic stakes are public and sell-downs repeat. Issuer-driven acquisition and growth equity is not: <b class="y">${acqF}/${acq.length}</b> flagged, because the raise is launched the same day as the deal it funds. For those, the radar's job is not timing but readiness: who has M&A appetite, and which banks are already in the syndicate when it lands.</p></div></div>
+  <div class="tbl" style="margin-top:8px"><div class="colh" style="grid-template-columns:78px 1fr 90px"><span>Launch</span><span>Deal / First signal</span><span>Result · Lead</span></div>`+
+  rows.map(r=>`<div style="display:grid;grid-template-columns:78px 1fr 90px;gap:8px;padding:3px 6px;border-bottom:1px solid #141414">
+   <span class="c-d">${fd(r.launch)}</span><span><span class="c-n" style="white-space:normal">${esc(r.deal)}</span> <span class="dm" style="font-size:12.5px">${esc(r.signal)} (${fd(r.signal_date)}) · rule: ${esc(r.rule)}</span> <a class="lnk" style="margin:0" href="${esc(r.source)}" target="_blank" rel="noopener">${host(r.source)}</a></span>
+   <span class="c-s ${r.result==="Flagged"?"g":r.result==="Concurrent"?"y":"rd"}" style="font-size:13px">${esc(r.result)}<br>${r.result==="Flagged"?r.lead+"d":"—"}</span></div>`).join("")+
+  `</div><div class="legend">${esc(B.note)} Small sample; first-signal dates come from public reporting and are the earliest found, not necessarily the earliest that existed.</div>`;
+}
+
 /* ---------- deals + league ---------- */
 function renderDeals(D){
   const ds=D.deals.slice().sort((a,b)=>b.date.localeCompare(a.date));
@@ -331,12 +349,12 @@ function renderLive(A){
 }
 
 (async()=>{
-  const [D,P,A,R,L,PA,C]=await Promise.all([j("data/deals.json"),j("data/prospects.json"),j("data/auto.json"),j("data/relationships.json"),j("data/relationships_live.json"),j("data/prospects_auto.json"),j("data/calendar.json")]);
+  const [D,P,A,R,L,PA,C,B]=await Promise.all([j("data/deals.json"),j("data/prospects.json"),j("data/auto.json"),j("data/relationships.json"),j("data/relationships_live.json"),j("data/prospects_auto.json"),j("data/calendar.json"),j("data/backtest.json")]);
   if(P&&PA&&PA.prospects){const man=P.prospects.map(x=>x.name.toLowerCase());
     for(const a of PA.prospects){if(a.rejected)continue;const m=P.prospects.find(x=>x.name.toLowerCase()===a.name.toLowerCase());
       if(m){(m.signals=m.signals||[]).push(a)}else P.prospects.push(a)}}
   P0=P;window.__L=L;buildRel(R,D,P,L);
-  renderProspects();renderCoverage(R);if(D){renderDeals(D);renderCalendar(D,C)}renderLive(A);
+  renderProspects();renderCoverage(R);if(D){renderDeals(D);renderCalendar(D,C)}renderLive(A);renderBacktest(B);
   $("#lens").onchange=e=>{LENS=e.target.value;renderProspects();renderCoverage(R)};
   $("#upd").textContent="Data "+((A&&A.updated)||(D&&D.updated)||"");
 })();

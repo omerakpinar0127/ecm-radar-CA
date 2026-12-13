@@ -115,10 +115,10 @@
    "ticker": "TSX: ENB",
    "type": "Bought deal",
    "sector": "Energy / Midstream",
-   "size_cad_m": 2600.0,
+   "size_cad_m": 2990.0,
    "price": 66.85,
    "status": "Closed",
-   "notes": "38.9M shares at C$66.85 to fund announced acquisitions; 15% over-allotment option. RBC and CIBC led; Scotiabank, BMO, TD and National Bank were joint bookrunners.",
+   "notes": "38.9M shares at C$66.85, launched the same day as the US$2.55B Tallgrass crude acquisition (Sep 9); over-allotment exercised for ~C$3.0B gross. RBC and CIBC led; Scotiabank, BMO, TD and National Bank were joint bookrunners.",
    "leads": [
     "RBC Capital Markets",
     "CIBC Capital Markets",
@@ -271,6 +271,31 @@
    ],
    "syndicate": [],
    "source": "https://www.tradingview.com/news/invezz:165504bf0094b:0-canada-ipo-market-seen-reawakening-in-2026-after-years-of-stagnation/"
+  },
+  {
+   "date": "2026-08-05",
+   "issuer": "Celestica",
+   "ticker": "TSX/NYSE: CLS",
+   "type": "Marketed primary",
+   "sector": "Technology / AI infrastructure",
+   "size_cad_m": null,
+   "price": null,
+   "status": "Closed",
+   "notes": "US$3.0B treasury offering at US$310, upsized to ~US$3.45B gross with the over-allotment; proceeds for working capital and capex. Size in US$, excluded from C$ totals.",
+   "leads": [
+    "BofA",
+    "Citi",
+    "TD Securities"
+   ],
+   "syndicate": [
+    "BNP Paribas",
+    "Credit Agricole",
+    "MUFG",
+    "Scotiabank",
+    "Canaccord Genuity",
+    "Stifel"
+   ],
+   "source": "https://www.barchart.com/story/news/3680965/celestica-announces-pricing-of-equity-offering"
   }
  ]
 }
