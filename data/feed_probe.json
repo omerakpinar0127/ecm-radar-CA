@@ -1,0 +1,91 @@
+{
+ "newswire_ca_all": {
+  "status": 200,
+  "bytes": 32536,
+  "items": 20,
+  "underwriter_mention": false,
+  "first_titles": [
+   "Media advisory - Government of Canada advances AI literacy for Canadians",
+   "Joint statement by Prime Minister Carney and Prime Minister Modi: Transforming Canada-India relations to strategically shape our shared future",
+   "La Leyenda brand Sheep Cheese with Espelette Pepper recalled due to Listeria monocytogenes"
+  ]
+ },
+ "newswire_ca_fin": {
+  "status": 200,
+  "bytes": 32741,
+  "items": 20,
+  "underwriter_mention": false,
+  "first_titles": [
+   "Enbridge Inc. and Westcoast Energy Inc. Announce Noteholder Approval of Proposed Debt Exchange Transaction",
+   "G2S2 CAPITAL INC. ANNOUNCES INCREASED INVESTMENT IN WESTERN ENERGY SERVICES CORP.",
+   "WALL FINANCIAL CORPORATION ANNOUNCES Q3 2027 FISCAL RESULTS"
+  ]
+ },
+ "prnewswire_all": {
+  "status": 200,
+  "bytes": 44943,
+  "items": 20,
+  "underwriter_mention": false,
+  "first_titles": [
+   "D-Wave Quantum Inc. (QBTS) Investors: December 15, 2026, Deadline in Securities Fraud Class Action Lawsuit - Kessler Topaz Meltzer &amp; Check, LLP",
+   "Sobi appoints Tolga Tanguler as Chief Executive Officer",
+   "Sobi appoints Tolga Tanguler as Chief Executive Officer"
+  ]
+ },
+ "gnw_canada": {
+  "error": "HTTP Error 403: Forbidden"
+ },
+ "gnw_public": {
+  "error": "HTTP Error 403: Forbidden"
+ },
+ "gnw_keyword": {
+  "error": "HTTP Error 403: Forbidden"
+ },
+ "newsfile_all": {
+  "status": 200,
+  "bytes": 25,
+  "items": 0,
+  "underwriter_mention": false,
+  "first_titles": []
+ },
+ "newsfile_rss": {
+  "status": 202,
+  "bytes": 0,
+  "items": 0,
+  "underwriter_mention": false,
+  "first_titles": []
+ },
+ "businesswire_ca": {
+  "status": 200,
+  "bytes": 951,
+  "items": 0,
+  "underwriter_mention": false,
+  "first_titles": [
+   "Business Wire"
+  ]
+ },
+ "gnews_bought": {
+  "status": 200,
+  "bytes": 6502,
+  "items": 3,
+  "underwriter_mention": false,
+  "first_titles": [
+   "Google News",
+   "Q-Gold Resources Closes C$5 Million Bought Deal Financing - The Globe and Mail",
+   "APOTEX HEALTH CORP. ANNOUNCES CLOSING OF BOUGHT DEAL SECONDARY OFFERING AND CONCURRENT BLOCK TRADE AND EXERCISE OF OVER-ALLOTMENT OPTION IN FULL - PR Newswire Canada"
+  ]
+ },
+ "gnw_article": {
+  "error": "HTTP Error 403: Forbidden"
+ },
+ "newswire_article": {
+  "error": "HTTP Error 403: Forbidden"
+ },
+ "newsfile_article": {
+  "status": 202,
+  "bytes": 0,
+  "items": 0,
+  "underwriter_mention": false,
+  "first_titles": []
+ }
+}
