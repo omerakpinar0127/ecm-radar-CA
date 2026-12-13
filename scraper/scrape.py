@@ -1,4 +1,4 @@
-# v1.1
+# v1.2
 """ECM Radar scraper.
 
 Pulls Canadian equity-deal and IPO-signal headlines from Google News RSS
@@ -108,7 +108,10 @@ def classify_llm(items, key):
                        "messages": [{"role": "user", "content": prompt}]}).encode()
     raw = fetch("https://api.anthropic.com/v1/messages", data=body, timeout=120, headers={
         "x-api-key": key, "anthropic-version": "2023-06-01", "content-type": "application/json"})
-    text = json.loads(raw)["content"][0]["text"]
+    resp = json.loads(raw)
+    text = "".join(b.get("text", "") for b in resp.get("content", []) if b.get("type") == "text")
+    if "[" not in text:
+        raise ValueError(f"no JSON in response: {json.dumps(resp)[:300]}")
     text = text[text.find("["): text.rfind("]") + 1]
     return {int(o["i"]): o for o in json.loads(text)}
 
