@@ -210,7 +210,8 @@ function renderProspects(){
   P.prospects.forEach(p=>p.strength=strengthOf(p));
   const rows=P.prospects.map(p=>{const r=relOf(p.name),w=wallet(p,F),v=LENS&&r[LENS];
     const lens=!LENS||p.strength<=1?"":v&&v.ll>0?"DEFEND · LEAD":v&&v.eq>0?"DEFEND":v?"ADJACENT":"WHITESPACE";return{p,r,w,lens}});
-  rows.sort((a,b)=>(b.p.strength*(b.w||5))-(a.p.strength*(a.w||5)));
+  const cw=p=>!p.auto?1:p.confidence==="high"?0.9:p.confidence==="medium"?0.7:0.4;
+  rows.sort((a,b)=>(b.p.strength*(b.w||5)*cw(b.p))-(a.p.strength*(a.w||5)*cw(a.p)));
   let f="All";
   const head=()=>{if(!LENS)return`<div class="hl"><span>Prospects<b>${rows.length}</b></span><span>Auto<b style="color:#7fb2ff">${rows.filter(x=>x.p.auto).length}</b></span><span>Hot / live<b class="g">${rows.filter(x=>x.p.strength>=5).length}</b></span><span>Est. wallet C$<b>${money(Math.round(rows.reduce((s,x)=>s+(x.p.strength>1&&x.w?x.w:0),0)))}</b></span><span>Lens<b class="dm">pick a bank above</b></span></div>`;
     const d=rows.filter(x=>x.lens.startsWith("DEFEND")),ad=rows.filter(x=>x.lens=="ADJACENT"),ws=rows.filter(x=>x.lens=="WHITESPACE"),sum=a=>money(Math.round(a.reduce((s,x)=>s+(x.w||0),0)));
