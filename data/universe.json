@@ -1,55 +1,333 @@
 {
  "note": "Prospect universe v1. us_ticker = SEC-registered (MJDS) ticker used to pull filings from EDGAR; null = TSX-only, covered via newswires and manual research.",
  "companies": [
-  {"name":"Enbridge","tsx":"ENB","us_ticker":"ENB","sector":"Energy / Midstream"},
-  {"name":"TC Energy","tsx":"TRP","us_ticker":"TRP","sector":"Energy / Midstream"},
-  {"name":"Pembina Pipeline","tsx":"PPL","us_ticker":"PBA","sector":"Energy / Midstream"},
-  {"name":"South Bow","tsx":"SOBO","us_ticker":"SOBO","sector":"Energy / Midstream"},
-  {"name":"Keyera","tsx":"KEY","us_ticker":null,"sector":"Energy / Midstream"},
-  {"name":"AltaGas","tsx":"ALA","us_ticker":null,"sector":"Energy / Midstream & Utilities"},
-  {"name":"Cenovus Energy","tsx":"CVE","us_ticker":"CVE","sector":"Energy / Oil & Gas"},
-  {"name":"Tourmaline Oil","tsx":"TOU","us_ticker":null,"sector":"Energy / Oil & Gas"},
-  {"name":"Topaz Energy","tsx":"TPZ","us_ticker":null,"sector":"Energy / Royalties"},
-  {"name":"Fortis","tsx":"FTS","us_ticker":"FTS","sector":"Utilities"},
-  {"name":"Emera","tsx":"EMA","us_ticker":null,"sector":"Utilities"},
-  {"name":"Hydro One","tsx":"H","us_ticker":null,"sector":"Utilities"},
-  {"name":"Capital Power","tsx":"CPX","us_ticker":null,"sector":"Utilities / Power"},
-  {"name":"Northland Power","tsx":"NPI","us_ticker":null,"sector":"Utilities / Renewables"},
-  {"name":"TransAlta","tsx":"TA","us_ticker":"TAC","sector":"Utilities / Power"},
-  {"name":"Brookfield Renewable","tsx":"BEP.UN","us_ticker":"BEP","sector":"Utilities / Renewables"},
-  {"name":"Brookfield Infrastructure","tsx":"BIP.UN","us_ticker":"BIP","sector":"Infrastructure"},
-  {"name":"Barrick Mining","tsx":"ABX","us_ticker":"B","sector":"Mining / Gold"},
-  {"name":"Agnico Eagle","tsx":"AEM","us_ticker":"AEM","sector":"Mining / Gold"},
-  {"name":"Kinross Gold","tsx":"K","us_ticker":"KGC","sector":"Mining / Gold"},
-  {"name":"Teck Resources","tsx":"TECK.B","us_ticker":"TECK","sector":"Mining / Base metals"},
-  {"name":"Hudbay Minerals","tsx":"HBM","us_ticker":"HBM","sector":"Mining / Copper"},
-  {"name":"Cameco","tsx":"CCO","us_ticker":"CCJ","sector":"Mining / Uranium"},
-  {"name":"NexGen Energy","tsx":"NXE","us_ticker":"NXE","sector":"Mining / Uranium"},
-  {"name":"Denison Mines","tsx":"DML","us_ticker":"DNN","sector":"Mining / Uranium"},
-  {"name":"Equinox Gold","tsx":"EQX","us_ticker":"EQX","sector":"Mining / Gold"},
-  {"name":"Wheaton Precious Metals","tsx":"WPM","us_ticker":"WPM","sector":"Mining / Streaming"},
-  {"name":"Generation Mining","tsx":"GENM","us_ticker":null,"sector":"Mining / Critical minerals"},
-  {"name":"Cadillac Mines","tsx":"CADY","us_ticker":null,"sector":"Mining / Gold"},
-  {"name":"GFL Environmental","tsx":"GFL","us_ticker":"GFL","sector":"Industrials / Environmental"},
-  {"name":"Bird Construction","tsx":"BDT","us_ticker":null,"sector":"Industrials / Construction"},
-  {"name":"ATS Corporation","tsx":"ATS","us_ticker":"ATS","sector":"Industrials / Automation"},
-  {"name":"Stantec","tsx":"STN","us_ticker":"STN","sector":"Industrials / Engineering"},
-  {"name":"RB Global","tsx":"RBA","us_ticker":"RBA","sector":"Industrials / Marketplaces"},
-  {"name":"Celestica","tsx":"CLS","us_ticker":"CLS","sector":"Technology / EMS"},
-  {"name":"Lightspeed Commerce","tsx":"LSPD","us_ticker":"LSPD","sector":"Technology / Software"},
-  {"name":"Docebo","tsx":"DCBO","us_ticker":"DCBO","sector":"Technology / Software"},
-  {"name":"Open Text","tsx":"OTEX","us_ticker":"OTEX","sector":"Technology / Software"},
-  {"name":"Bausch Health","tsx":"BHC","us_ticker":"BHC","sector":"Healthcare / Pharma"},
-  {"name":"Apotex Health","tsx":"APTX","us_ticker":null,"sector":"Healthcare / Pharma"},
-  {"name":"Canada Goose","tsx":"GOOS","us_ticker":"GOOS","sector":"Consumer / Apparel"},
-  {"name":"Restaurant Brands International","tsx":"QSR","us_ticker":"QSR","sector":"Consumer / Restaurants"},
-  {"name":"Groupe Dynamite","tsx":"GRGD","us_ticker":null,"sector":"Consumer / Apparel"},
-  {"name":"Element Fleet Management","tsx":"EFN","us_ticker":null,"sector":"Financials / Fleet"},
-  {"name":"Definity Financial","tsx":"DFY","us_ticker":null,"sector":"Financials / Insurance"},
-  {"name":"Granite REIT","tsx":"GRT.UN","us_ticker":"GRP.U","sector":"Real Estate / Industrial"},
-  {"name":"Chartwell Retirement Residences","tsx":"CSH.UN","us_ticker":null,"sector":"Real Estate / Seniors housing"},
-  {"name":"Rockpoint Gas Storage","tsx":"RGSI","us_ticker":null,"sector":"Energy / Gas storage"},
-  {"name":"Elevate Service Group","tsx":"SERV","us_ticker":null,"sector":"Industrials / Services"},
-  {"name":"Vale Base Metals","tsx":null,"us_ticker":null,"sector":"Mining / Copper & nickel","private":true}
+  {
+   "name": "Enbridge",
+   "tsx": "ENB",
+   "us_ticker": "ENB",
+   "sector": "Energy / Midstream"
+  },
+  {
+   "name": "TC Energy",
+   "tsx": "TRP",
+   "us_ticker": "TRP",
+   "sector": "Energy / Midstream"
+  },
+  {
+   "name": "Pembina Pipeline",
+   "tsx": "PPL",
+   "us_ticker": "PBA",
+   "sector": "Energy / Midstream"
+  },
+  {
+   "name": "South Bow",
+   "tsx": "SOBO",
+   "us_ticker": "SOBO",
+   "sector": "Energy / Midstream"
+  },
+  {
+   "name": "Keyera",
+   "tsx": "KEY",
+   "us_ticker": null,
+   "sector": "Energy / Midstream"
+  },
+  {
+   "name": "AltaGas",
+   "tsx": "ALA",
+   "us_ticker": null,
+   "sector": "Energy / Midstream & Utilities"
+  },
+  {
+   "name": "Cenovus Energy",
+   "tsx": "CVE",
+   "us_ticker": "CVE",
+   "sector": "Energy / Oil & Gas"
+  },
+  {
+   "name": "Tourmaline Oil",
+   "tsx": "TOU",
+   "us_ticker": null,
+   "sector": "Energy / Oil & Gas"
+  },
+  {
+   "name": "Topaz Energy",
+   "tsx": "TPZ",
+   "us_ticker": null,
+   "sector": "Energy / Royalties"
+  },
+  {
+   "name": "Fortis",
+   "tsx": "FTS",
+   "us_ticker": "FTS",
+   "sector": "Utilities"
+  },
+  {
+   "name": "Emera",
+   "tsx": "EMA",
+   "us_ticker": null,
+   "sector": "Utilities"
+  },
+  {
+   "name": "Hydro One",
+   "tsx": "H",
+   "us_ticker": null,
+   "sector": "Utilities"
+  },
+  {
+   "name": "Capital Power",
+   "tsx": "CPX",
+   "us_ticker": null,
+   "sector": "Utilities / Power"
+  },
+  {
+   "name": "Northland Power",
+   "tsx": "NPI",
+   "us_ticker": null,
+   "sector": "Utilities / Renewables"
+  },
+  {
+   "name": "TransAlta",
+   "tsx": "TA",
+   "us_ticker": "TAC",
+   "sector": "Utilities / Power"
+  },
+  {
+   "name": "Brookfield Renewable",
+   "tsx": "BEP.UN",
+   "us_ticker": "BEP",
+   "sector": "Utilities / Renewables"
+  },
+  {
+   "name": "Brookfield Infrastructure",
+   "tsx": "BIP.UN",
+   "us_ticker": "BIP",
+   "sector": "Infrastructure"
+  },
+  {
+   "name": "Barrick Mining",
+   "tsx": "ABX",
+   "us_ticker": "B",
+   "sector": "Mining / Gold"
+  },
+  {
+   "name": "Agnico Eagle",
+   "tsx": "AEM",
+   "us_ticker": "AEM",
+   "sector": "Mining / Gold"
+  },
+  {
+   "name": "Kinross Gold",
+   "tsx": "K",
+   "us_ticker": "KGC",
+   "sector": "Mining / Gold"
+  },
+  {
+   "name": "Teck Resources",
+   "tsx": "TECK.B",
+   "us_ticker": "TECK",
+   "sector": "Mining / Base metals"
+  },
+  {
+   "name": "Hudbay Minerals",
+   "tsx": "HBM",
+   "us_ticker": "HBM",
+   "sector": "Mining / Copper"
+  },
+  {
+   "name": "Cameco",
+   "tsx": "CCO",
+   "us_ticker": "CCJ",
+   "sector": "Mining / Uranium"
+  },
+  {
+   "name": "NexGen Energy",
+   "tsx": "NXE",
+   "us_ticker": "NXE",
+   "sector": "Mining / Uranium"
+  },
+  {
+   "name": "Denison Mines",
+   "tsx": "DML",
+   "us_ticker": "DNN",
+   "sector": "Mining / Uranium"
+  },
+  {
+   "name": "Equinox Gold",
+   "tsx": "EQX",
+   "us_ticker": "EQX",
+   "sector": "Mining / Gold"
+  },
+  {
+   "name": "Wheaton Precious Metals",
+   "tsx": "WPM",
+   "us_ticker": "WPM",
+   "sector": "Mining / Streaming"
+  },
+  {
+   "name": "Generation Mining",
+   "tsx": "GENM",
+   "us_ticker": null,
+   "sector": "Mining / Critical minerals"
+  },
+  {
+   "name": "Cadillac Mines",
+   "tsx": "CADY",
+   "us_ticker": null,
+   "sector": "Mining / Gold"
+  },
+  {
+   "name": "GFL Environmental",
+   "tsx": "GFL",
+   "us_ticker": "GFL",
+   "sector": "Industrials / Environmental"
+  },
+  {
+   "name": "Bird Construction",
+   "tsx": "BDT",
+   "us_ticker": null,
+   "sector": "Industrials / Construction"
+  },
+  {
+   "name": "ATS Corporation",
+   "tsx": "ATS",
+   "us_ticker": "ATS",
+   "sector": "Industrials / Automation"
+  },
+  {
+   "name": "Stantec",
+   "tsx": "STN",
+   "us_ticker": "STN",
+   "sector": "Industrials / Engineering"
+  },
+  {
+   "name": "RB Global",
+   "tsx": "RBA",
+   "us_ticker": "RBA",
+   "sector": "Industrials / Marketplaces"
+  },
+  {
+   "name": "Celestica",
+   "tsx": "CLS",
+   "us_ticker": "CLS",
+   "sector": "Technology / EMS"
+  },
+  {
+   "name": "Lightspeed Commerce",
+   "tsx": "LSPD",
+   "us_ticker": "LSPD",
+   "sector": "Technology / Software"
+  },
+  {
+   "name": "Docebo",
+   "tsx": "DCBO",
+   "us_ticker": "DCBO",
+   "sector": "Technology / Software"
+  },
+  {
+   "name": "Open Text",
+   "tsx": "OTEX",
+   "us_ticker": "OTEX",
+   "sector": "Technology / Software"
+  },
+  {
+   "name": "Bausch Health",
+   "tsx": "BHC",
+   "us_ticker": "BHC",
+   "sector": "Healthcare / Pharma"
+  },
+  {
+   "name": "Apotex Health",
+   "tsx": "APTX",
+   "us_ticker": null,
+   "sector": "Healthcare / Pharma"
+  },
+  {
+   "name": "Canada Goose",
+   "tsx": "GOOS",
+   "us_ticker": "GOOS",
+   "sector": "Consumer / Apparel"
+  },
+  {
+   "name": "Restaurant Brands International",
+   "tsx": "QSR",
+   "us_ticker": "QSR",
+   "sector": "Consumer / Restaurants"
+  },
+  {
+   "name": "Groupe Dynamite",
+   "tsx": "GRGD",
+   "us_ticker": null,
+   "sector": "Consumer / Apparel"
+  },
+  {
+   "name": "Element Fleet Management",
+   "tsx": "EFN",
+   "us_ticker": null,
+   "sector": "Financials / Fleet"
+  },
+  {
+   "name": "Definity Financial",
+   "tsx": "DFY",
+   "us_ticker": null,
+   "sector": "Financials / Insurance"
+  },
+  {
+   "name": "Granite REIT",
+   "tsx": "GRT.UN",
+   "us_ticker": "GRP.U",
+   "sector": "Real Estate / Industrial"
+  },
+  {
+   "name": "Chartwell Retirement Residences",
+   "tsx": "CSH.UN",
+   "us_ticker": null,
+   "sector": "Real Estate / Seniors housing"
+  },
+  {
+   "name": "Rockpoint Gas Storage",
+   "tsx": "RGSI",
+   "us_ticker": null,
+   "sector": "Energy / Gas storage"
+  },
+  {
+   "name": "Elevate Service Group",
+   "tsx": "SERV",
+   "us_ticker": null,
+   "sector": "Industrials / Services"
+  },
+  {
+   "name": "Vale Base Metals",
+   "tsx": null,
+   "us_ticker": null,
+   "sector": "Mining / Copper & nickel",
+   "private": true
+  },
+  {
+   "name": "Strathcona Resources",
+   "tsx": "SCR",
+   "us_ticker": null,
+   "sector": "Energy / Oil sands"
+  },
+  {
+   "name": "American Barrick Gold",
+   "tsx": null,
+   "us_ticker": null,
+   "sector": "Mining / Gold",
+   "private": true
+  },
+  {
+   "name": "1Password",
+   "tsx": null,
+   "us_ticker": null,
+   "sector": "Technology / Security software",
+   "private": true
+  },
+  {
+   "name": "Westinghouse Electric",
+   "tsx": null,
+   "us_ticker": null,
+   "sector": "Nuclear / Industrials",
+   "private": true
+  }
  ]
 }
