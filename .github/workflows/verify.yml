@@ -3,8 +3,6 @@ on:
   schedule:
     - cron: "29 14 * * 3"   # weekly, Wednesday
   workflow_dispatch:
-  push:
-    paths: ["scraper/verify.py"]
 permissions:
   contents: write
 concurrency:

@@ -7,8 +7,6 @@ on:
       only:
         description: "Comma-separated company names (blank = all)"
         required: false
-  push:
-    paths: ["scraper/triggers.py"]
 permissions:
   contents: write
 concurrency:

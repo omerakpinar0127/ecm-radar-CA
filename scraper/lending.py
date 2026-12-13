@@ -8,7 +8,7 @@ becomes meaningful. Public releases often name only the lead arranger / admin ag
 never guess the rest of the syndicate.
 Writes data/relationships_lending.json.
 """
-import json, os, re, sys, time, urllib.parse, urllib.request
+import json, os, re, sys, time, urllib.error, urllib.parse, urllib.request
 import xml.etree.ElementTree as ET
 from datetime import datetime, timezone
 from email.utils import parsedate_to_datetime
@@ -24,9 +24,15 @@ HIT = re.compile(r"credit facilit|credit agreement|term loan|bridge (loan|facili
 
 
 def fetch(url, data=None, headers=None, timeout=40):
-    req = urllib.request.Request(url, data=data, headers={"User-Agent": "Mozilla/5.0 ecm-radar/1.0", **(headers or {})})
-    with urllib.request.urlopen(req, timeout=timeout) as r:
-        return r.read()
+    for attempt in range(3):
+        req = urllib.request.Request(url, data=data, headers={"User-Agent": "Mozilla/5.0 ecm-radar/1.0", **(headers or {})})
+        try:
+            with urllib.request.urlopen(req, timeout=timeout) as r:
+                return r.read()
+        except urllib.error.HTTPError as e:
+            if e.code != 429 or attempt == 2:
+                raise
+            time.sleep(45 * (attempt + 1))  # Google News rate limit: back off and retry
 
 
 def news(name):
@@ -97,7 +103,7 @@ def main():
             log.append(f"{co['name']}: news failed {e}"); continue
         if hits:
             queue.append((co, hits))
-        time.sleep(0.4)
+        time.sleep(1.5)
     for co, hits in queue[:MAX]:
         if not budget.ok("lending"):
             log.append("budget pace reached; stopping"); break

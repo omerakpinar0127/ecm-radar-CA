@@ -6,7 +6,7 @@ Claude (with web search to read the release) whether any is a real ECM trigger.
 Writes data/prospects_auto.json; the site shows these as AUTO prospects (or as new
 signals on an existing prospect) until a human verifies them.
 """
-import json, os, re, sys, time, urllib.parse, urllib.request
+import json, os, re, sys, time, urllib.error, urllib.parse, urllib.request
 import budget
 import xml.etree.ElementTree as ET
 from datetime import datetime, timezone
@@ -17,7 +17,7 @@ KEY = os.environ.get("ANTHROPIC_API_KEY")
 MODEL = os.environ.get("ECM_TRIGGER_MODEL", "claude-haiku-5-5")
 DAYS = int(os.environ.get("TRIGGER_DAYS", "14"))
 MAX_COMPANIES = int(os.environ.get("TRIGGER_MAX", "400"))
-MAX_CALLS = int(os.environ.get("TRIGGER_CALLS", "30"))  # AI calls per run; strongest headlines first
+MAX_CALLS = int(os.environ.get("TRIGGER_CALLS", "22"))  # AI calls per run; strongest headlines first
 STRONG = re.compile(r"acqui|merger|takeover|bridge|offering|bought deal|private placement|\bIPO\b|initial public|spin|carve|"
                     r"strategic review|strategic alternatives|sale process|stake|secondary|lock-up|project sanction|FID|dividend cut", re.I)
 DEAL_TYPES = {"IPO", "Bought deal", "Follow-on", "Marketed offering", "Secondary", "Block trade", "Private placement", "ATM", "Convertible"}
@@ -32,9 +32,15 @@ PRODUCTS = ["IPO", "Primary follow-on", "Secondary", "Equity (acquisition fundin
 
 
 def fetch(url, data=None, headers=None, timeout=40):
-    req = urllib.request.Request(url, data=data, headers={"User-Agent": "Mozilla/5.0 ecm-radar/1.0", **(headers or {})})
-    with urllib.request.urlopen(req, timeout=timeout) as r:
-        return r.read()
+    for attempt in range(3):
+        req = urllib.request.Request(url, data=data, headers={"User-Agent": "Mozilla/5.0 ecm-radar/1.0", **(headers or {})})
+        try:
+            with urllib.request.urlopen(req, timeout=timeout) as r:
+                return r.read()
+        except urllib.error.HTTPError as e:
+            if e.code != 429 or attempt == 2:
+                raise
+            time.sleep(45 * (attempt + 1))  # Google News rate limit: back off and retry
 
 
 def news(name):
@@ -151,7 +157,7 @@ def main():
             queue.append((strong, len(fresh), co, fresh, items))
         else:
             db["seen"][co["name"]] = list(seen | {i["title"] for i in items})[-200:]
-        time.sleep(0.4)
+        time.sleep(1.5)
     # strongest first; weak-only companies wait for a later run (their headlines stay unseen until judged)
     queue.sort(key=lambda q: (-q[0], -q[1]))
     for strong, nfresh, co, fresh, items in queue[:MAX_CALLS]:

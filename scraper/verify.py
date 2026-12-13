@@ -14,7 +14,7 @@ import budget
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 KEY = os.environ.get("ANTHROPIC_API_KEY")
 MODEL = os.environ.get("ECM_VERIFY_MODEL", "claude-sonnet-5-5")
-MAX = int(os.environ.get("VERIFY_MAX", "10"))
+MAX = int(os.environ.get("VERIFY_MAX", "8"))
 
 PROMPT = """You are checking another analyst's work before it goes to a Canadian ECM banker. Be strict.
 Company: {name} ({tsx}).
@@ -28,7 +28,7 @@ Use web search (max 2) to find the primary source (company press release, newswi
 2. Do the numbers in the claim appear in a source? Any number you cannot find counts against the claim.
 3. Is it reasonable to call this an equity-financing trigger, or is it routine?
 Output ONLY one JSON object, no markdown:
-{{"verdict": "supported|partly|unsupported", "note": "max 30 words: what checks out and what does not",
+{{"verdict": "supported|partly|unsupported", "trigger_ok": true if this is a real equity-financing trigger, false if routine / already funded / speculative, "note": "max 30 words: what checks out and what does not",
  "source": "URL of the best primary source you found, or null", "fix": {{"size_cad_m": [low, high] or null, "timing": "..." or null}} or null}}"""
 
 
@@ -71,7 +71,7 @@ def main():
                                    sources=", ".join((p.get("sources") or [])[:3]) or "none"))
             if v.get("verdict") not in ("supported", "partly", "unsupported"):
                 raise ValueError(f"bad verdict {v.get('verdict')}")
-            p["check"] = {"verdict": v["verdict"], "note": v.get("note", ""), "source": v.get("source"), "date": today, "model": MODEL}
+            p["check"] = {"verdict": v["verdict"], "trigger_ok": v.get("trigger_ok"), "note": v.get("note", ""), "source": v.get("source"), "date": today, "model": MODEL}
             fix = v.get("fix") or {}
             if v["verdict"] == "partly":
                 for k in ("size_cad_m", "timing"):

@@ -7,8 +7,6 @@ on:
       only:
         description: "Comma-separated company names (blank = all)"
         required: false
-  push:
-    paths: ["scraper/lending.py"]
 permissions:
   contents: write
 jobs:
