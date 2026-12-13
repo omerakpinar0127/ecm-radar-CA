@@ -294,7 +294,9 @@
    "auto": true,
    "verified": false,
    "first_seen": "2026-12-13",
-   "last_seen": "2026-12-13"
+   "last_seen": "2026-12-13",
+   "rejected": true,
+   "reject_reason": "Duplicate of American Barrick Gold (manual prospect)"
   },
   {
    "name": "Hudbay Minerals",
