@@ -68,21 +68,24 @@ SCHEMA = """Output ONLY one JSON object:
  "trigger": null or {"trigger_type": one of ["Leverage above target","Capex funding need","Acquisition funding","Strategic review","Spin-off / carve-out","Sponsor overhang"],
    "product": one of ["Primary follow-on","ATM program","Equity (acquisition funding)","Secondary","Convertible"],
    "size_cad_m": [low, high] or null, "timing": "short", "angle": "1 sentence", "confidence": "high|medium|low"}}
+Keep every string under 30 words. Output the JSON object last, after any searching, with no markdown fences.
 Only set "trigger" when the documents show a concrete gap (e.g. leverage above target, capex raised with funding not covered by cash flow and debt, explicit equity/ATM/DRIP plans). Never invent numbers; use null."""
 
 
 def claude(prompt, search=False):
-    body = {"model": MODEL, "max_tokens": 2000, "messages": [{"role": "user", "content": prompt}]}
+    body = {"model": MODEL, "max_tokens": 6000, "messages": [{"role": "user", "content": prompt}]}
     if search:
         body["tools"] = [{"type": "web_search_20250305", "name": "web_search", "max_uses": 4}]
     raw = get("https://api.anthropic.com/v1/messages", data=json.dumps(body).encode(), timeout=300, headers={
         "x-api-key": KEY, "anthropic-version": "2023-06-01", "content-type": "application/json"})
     resp = json.loads(raw)
     text = "".join(b.get("text", "") for b in resp.get("content", []) if b.get("type") == "text")
-    m = re.search(r"\{.*\}", text, re.S)
-    if not m:
-        raise ValueError("no JSON: " + text[:200])
-    return json.loads(m.group(0))
+    text = text.replace("```json", "").replace("```", "")
+    start = text.find('{"period"') if '{"period"' in text else text.find("{")
+    end = text.rfind("}")
+    if start < 0 or end <= start:
+        raise ValueError(f"no JSON (stop={resp.get('stop_reason')}): " + text[:150])
+    return json.loads(text[start:end + 1])
 
 
 def edgar_docs(cik):
