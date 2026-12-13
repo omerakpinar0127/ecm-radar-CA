@@ -157,7 +157,7 @@
    "evidence": [
     {
      "date": "2026-12-13",
-     "text": "Hand-researched seed card: C$385M upsized IPO closed Aug 5, 2026; selling shareholders sold ~C$250M and still hold stock. 180-day lock-up from closing runs to ~Feb 1, ",
+     "text": "Hand-researched seed card: C$385M upsized IPO closed Aug 5, 2026; selling shareholders sold ~C$250M and still hold stock. 180-day lock-up from closing runs to ~Feb 1,",
      "link": "https://www.cadillacmines.com/news/cadillac-mines-corporation-announces-closing-of-upsized-initial-public-offering-and-exercise-of-over-allotment-option-in-full/"
     }
    ],
@@ -1226,7 +1226,9 @@
    "auto": true,
    "verified": false,
    "first_seen": "2026-12-13",
-   "last_seen": "2026-12-13"
+   "last_seen": "2026-12-13",
+   "rejected": true,
+   "reject_why": "Funding is the IPO already in market (banks picked); not a separate trigger"
   },
   {
    "name": "Quebecor",

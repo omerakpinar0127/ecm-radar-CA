@@ -70,6 +70,10 @@ capex / project sanction; a strategic review, spin-off or carve-out; IPO filing 
 NOT triggers: routine results with nothing financing-related, dividends, buybacks, analyst ratings, price moves,
 debt refinancing at normal leverage, an equity deal that already closed (call that "Recently raised").
 Use web search (max 1) only to read the key release and confirm facts and amounts. Never invent numbers.
+Stage rule: if an offering has ALREADY been launched, filed (preliminary prospectus / S-1) or announced with underwriters named,
+banks are picked, so that offering is NOT a trigger, and the money it raises is NOT a separate "Capex funding need".
+Instead output only the next opportunity it creates: "Post-IPO supply" or "Sponsor sell-down" timed to the lock-up end, or nothing.
+Write plain text only: no markdown, no links inside text fields.
 
 Headlines:
 {headlines}
@@ -82,6 +86,13 @@ Output ONLY JSON Lines, one object per distinct trigger (or nothing if none):
  "key_date": null or {{"date": "YYYY-MM-DD", "kind": one of ["M&A closing","Shareholder vote","Lock-up expiry","ATM expiry","Shelf expiry","Debt maturity"],
    "text": "max 15 words", "est": true if the source gives only a month/quarter (use mid-month) }}}}
 Only give key_date for a date that comes BEFORE banks are picked (a closing, vote, lock-up end, program expiry or maturity) and that the source states. Never an offering launch or pricing date."""
+
+
+MDLINK = re.compile(r"\s*\(?\[([^\]]+)\]\([^)]*\)\)?")
+
+
+def clean(t):
+    return MDLINK.sub(r" (\1)", t).strip() if isinstance(t, str) else t
 
 
 def judge(co, items):
@@ -103,7 +114,7 @@ def judge(co, items):
             try:
                 o = json.loads(line)
                 if o.get("trigger_type") in TYPES:
-                    out.append(o)
+                    out.append({k: clean(v) for k, v in o.items()})
             except Exception:
                 pass
     return out, resp.get("usage", {})
