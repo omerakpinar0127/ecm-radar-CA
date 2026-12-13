@@ -229,6 +229,13 @@ function renderProspects(){
       <dt>Timing</dt><dd>${esc(p.timing)}</dd><dt>Angle</dt><dd>${esc(p.angle)}</dd>
       ${p.auto?`<dt>Status</dt><dd><span class="y">Auto-detected ${esc(p.first_seen||"")}, confidence ${esc(p.confidence||"?")}, not yet verified</span></dd><dt>Evidence</dt><dd>${(p.evidence||[]).map(e=>`${fd(e.date)} · ${esc(e.text)}`).join("<br>")}</dd>`:""}
       ${p.signals&&p.signals.length?`<dt>New signals</dt><dd>${p.signals.map(a=>`<span class="y">${esc(a.trigger_type)}</span> · ${esc(a.trigger)} ${(a.sources||[]).map(u=>`<a class="lnk" style="margin:0" href="${esc(u)}" target="_blank" rel="noopener">${host(u)}</a>`).join("")}`).join("<br>")}</dd>`:""}
+      ${(()=>{const e=window.__E&&Object.entries(window.__E).find(([k])=>k.toLowerCase()===p.name.toLowerCase());if(!e)return"";const c=e[1];
+        return`<dt>Scorecard</dt><dd><span class="am">${esc(c.period||"")}</span> <span class="dm">(${esc(c.method==="edgar"?"SEC filing":"IR / newswire")}, read ${esc(c.read||"")})</span><br>
+        Leverage: ${esc(c.net_debt_to_ebitda||"n/a")} · target ${esc(c.leverage_target||"n/a")} · <span class="${c.vs_target==="above"?"rd":c.vs_target==="within"?"g":"dm"}">${esc(c.vs_target||"unknown")}</span><br>
+        Capex: ${esc(c.capex_guidance||"n/a")}${c.capex_change?` <span class="y">(${esc(c.capex_change)})</span>`:""}<br>
+        ${c.maturities_24m?`Maturities ~24m: ${esc(c.maturities_24m)}<br>`:""}${(c.equity_tools||[]).length?`Equity tools: <span class="y">${c.equity_tools.map(esc).join(", ")}</span><br>`:""}
+        ${(c.funding_language||[]).slice(0,2).map(q=>`<span class="dm">“${esc(q)}”</span>`).join("<br>")}
+        ${c.source?` <a class="lnk" style="margin:0" href="${esc(c.source)}" target="_blank" rel="noopener">${host(c.source)}</a>`:""}</dd>`})()}
       <dt>Incumbents</dt><dd>${top.length?`<div class="chips">${top.map(([b,v])=>`<span class="chip ${b===LENS?"on":""}" title="equity ${v.eq.toFixed(1)} / total ${v.score.toFixed(1)}">${esc(b)}<b>${v.eq>0?`LL${v.ll}·JB${v.jb}${v.cm?"·CM"+v.cm:""}`:"DCM"} ${v.score.toFixed(1)}</b></span>`).join("")}</div>`:'<span class="dm">no public syndicate data yet</span>'}</dd></dl>
       ${p.sources.map(u=>`<a class="lnk" href="${esc(u)}" target="_blank" rel="noopener">${host(u)}</a>`).join(" &nbsp;")}</div></details>`}).join("")+
     `</div><div class="legend">Strength: <span>5</span> filed / live / repeated pattern · <span>3</span> credible signal · <span>1</span> recently raised. Wallet = midpoint size × assumed spread (see Help).</div>`;
@@ -350,7 +357,8 @@ function renderLive(A){
 }
 
 (async()=>{
-  const [D,P,A,R,L,PA,C,B]=await Promise.all([j("data/deals.json"),j("data/prospects.json"),j("data/auto.json"),j("data/relationships.json"),j("data/relationships_live.json"),j("data/prospects_auto.json"),j("data/calendar.json"),j("data/backtest.json")]);
+  const [D,P,A,R,L,PA,C,B,E]=await Promise.all([j("data/deals.json"),j("data/prospects.json"),j("data/auto.json"),j("data/relationships.json"),j("data/relationships_live.json"),j("data/prospects_auto.json"),j("data/calendar.json"),j("data/backtest.json"),j("data/earnings.json")]);
+  window.__E=(E&&E.companies)||{};
   if(P&&PA&&PA.prospects){const man=P.prospects.map(x=>x.name.toLowerCase());
     for(const a of PA.prospects){if(a.rejected)continue;const m=P.prospects.find(x=>x.name.toLowerCase()===a.name.toLowerCase());
       if(m){(m.signals=m.signals||[]).push(a)}else P.prospects.push(a)}}
