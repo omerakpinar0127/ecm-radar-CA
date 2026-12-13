@@ -1,8 +1,10 @@
 {
- "run": "2026-12-13 17:56 UTC",
- "new": 0,
- "errors": [],
+ "run": "2026-12-13 17:57 UTC",
+ "new": 20,
+ "errors": [
+  "LLM classify failed: 'text' b''"
+ ],
  "llm": true,
  "llm_labelled": 0,
- "kept": 0
+ "kept": 20
 }
