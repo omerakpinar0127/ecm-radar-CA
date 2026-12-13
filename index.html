@@ -51,6 +51,7 @@ a{color:var(--amb);text-decoration:none}
 .colh span:nth-child(n){text-align:left}
 .colh span:first-child{text-align:left}
 .colh span:last-child{text-align:right}
+.pros .colh,.pros details.r summary{grid-template-columns:70px 1fr 120px}
 details.r summary{list-style:none;display:grid;grid-template-columns:78px 1fr 86px;gap:8px;padding:2px 6px;cursor:pointer;border-bottom:1px solid #141414}
 details.r summary::-webkit-details-marker{display:none}
 details.r summary:hover{background:#111}
@@ -94,8 +95,23 @@ details.r[open] summary{background:var(--navy2)}
 .sugg div{padding:8px 12px;color:#ccc;border-right:1px solid #333}
 .sugg div:first-child{color:var(--amb)}
 .sugg b{color:#fff;margin-right:6px}
+.lens{font-size:12.5px;padding:1px 6px;font-weight:600}
+.lens.def{background:#0f3d14;color:var(--grn)}
+.lens.ws{background:#3d2a00;color:var(--yel)}
+.chips{display:flex;flex-wrap:wrap;gap:4px;margin-top:3px}
+.chip{background:#1a2432;color:#dfe6f2;padding:0 6px;font-size:12.5px}
+.chip b{color:var(--amb);font-weight:500;margin-left:4px}
+.chip.on{background:var(--amb);color:#000}.chip.on b{color:#000}
+.mx{overflow-x:auto}
+.mx table{border-collapse:collapse;width:100%;font-size:13px}
+.mx th{background:var(--colh);color:#e6e6e6;font-weight:500;padding:2px 6px;text-align:center;white-space:nowrap}
+.mx th:first-child{text-align:left}
+.mx td{padding:2px 6px;border-bottom:1px solid #141414;text-align:center}
+.mx td:first-child{text-align:left;white-space:nowrap}
+.mx td.h{background:#1a2432}
+select.in{border:0;font-family:var(--mono);font-size:12.5px;cursor:pointer}
 .hidden{display:none}
-@media (max-width:520px){.colh,details.r summary{grid-template-columns:58px 1fr 70px;gap:6px}.c-n small{display:block;margin-left:0}.rtitle{display:none}.tbox{min-width:0}.kv{grid-template-columns:92px 1fr}.news details.r summary{grid-template-columns:30px 1fr 60px}.news .tm{display:none}}
+@media (max-width:520px){.colh,details.r summary{grid-template-columns:58px 1fr 70px;gap:6px}.pros .colh,.pros details.r summary{grid-template-columns:44px 1fr 84px}.c-n small{display:block;margin-left:0}.rtitle{display:none}.tbox{min-width:0}.kv{grid-template-columns:92px 1fr}.news details.r summary{grid-template-columns:30px 1fr 60px}.news .tm{display:none}}
 </style>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
@@ -106,31 +122,32 @@ details.r[open] summary{background:var(--navy2)}
   <div class="cmdbar"><span class="blk"></span></div>
   <div class="cmd">Enter all values and hit &lt;GO&gt;</div>
   <div class="titlebar">
-    <div class="tbox" id="tbox">ECMR CA Deals</div>
+    <div class="tbox" id="tbox">ECMR CA Prospects</div>
     <div class="fk">
-      <button data-t="deals" class="on"><b>1)</b> Deals</button>
-      <button data-t="pipeline"><b>2)</b> IPO Pipe</button>
-      <button data-t="live"><b>3)</b> Live</button>
-      <button data-t="banks"><b>4)</b> Banks</button>
+      <button data-t="prospects" class="on"><b>1)</b> Prospects</button>
+      <button data-t="coverage"><b>2)</b> Coverage</button>
+      <button data-t="deals"><b>3)</b> Deals</button>
+      <button data-t="live"><b>4)</b> Live</button>
       <button data-t="about"><b>97)</b> Help</button>
     </div>
-    <div class="rtitle"><span>Page 1</span><span id="rt" style="color:#fff;font-size:14px;margin:0">Canadian Equity Offerings</span></div>
+    <div class="rtitle"><span>Page 1</span><span id="rt" style="color:#fff;font-size:14px;margin:0">Origination Call List</span></div>
   </div>
-  <div class="range">Source <span class="in">PUBLIC FILINGS</span> Refresh <span class="in">6H</span> Built by <span class="in">O. AKPINAR</span></div>
-  <section id="deals"></section>
-  <section id="pipeline" class="hidden"></section>
+  <div class="range">Bank lens <select id="lens" class="in"><option value="">ALL BANKS</option><option>RBC</option><option>TD</option><option>BMO</option><option>CIBC</option><option>Scotiabank</option><option>National Bank</option></select> Source <span class="in">PUBLIC FILINGS</span> Refresh <span class="in">6H</span> <span class="btn2">O. AKPINAR</span></div>
+  <section id="prospects"></section>
+  <section id="coverage" class="hidden"></section>
+  <section id="deals" class="hidden"></section>
   <section id="live" class="hidden"></section>
-  <section id="banks" class="hidden"></section>
   <section id="about" class="hidden">
     <div class="txt">
-      <p><b>1) DEALS</b> Canadian equity offerings: IPOs, bought deals, secondaries. Every entry checked against its press release or filing. Tap a row for detail.</p>
-      <p><b>2) IPO PIPE</b> Companies showing public signs of a future listing: filings, management statements, standalone teams, sponsor hold periods. Scored 1–5 on how concrete the signals are. Counter-signals shown in red.</p>
-      <p><b>3) LIVE</b> Scraper runs every 6h on GitHub Actions. Pulls newswire and news headlines, classifies them with an LLM (keyword rules as fallback). Everything is AUTO until verified by hand.</p>
-      <p><b>4) BANKS</b> Lead/bookrunner credit across tracked deals, size split equally among bookrunners. Sample only, not a market league table.</p>
-      <p class="dm">Public sources only. Not affiliated with any financial institution or data provider. Not investment advice.</p>
+      <p><b>What this is.</b> An origination tool from the sell side's point of view: which Canadian issuers are likely to come to market, with what product, and which banks already have the relationship.</p>
+      <p><b>1) Prospects.</b> Issuers with a sourced trigger (sponsor sell-down, acquisition funding, IPO filing, lock-up, management statement). Strength 1–5 measures how concrete the trigger is. Product, size and timing are analyst estimates and are labelled as such.</p>
+      <p><b>Bank lens.</b> Pick a bank and every prospect is tagged DEFEND (the bank was on recent syndicates or lends to the issuer, and a trigger is live) or WHITESPACE (live trigger, bank absent). Est. fee wallet = midpoint size × assumed gross spread (IPO 4.5%, primary 3.5%, secondary 3.0%, ATM 1.5%, convertible 4.0%). Spreads vary by deal; treat as order-of-magnitude.</p>
+      <p><b>2) Coverage.</b> Relationship strength by issuer and bank. Built automatically from SEC filings (EDGAR full-text search, roles extracted by an LLM), newswire syndicate lists and this site's deal tape. Weights: lead-left 5, joint bookrunner 4, ATM agent / admin agent / lead arranger 3, co-manager / underwriter 2, lender 1; equity roles ×1.5; older deals decay.</p>
+      <p><b>3) Deals.</b> Verified Canadian equity offerings with bookrunner credit. <b>4) Live.</b> Newswire scraper, every 6h, LLM-classified, unverified until checked.</p>
+      <p class="dm">Public sources only (no SEDAR+ scraping, no licensed data). Not affiliated with any financial institution. Not investment advice.</p>
     </div>
   </section>
-  <div class="sugg"><div>Suggested Functions</div><div><b>PIPE</b>IPO candidates from public signals</div><div><b>LIVE</b>Newswire feed, refreshed every 6h</div></div>
+  <div class="sugg"><div>Suggested Functions</div><div><b>LENS</b>Re-rank prospects for one bank</div><div><b>LIVE</b>Newswire feed, refreshed every 6h</div></div>
   <footer class="legend">ECMR · Built by Omer Akpinar · Font: Bergoom (SIL OFL) · Sources linked on every entry · C$ unless noted · Sizes include over-allotment where exercised · <span id="upd"></span></footer>
 </div>
 <script>
@@ -139,26 +156,95 @@ const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&
 const money=m=>m==null?"—":(m>=1000?(m/1000).toFixed(2).replace(/0$/,"")+"B":(m%1?m.toFixed(1):m)+"M");
 const fd=d=>{if(!d)return"—";const[y,m,dd]=d.split("-");return`${m}/${dd}/${y.slice(2)}`};
 const host=u=>{try{return new URL(u).hostname.replace(/^www\./,"").toUpperCase()}catch{return"SOURCE"}};
-async function j(p){try{const r=await fetch(p+"?v="+Date.now());return await r.json()}catch(e){return null}}
+async function j(p){try{const r=await fetch(p+"?v="+Date.now());if(!r.ok)return null;return await r.json()}catch(e){return null}}
 function tick(){$("#clk").textContent=new Date().toLocaleString("en-CA",{timeZone:"America/Toronto",hour:"2-digit",minute:"2-digit",second:"2-digit",hour12:false})+" TOR"}
 tick();setInterval(tick,1000);
 
-const T={deals:["ECMR CA Deals","Canadian Equity Offerings"],pipeline:["ECMR CA Pipe","IPO Pipeline Radar"],live:["ECMR CA Live","Live Newswire Feed"],banks:["ECMR CA Banks","Bookrunner Credit"],about:["ECMR CA Help","Help"]};
-const keys={1:"deals",2:"pipeline",3:"live",4:"banks",9:"about"};
+const T={prospects:["ECMR CA Prospects","Origination Call List"],coverage:["ECMR CA Coverage","Relationship Map"],deals:["ECMR CA Deals","Canadian Equity Offerings"],live:["ECMR CA Live","Live Newswire Feed"],about:["ECMR CA Help","Help"]};
+const keys={1:"prospects",2:"coverage",3:"deals",4:"live",9:"about"};
 function go(t){document.querySelectorAll(".fk button").forEach(x=>x.classList.toggle("on",x.dataset.t===t));
   document.querySelectorAll("section").forEach(s=>s.classList.toggle("hidden",s.id!==t));
   $("#tbox").textContent=T[t][0];$("#rt").textContent=T[t][1]}
 document.querySelectorAll(".fk button").forEach(b=>b.onclick=()=>go(b.dataset.t));
-addEventListener("keydown",e=>{if(keys[e.key])go(keys[e.key])});
+addEventListener("keydown",e=>{if(e.target.tagName!=="SELECT"&&keys[e.key])go(keys[e.key])});
 function filters(id,opts,cur,cb){const el=$(id+" .flt");el.innerHTML=opts.map(o=>`<button class="${o===cur?"on":""}">${o}</button>`).join("");
   el.querySelectorAll("button").forEach(b=>b.onclick=()=>cb(b.textContent))}
 
+/* ---------- relationship engine ---------- */
+const BANKS=[["RBC",/\bRBC\b|Royal Bank|RBC Dominion/i],["TD",/\bTD\b|TD Securities/i],["BMO",/\bBMO\b|Nesbitt/i],["CIBC",/CIBC/i],["Scotiabank",/Scotia/i],["National Bank",/National Bank|\bNBF\b|\bNBC\b/i],["Desjardins",/Desjardins/i],["J.P. Morgan",/J\.?\s?P\.?\s?Morgan|JPMorgan/i],["Goldman Sachs",/Goldman/i],["Morgan Stanley",/Morgan Stanley/i],["BofA",/BofA|Bank of America|Merrill/i],["Citi",/\bCiti/i],["Wells Fargo",/Wells Fargo/i],["Barclays",/Barclays/i],["Jefferies",/Jefferies/i],["Canaccord",/Canaccord/i],["Raymond James",/Raymond James/i],["Stifel",/Stifel/i],["Beacon",/Beacon/i],["MUFG",/MUFG|Mitsubishi/i],["HSBC",/HSBC/i],["Mizuho",/Mizuho/i],["SMBC",/SMBC|Sumitomo/i],["Deutsche Bank",/Deutsche/i],["UBS",/\bUBS\b/i]];
+const BIG6=["RBC","TD","BMO","CIBC","Scotiabank","National Bank"];
+const normBank=b=>{for(const[n,r]of BANKS)if(r.test(b))return n;return b.replace(/\s*\(.*\)/,"").replace(/ Capital Markets| Securities.*| Inc\.?$/,"").trim()};
+const ROLEW={"Lead-left bookrunner":5,"Joint bookrunner":4,"Sales agent":3,"Administrative agent":3,"Lead arranger":3,"Co-manager":2,"Underwriter":2,"Financial advisor":2,"Lender":1};
+const EQ=/IPO|Equity|Secondary|ATM|Convertible|Preferred/i;
+const decay=d=>{const y=+(d||"2023").slice(0,4);return y>=2026?1:y==2025?.75:y==2024?.55:.4};
+let REL={};
+function addRel(co,bank,role,event,date,src,note){const b=normBank(bank);if(!b)return;
+  const w=(ROLEW[role]||1)*(EQ.test(event||"")?1.5:1)*decay(date);
+  (REL[co]=REL[co]||{});(REL[co][b]=REL[co][b]||{score:0,items:[]});REL[co][b].score+=w;REL[co][b].items.push({role,event,date,src,note})}
+function buildRel(R,D,P){REL={};
+  if(R&&R.companies)for(const[co,v]of Object.entries(R.companies))for(const e of v.events||[])for(const b of e.banks||[])addRel(co,b.bank,b.role,e.event,e.date,e.source,e.size);
+  if(D)for(const d of D.deals){const co=d.issuer.replace(/\s*\(.*\)/,"");const ev=/IPO/i.test(d.type)?"IPO":/second/i.test(d.type)?"Secondary":"Equity offering";
+    d.leads.forEach((b,i)=>addRel(co,b,i==0&&d.leads.length>1?"Lead-left bookrunner":"Joint bookrunner",ev,d.date,d.source,money(d.size_cad_m)));
+    d.syndicate.forEach(b=>addRel(co,b,"Co-manager",ev,d.date,d.source,money(d.size_cad_m)))}
+  if(P)for(const p of P.prospects)for(const r of p.relationships||[])addRel(p.name,r.bank,r.role,r.event,r.date,r.source,r.note)}
+const relOf=name=>{const k=Object.keys(REL).find(k=>k.toLowerCase()===name.toLowerCase()||name.toLowerCase().startsWith(k.toLowerCase())||k.toLowerCase().startsWith(name.toLowerCase()));return k?REL[k]:{}};
+const ranked=r=>Object.entries(r).sort((a,b)=>b[1].score-a[1].score);
+const dot=s=>s>=6?"●":s>=2.5?"◐":s>0?"○":"";
+
+/* ---------- prospects ---------- */
+let P0=null,LENS="";
+function wallet(p,F){if(!p.size_cad_m)return null;const mid=(p.size_cad_m[0]+p.size_cad_m[1])/2;return mid*(F[p.product]||0.035)}
+function renderProspects(){
+  const P=P0;if(!P)return;const F=P.fee_assumptions;
+  const rows=P.prospects.map(p=>{const r=relOf(p.name),w=wallet(p,F),inc=LENS&&r[LENS]?r[LENS].score:0;
+    const lens=!LENS?"":(p.strength<=1?"":inc>0?"DEFEND":"WHITESPACE");return{p,r,w,inc,lens}});
+  rows.sort((a,b)=>(b.p.strength*(b.w||5))-(a.p.strength*(a.w||5)));
+  let f="All";
+  const head=()=>{if(!LENS)return`<div class="hl"><span>Prospects<b>${rows.length}</b></span><span>Hot / live<b class="g">${rows.filter(x=>x.p.strength>=5).length}</b></span><span>Est. wallet C$<b>${money(Math.round(rows.reduce((s,x)=>s+(x.p.strength>1&&x.w?x.w:0),0)))}</b></span><span>Lens<b class="dm">pick a bank above</b></span></div>`;
+    const d=rows.filter(x=>x.lens=="DEFEND"),ws=rows.filter(x=>x.lens=="WHITESPACE"),sum=a=>money(Math.round(a.reduce((s,x)=>s+(x.w||0),0)));
+    return`<div class="hl"><span>${esc(LENS)} lens</span><span>Defend<b class="g">${d.length}</b> <b>C$${sum(d)}</b></span><span>Whitespace<b class="y">${ws.length}</b> <b>C$${sum(ws)}</b></span></div>`};
+  const draw=()=>{
+    const list=rows.filter(x=>f==="All"||(f==="Defend"?x.lens=="DEFEND":f==="Whitespace"?x.lens=="WHITESPACE":x.p.product.toUpperCase().includes(f.toUpperCase())));
+    $("#prospects").innerHTML=head()+`<div class="flt"></div><div class="tbl pros"><div class="colh"><span>Strength</span><span>Issuer / Trigger</span><span>Product · Wallet</span></div>`+
+    list.map(({p,r,w,lens})=>{const top=ranked(r).slice(0,8);
+      return`<details class="r"><summary><span class="${p.strength>=4?"y":"am"}" style="letter-spacing:-1px">${"■".repeat(p.strength)}<span class="dm">${"□".repeat(5-p.strength)}</span></span>
+      <span class="c-n">${lens?`<span class="lens ${lens=="DEFEND"?"def":"ws"}">${lens}</span> `:""}${esc(p.name)}<small>${esc(p.trigger_type)} · ${esc(p.status)}</small></span>
+      <span class="c-s"><span class="am">${esc(p.product.replace("Equity (acquisition funding)","Acq. equity"))}</span><br>${w?"C$"+money(Math.round(w*10)/10):'<span class="dm">—</span>'}</span></summary>
+      <div class="body"><dl class="kv"><dt>Trigger</dt><dd>${esc(p.trigger)}</dd><dt>Owner</dt><dd>${esc(p.owner)}</dd>
+      <dt>Likely product</dt><dd>${esc(p.product)} <span class="dm">(estimate)</span></dd>
+      <dt>Size C$</dt><dd>${p.size_cad_m?money(p.size_cad_m[0])+"–"+money(p.size_cad_m[1]):"—"} ${w?`<span class="dm">· est. fees C$${money(Math.round(w*10)/10)}</span>`:""}</dd>
+      <dt>Timing</dt><dd>${esc(p.timing)}</dd><dt>Angle</dt><dd>${esc(p.angle)}</dd>
+      <dt>Incumbents</dt><dd>${top.length?`<div class="chips">${top.map(([b,v])=>`<span class="chip ${b===LENS?"on":""}">${esc(b)}<b>${v.score.toFixed(1)}</b></span>`).join("")}</div>`:'<span class="dm">no public syndicate data yet</span>'}</dd></dl>
+      ${p.sources.map(u=>`<a class="lnk" href="${esc(u)}" target="_blank" rel="noopener">${host(u)}</a>`).join(" &nbsp;")}</div></details>`}).join("")+
+    `</div><div class="legend">Strength: <span>5</span> filed / live / repeated pattern · <span>3</span> credible signal · <span>1</span> recently raised. Wallet = midpoint size × assumed spread (see Help).</div>`;
+    filters("#prospects",LENS?["All","Defend","Whitespace"]:["All","IPO","Secondary","Acq. equity"],f,v=>{f=v=="Acq. equity"?"acquisition":v;draw()});
+  };draw();
+}
+
+/* ---------- coverage ---------- */
+function renderCoverage(R){
+  const cos=Object.entries(REL).map(([c,r])=>[c,r,Object.values(r).reduce((s,v)=>s+v.score,0)]).sort((a,b)=>b[2]-a[2]);
+  const others={};cos.forEach(([c,r])=>Object.entries(r).forEach(([b,v])=>{if(!BIG6.includes(b))others[b]=(others[b]||0)+v.score}));
+  const cols=BIG6.concat(Object.entries(others).sort((a,b)=>b[1]-a[1]).slice(0,4).map(x=>x[0]));
+  const n=Object.values(R&&R.companies||{}).reduce((s,v)=>s+(v.events||[]).length,0);
+  $("#coverage").innerHTML=`<div class="hl"><span>Issuers<b>${cos.length}</b></span><span>EDGAR events<b>${n}</b></span><span>Graph built<b>${esc((R&&R.updated)||"pending")}</b></span><span>● strong ◐ some ○ light</span></div>
+  <div class="tbl mx"><table><tr><th>Issuer</th>${cols.map(c=>`<th>${esc(c.replace("National Bank","NBF").replace("Scotiabank","Scotia").replace("Morgan Stanley","MS").replace("Goldman Sachs","GS").replace("J.P. Morgan","JPM").replace("Wells Fargo","WF"))}</th>`).join("")}</tr>
+  ${cos.map(([c,r])=>`<tr><td>${esc(c)}</td>${cols.map(b=>{const v=r[b];return`<td class="${b===LENS?"h":""} ${v&&v.score>=6?"y":"am"}" title="${v?esc(v.items.map(i=>i.role+" · "+i.event+" · "+(i.date||"")).join("\n")):""}">${v?dot(v.score):""}</td>`}).join("")}</tr>`).join("")}</table></div>
+  <div class="legend">Score per issuer–bank pair: role weight × <span>1.5 for equity</span> × recency. Hover a dot for the underlying roles. Sources: SEC EDGAR, newswires, deal tape.</div>`;
+}
+
+/* ---------- deals + league ---------- */
 function renderDeals(D){
   const ds=D.deals.slice().sort((a,b)=>b.date.localeCompare(a.date));
   const tot=ds.reduce((s,d)=>s+(d.size_cad_m||0),0), ipo=ds.filter(d=>d.type.startsWith("IPO")).length, up=ds.filter(d=>/upsiz/i.test(d.notes+d.status)).length;
-  $("#deals").innerHTML=`<div class="hl"><span>Deals<b>${ds.length}</b></span><span>Raised C$<b>${money(tot)}</b></span><span>IPOs<b>${ipo}</b></span><span>Upsized<b class="g">↑ ${up}</b></span></div>
+  const m={};D.deals.forEach(d=>d.leads.forEach(b=>{const k=normBank(b);m[k]=m[k]||{n:0,v:0};m[k].n++;m[k].v+=(d.size_cad_m||0)/d.leads.length}));
+  const lt=Object.entries(m).sort((a,b)=>b[1].v-a[1].v),max=lt.length?lt[0][1].v:1;
+  $("#deals").innerHTML=`<div class="hl"><span>Deals<b>${ds.length}</b></span><span>Raised C$<b>${money(Math.round(tot))}</b></span><span>IPOs<b>${ipo}</b></span><span>Upsized<b class="g">↑ ${up}</b></span></div>
   <div class="flt"></div><div class="tbl"><div class="colh"><span>Date</span><span>Issuer / Type</span><span>Size C$</span></div><div class="rows"></div></div>
-  <div class="legend">Currency CAD ( Size: <span>Gross proceeds</span>, incl. over-allotment where exercised ) · tap a row for detail</div>`;
+  <div class="legend">Currency CAD ( Size: <span>Gross proceeds</span>, incl. over-allotment where exercised )</div>
+  <div class="tbl" style="margin-top:10px"><div class="bk" style="background:var(--colh);color:#e6e6e6;font-size:13px"><span>#</span><span>Bookrunner credit (equal split)</span><span style="text-align:right">Deals</span><span style="text-align:right">C$</span></div>
+  ${lt.map(([k,v],i)=>`<div class="bk"><span class="am">${i+1}</span><span>${esc(k)}<div class="bar" style="width:${Math.max(3,v.v/max*100)}%"></div></span><span class="am" style="text-align:right">${v.n}</span><span style="text-align:right">${money(Math.round(v.v))}</span></div>`).join("")}</div>
+  <div class="legend">Sample of tracked deals, <span>not a market league table</span>.</div>`;
   let f="All";
   const draw=()=>{
     filters("#deals",["All","IPO","Bought Deal","Secondary"],f,v=>{f=v;draw()});
@@ -174,18 +260,7 @@ function renderDeals(D){
   };draw();
 }
 
-function renderPipeline(P){
-  const cs=P.companies.slice().sort((a,b)=>b.score-a.score);
-  $("#pipeline").innerHTML=`<div class="hl"><span>Names<b>${cs.length}</b></span><span>Filed<b>${cs.filter(c=>c.score>=5).length}</b></span><span>Score<b>1 chatter → 5 filed</b></span></div>
-  <div class="tbl"><div class="colh"><span>Score</span><span>Company / Sector</span><span>Stage</span></div>`+
-  cs.map(c=>`<details class="r"><summary><span class="${c.score>=4?"y":"am"}" style="letter-spacing:-1px">${"■".repeat(c.score)}<span class="dm">${"□".repeat(5-c.score)}</span></span>
-    <span class="c-n">${esc(c.name)}<small>${esc(c.sector)}</small></span><span class="c-s ${c.score>=5?"y":"am"}">${esc(c.stage)}</span></summary>
-    <div class="body"><dl class="kv"><dt>HQ</dt><dd>${esc(c.hq)}</dd><dt>Owner</dt><dd>${esc(c.owner)}</dd><dt>Why</dt><dd>${esc(c.why_it_matters)}</dd>
-    <dt>Banks (public)</dt><dd>${c.banks_public.length?c.banks_public.map(esc).join(", "):'<span class="dm">none disclosed</span>'}</dd></dl>
-    ${c.signals.map(s=>`<div class="sig ${/counter/i.test(s.type)?"neg":""}"><div class="t">${esc(s.type)}${s.date?" · "+fd(s.date):""}</div>${esc(s.text)}<br><a class="lnk" href="${esc(s.source)}" target="_blank" rel="noopener">${host(s.source)}</a></div>`).join("")}
-    </div></details>`).join("")+`</div><div class="legend">${esc(P.note)} Counter-signals in <span style="color:var(--red)">red</span>.</div>`;
-}
-
+/* ---------- live ---------- */
 function renderLive(A){
   const items=(A&&A.items)||[];
   $("#live").innerHTML=`<div class="hl"><span>Items<b>${items.length}</b></span><span>Updated<b>${esc((A&&A.updated)||"awaiting first run")}</b></span><span>Status<b class="dm">auto-detected, verify source</b></span></div>
@@ -204,22 +279,11 @@ function renderLive(A){
   };draw();
 }
 
-function renderBanks(D){
-  const norm=b=>b.replace(/\s*\(.*\)/,"").replace(/ Capital Markets| Canada$/,"").trim();
-  const m={};
-  D.deals.forEach(d=>d.leads.forEach(b=>{const k=norm(b);m[k]=m[k]||{n:0,v:0};m[k].n++;m[k].v+=(d.size_cad_m||0)/d.leads.length}));
-  const rows=Object.entries(m).sort((a,b)=>b[1].v-a[1].v);const max=rows.length?rows[0][1].v:1;
-  $("#banks").innerHTML=`<div class="hl"><span>Deals<b>${D.deals.length}</b></span><span>Banks<b>${rows.length}</b></span><span>Method<b>equal split among bookrunners</b></span></div>
-  <div class="tbl"><div class="bk" style="background:var(--colh);color:#e6e6e6;font-size:13px"><span>#</span><span>Bank</span><span style="text-align:right">Deals</span><span style="text-align:right">Credit C$</span></div>`+
-  rows.map(([k,v],i)=>`<div class="bk"><span class="am">${i+1}</span><span>${esc(k)}<div class="bar" style="width:${Math.max(3,v.v/max*100)}%"></div></span><span class="am" style="text-align:right">${v.n}</span><span style="text-align:right">${money(Math.round(v.v))}</span></div>`).join("")+
-  `</div><div class="legend">Sample of tracked deals, <span>not a market league table</span>.</div>`;
-}
-
 (async()=>{
-  const [D,P,A]=await Promise.all([j("data/deals.json"),j("data/pipeline.json"),j("data/auto.json")]);
-  if(D){renderDeals(D);renderBanks(D)}
-  if(P)renderPipeline(P);
-  renderLive(A);
+  const [D,P,A,R]=await Promise.all([j("data/deals.json"),j("data/prospects.json"),j("data/auto.json"),j("data/relationships.json")]);
+  P0=P;buildRel(R,D,P);
+  renderProspects();renderCoverage(R);if(D)renderDeals(D);renderLive(A);
+  $("#lens").onchange=e=>{LENS=e.target.value;renderProspects();renderCoverage(R)};
   $("#upd").textContent="Data "+((A&&A.updated)||(D&&D.updated)||"");
 })();
 </script>
