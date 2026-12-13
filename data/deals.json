@@ -296,6 +296,25 @@
     "Stifel"
    ],
    "source": "https://www.barchart.com/story/news/3680965/celestica-announces-pricing-of-equity-offering"
+  },
+  {
+   "date": "2025-11-03",
+   "issuer": "AltaGas",
+   "ticker": "TSX: ALA",
+   "type": "Bought deal",
+   "sector": "Energy / Midstream & Utilities",
+   "size_cad_m": 400.0,
+   "price": null,
+   "status": "Closed",
+   "notes": "C$400M common equity bought deal announced alongside the decision to retain MVP as a long-term investment.",
+   "leads": [
+    "CIBC Capital Markets",
+    "TD Securities",
+    "RBC Capital Markets",
+    "Scotiabank"
+   ],
+   "syndicate": [],
+   "source": "https://www.globenewswire.com/news-release/2025/11/03/3179842/0/en/AltaGas-to-Retain-MVP-as-Long-Term-Investment-Announces-400-Million-Bought-Deal-Financing.html"
   }
  ]
 }
