@@ -5,6 +5,7 @@ financings since Jan 2023 with the named underwriters. Writes data/relationships
 in the same shape as relationships_live.json; the site merges both (marked auto / unverified).
 """
 import json, os, re, sys, urllib.request
+import budget
 from datetime import datetime, timezone
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -29,6 +30,7 @@ def call(prompt):
         "x-api-key": KEY, "anthropic-version": "2023-06-01", "content-type": "application/json"})
     with urllib.request.urlopen(req, timeout=300) as r:
         resp = json.loads(r.read())
+    budget.record("backfill", MODEL, resp)
     text = "".join(b.get("text", "") for b in resp.get("content", []) if b.get("type") == "text")
     out = []
     for line in text.replace("```json", "").replace("```", "").splitlines():
@@ -46,14 +48,20 @@ def call(prompt):
 def main():
     if not KEY:
         sys.exit("ANTHROPIC_API_KEY required")
+    if not budget.ok("backfill"):
+        return
     uni = json.load(open(os.path.join(ROOT, "data", "universe.json")))["companies"]
     path = os.path.join(ROOT, "data", "relationships_backfill.json")
     db = json.load(open(path)) if os.path.exists(path) else {"events": [], "done": []}
     only = set(filter(None, os.environ.get("ONLY", "").split(",")))
-    log = []
+    log, n = [], 0
+    cap = int(os.environ.get("BACKFILL_MAX", "20"))  # companies per run; monthly drip keeps cost ~$1
     for co in uni:
+        if n >= cap or not budget.ok("backfill"):
+            break
         if co.get("us_ticker") or not co.get("tsx") or (only and co["name"] not in only) or (not only and co["name"] in db["done"]):
             continue
+        n += 1
         try:
             evs = call(PROMPT.format(name=co["name"], tsx=co["tsx"]))
             keys = {(e["issuer"], e.get("date"), e.get("event")) for e in db["events"]}

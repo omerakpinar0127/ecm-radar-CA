@@ -8,6 +8,7 @@ extract every bank and its role. Output: data/relationships.json.
 Requires SEC_CONTACT ("Name email") per SEC fair-access policy, and ANTHROPIC_API_KEY.
 """
 import html, json, os, re, sys, time, urllib.parse, urllib.request
+import budget
 from datetime import date
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -61,6 +62,7 @@ def llm(prompt):
         "x-api-key": KEY, "anthropic-version": "2023-06-01", "content-type": "application/json"})
     with urllib.request.urlopen(req, timeout=180) as r:
         resp = json.loads(r.read())
+    budget.record("edgar", MODEL, resp)
     return "".join(b.get("text", "") for b in resp.get("content", []) if b.get("type") == "text")
 
 
@@ -80,6 +82,8 @@ Only include banks explicitly named in the excerpt. Skip events where no bank is
 def main():
     if not UA or not KEY:
         sys.exit("SEC_CONTACT and ANTHROPIC_API_KEY are required")
+    if not budget.ok("edgar"):
+        return
     uni = json.load(open(os.path.join(ROOT, "data", "universe.json")))["companies"]
     tick = {v["ticker"].upper(): str(v["cik_str"]).zfill(10) for v in json.loads(get("https://www.sec.gov/files/company_tickers.json")).values()}
     out_path = os.path.join(ROOT, "data", "relationships.json")

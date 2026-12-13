@@ -1,0 +1,33 @@
+name: Lending sweep
+on:
+  schedule:
+    - cron: "53 10 3 1,4,7,10 *"   # quarterly
+  workflow_dispatch:
+    inputs:
+      only:
+        description: "Comma-separated company names (blank = all)"
+        required: false
+  push:
+    paths: ["scraper/lending.py"]
+permissions:
+  contents: write
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Sweep credit facilities
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          ONLY: ${{ github.event.inputs.only || '' }}
+        run: python scraper/lending.py
+      - name: Commit
+        if: always()
+        run: |
+          git config user.name "ecm-radar-bot"; git config user.email "actions@users.noreply.github.com"
+          git add data/relationships_lending.json data/spend || true
+          git diff --cached --quiet || (git commit -m "Lending sweep run" && git pull --rebase -X theirs && git push)

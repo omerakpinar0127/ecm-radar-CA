@@ -7,11 +7,12 @@ Results are appended to data/relationships_live.json, which the site merges into
 relationship graph (marked auto / unverified).
 """
 import json, os, re, sys, urllib.request
+import budget
 from datetime import datetime, timezone
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 KEY = os.environ.get("ANTHROPIC_API_KEY")
-MODEL = os.environ.get("ECM_SYNDICATE_MODEL", "claude-sonnet-5-5")
+MODEL = os.environ.get("ECM_SYNDICATE_MODEL", "claude-haiku-5-5")
 DEAL_TYPES = {"IPO", "IPO filing", "Bought deal", "Marketed offering", "Secondary"}
 MAX_PER_RUN = 8
 
@@ -36,6 +37,7 @@ def call(prompt):
         "x-api-key": KEY, "anthropic-version": "2023-06-01", "content-type": "application/json"})
     with urllib.request.urlopen(req, timeout=240) as r:
         resp = json.loads(r.read())
+    budget.record("syndicate", MODEL, resp)
     text = "".join(b.get("text", "") for b in resp.get("content", []) if b.get("type") == "text")
     m = re.search(r"\{.*\}", text, re.S)
     if not m:
@@ -46,6 +48,8 @@ def call(prompt):
 def main():
     if not KEY:
         print("no API key; skipping"); return
+    if not budget.ok("syndicate"):
+        return
     auto = json.load(open(os.path.join(ROOT, "data", "auto.json")))
     path = os.path.join(ROOT, "data", "relationships_live.json")
     live = json.load(open(path)) if os.path.exists(path) else {"events": [], "processed": []}

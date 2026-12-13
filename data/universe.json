@@ -1,5 +1,5 @@
 {
- "note": "Prospect universe v1. us_ticker = SEC-registered (MJDS) ticker used to pull filings from EDGAR; null = TSX-only, covered via newswires and manual research.",
+ "note": "Prospect universe v2: original 54 hand-picked names + S&P/TSX Composite constituents (approx., big-6 banks excluded since they are the lenses) + auto-grow (issuers of C$50M+ equity deals seen on the Newswire). us_ticker = SEC-registered ticker for EDGAR; null = TSX-only, covered via newswires/web.",
  "companies": [
   {
    "name": "Enbridge",
@@ -329,6 +329,1259 @@
    "us_ticker": null,
    "sector": "Nuclear / Industrials",
    "private": true
+  },
+  {
+   "name": "Imperial Oil",
+   "tsx": "IMO",
+   "us_ticker": "IMO",
+   "sector": "Energy / Oil & Gas",
+   "tier": "composite"
+  },
+  {
+   "name": "Suncor Energy",
+   "tsx": "SU",
+   "us_ticker": "SU",
+   "sector": "Energy / Oil & Gas",
+   "tier": "composite"
+  },
+  {
+   "name": "Canadian Natural Resources",
+   "tsx": "CNQ",
+   "us_ticker": "CNQ",
+   "sector": "Energy / Oil & Gas",
+   "tier": "composite"
+  },
+  {
+   "name": "ARC Resources",
+   "tsx": "ARX",
+   "us_ticker": null,
+   "sector": "Energy / Oil & Gas",
+   "tier": "composite"
+  },
+  {
+   "name": "Whitecap Resources",
+   "tsx": "WCP",
+   "us_ticker": null,
+   "sector": "Energy / Oil & Gas",
+   "tier": "composite"
+  },
+  {
+   "name": "Baytex Energy",
+   "tsx": "BTE",
+   "us_ticker": "BTE",
+   "sector": "Energy / Oil & Gas",
+   "tier": "composite"
+  },
+  {
+   "name": "Peyto Exploration",
+   "tsx": "PEY",
+   "us_ticker": null,
+   "sector": "Energy / Oil & Gas",
+   "tier": "composite"
+  },
+  {
+   "name": "Paramount Resources",
+   "tsx": "POU",
+   "us_ticker": null,
+   "sector": "Energy / Oil & Gas",
+   "tier": "composite"
+  },
+  {
+   "name": "Birchcliff Energy",
+   "tsx": "BIR",
+   "us_ticker": null,
+   "sector": "Energy / Oil & Gas",
+   "tier": "composite"
+  },
+  {
+   "name": "NuVista Energy",
+   "tsx": "NVA",
+   "us_ticker": null,
+   "sector": "Energy / Oil & Gas",
+   "tier": "composite"
+  },
+  {
+   "name": "Advantage Energy",
+   "tsx": "AAV",
+   "us_ticker": null,
+   "sector": "Energy / Oil & Gas",
+   "tier": "composite"
+  },
+  {
+   "name": "Headwater Exploration",
+   "tsx": "HWX",
+   "us_ticker": null,
+   "sector": "Energy / Oil & Gas",
+   "tier": "composite"
+  },
+  {
+   "name": "Tamarack Valley Energy",
+   "tsx": "TVE",
+   "us_ticker": null,
+   "sector": "Energy / Oil & Gas",
+   "tier": "composite"
+  },
+  {
+   "name": "Athabasca Oil",
+   "tsx": "ATH",
+   "us_ticker": null,
+   "sector": "Energy / Oil sands",
+   "tier": "composite"
+  },
+  {
+   "name": "International Petroleum",
+   "tsx": "IPCO",
+   "us_ticker": null,
+   "sector": "Energy / Oil & Gas",
+   "tier": "composite"
+  },
+  {
+   "name": "Parex Resources",
+   "tsx": "PXT",
+   "us_ticker": null,
+   "sector": "Energy / Oil & Gas",
+   "tier": "composite"
+  },
+  {
+   "name": "Freehold Royalties",
+   "tsx": "FRU",
+   "us_ticker": null,
+   "sector": "Energy / Royalties",
+   "tier": "composite"
+  },
+  {
+   "name": "PrairieSky Royalty",
+   "tsx": "PSK",
+   "us_ticker": null,
+   "sector": "Energy / Royalties",
+   "tier": "composite"
+  },
+  {
+   "name": "Gibson Energy",
+   "tsx": "GEI",
+   "us_ticker": null,
+   "sector": "Energy / Midstream",
+   "tier": "composite"
+  },
+  {
+   "name": "Secure Waste Infrastructure",
+   "tsx": "SES",
+   "us_ticker": null,
+   "sector": "Energy / Services",
+   "tier": "composite"
+  },
+  {
+   "name": "Enerflex",
+   "tsx": "EFX",
+   "us_ticker": "EFXT",
+   "sector": "Energy / Services",
+   "tier": "composite"
+  },
+  {
+   "name": "Precision Drilling",
+   "tsx": "PD",
+   "us_ticker": "PDS",
+   "sector": "Energy / Services",
+   "tier": "composite"
+  },
+  {
+   "name": "Trican Well Service",
+   "tsx": "TCW",
+   "us_ticker": null,
+   "sector": "Energy / Services",
+   "tier": "composite"
+  },
+  {
+   "name": "Pason Systems",
+   "tsx": "PSI",
+   "us_ticker": null,
+   "sector": "Energy / Services",
+   "tier": "composite"
+  },
+  {
+   "name": "Mullen Group",
+   "tsx": "MTL",
+   "us_ticker": null,
+   "sector": "Industrials / Transportation",
+   "tier": "composite"
+  },
+  {
+   "name": "North American Construction",
+   "tsx": "NOA",
+   "us_ticker": "NOA",
+   "sector": "Energy / Services",
+   "tier": "composite"
+  },
+  {
+   "name": "Superior Plus",
+   "tsx": "SPB",
+   "us_ticker": null,
+   "sector": "Energy / Propane & distribution",
+   "tier": "composite"
+  },
+  {
+   "name": "Canadian Utilities",
+   "tsx": "CU",
+   "us_ticker": null,
+   "sector": "Utilities",
+   "tier": "composite"
+  },
+  {
+   "name": "ATCO",
+   "tsx": "ACO.X",
+   "us_ticker": null,
+   "sector": "Utilities",
+   "tier": "composite"
+  },
+  {
+   "name": "Algonquin Power & Utilities",
+   "tsx": "AQN",
+   "us_ticker": "AQN",
+   "sector": "Utilities",
+   "tier": "composite"
+  },
+  {
+   "name": "Boralex",
+   "tsx": "BLX",
+   "us_ticker": null,
+   "sector": "Utilities / Renewables",
+   "tier": "composite"
+  },
+  {
+   "name": "Brookfield Renewable Corp",
+   "tsx": "BEPC",
+   "us_ticker": "BEPC",
+   "sector": "Utilities / Renewables",
+   "tier": "composite"
+  },
+  {
+   "name": "Brookfield Infrastructure Corp",
+   "tsx": "BIPC",
+   "us_ticker": "BIPC",
+   "sector": "Infrastructure",
+   "tier": "composite"
+  },
+  {
+   "name": "Brookfield Corporation",
+   "tsx": "BN",
+   "us_ticker": "BN",
+   "sector": "Financials / Asset management",
+   "tier": "composite"
+  },
+  {
+   "name": "Brookfield Asset Management",
+   "tsx": "BAM",
+   "us_ticker": "BAM",
+   "sector": "Financials / Asset management",
+   "tier": "composite"
+  },
+  {
+   "name": "Brookfield Business Partners",
+   "tsx": "BBU.UN",
+   "us_ticker": "BBU",
+   "sector": "Industrials / Holding co",
+   "tier": "composite"
+  },
+  {
+   "name": "Franco-Nevada",
+   "tsx": "FNV",
+   "us_ticker": "FNV",
+   "sector": "Mining / Royalties",
+   "tier": "composite"
+  },
+  {
+   "name": "Alamos Gold",
+   "tsx": "AGI",
+   "us_ticker": "AGI",
+   "sector": "Mining / Gold",
+   "tier": "composite"
+  },
+  {
+   "name": "B2Gold",
+   "tsx": "BTO",
+   "us_ticker": "BTG",
+   "sector": "Mining / Gold",
+   "tier": "composite"
+  },
+  {
+   "name": "IAMGOLD",
+   "tsx": "IMG",
+   "us_ticker": "IAG",
+   "sector": "Mining / Gold",
+   "tier": "composite"
+  },
+  {
+   "name": "Lundin Gold",
+   "tsx": "LUG",
+   "us_ticker": null,
+   "sector": "Mining / Gold",
+   "tier": "composite"
+  },
+  {
+   "name": "Lundin Mining",
+   "tsx": "LUN",
+   "us_ticker": null,
+   "sector": "Mining / Copper",
+   "tier": "composite"
+  },
+  {
+   "name": "First Quantum Minerals",
+   "tsx": "FM",
+   "us_ticker": null,
+   "sector": "Mining / Copper",
+   "tier": "composite"
+  },
+  {
+   "name": "Capstone Copper",
+   "tsx": "CS",
+   "us_ticker": null,
+   "sector": "Mining / Copper",
+   "tier": "composite"
+  },
+  {
+   "name": "Ivanhoe Mines",
+   "tsx": "IVN",
+   "us_ticker": null,
+   "sector": "Mining / Copper",
+   "tier": "composite"
+  },
+  {
+   "name": "Taseko Mines",
+   "tsx": "TKO",
+   "us_ticker": "TGB",
+   "sector": "Mining / Copper",
+   "tier": "composite"
+  },
+  {
+   "name": "Endeavour Mining",
+   "tsx": "EDV",
+   "us_ticker": null,
+   "sector": "Mining / Gold",
+   "tier": "composite"
+  },
+  {
+   "name": "OceanaGold",
+   "tsx": "OGC",
+   "us_ticker": null,
+   "sector": "Mining / Gold",
+   "tier": "composite"
+  },
+  {
+   "name": "Torex Gold",
+   "tsx": "TXG",
+   "us_ticker": null,
+   "sector": "Mining / Gold",
+   "tier": "composite"
+  },
+  {
+   "name": "Dundee Precious Metals",
+   "tsx": "DPM",
+   "us_ticker": null,
+   "sector": "Mining / Gold",
+   "tier": "composite"
+  },
+  {
+   "name": "New Gold",
+   "tsx": "NGD",
+   "us_ticker": "NGD",
+   "sector": "Mining / Gold",
+   "tier": "composite"
+  },
+  {
+   "name": "Eldorado Gold",
+   "tsx": "ELD",
+   "us_ticker": "EGO",
+   "sector": "Mining / Gold",
+   "tier": "composite"
+  },
+  {
+   "name": "SSR Mining",
+   "tsx": "SSRM",
+   "us_ticker": "SSRM",
+   "sector": "Mining / Gold",
+   "tier": "composite"
+  },
+  {
+   "name": "Wesdome Gold",
+   "tsx": "WDO",
+   "us_ticker": null,
+   "sector": "Mining / Gold",
+   "tier": "composite"
+  },
+  {
+   "name": "K92 Mining",
+   "tsx": "KNT",
+   "us_ticker": null,
+   "sector": "Mining / Gold",
+   "tier": "composite"
+  },
+  {
+   "name": "Osisko Gold Royalties",
+   "tsx": "OR",
+   "us_ticker": "OR",
+   "sector": "Mining / Royalties",
+   "tier": "composite"
+  },
+  {
+   "name": "Triple Flag Precious Metals",
+   "tsx": "TFPM",
+   "us_ticker": "TFPM",
+   "sector": "Mining / Streaming",
+   "tier": "composite"
+  },
+  {
+   "name": "Orla Mining",
+   "tsx": "OLA",
+   "us_ticker": "ORLA",
+   "sector": "Mining / Gold",
+   "tier": "composite"
+  },
+  {
+   "name": "G Mining Ventures",
+   "tsx": "GMIN",
+   "us_ticker": null,
+   "sector": "Mining / Gold",
+   "tier": "composite"
+  },
+  {
+   "name": "Artemis Gold",
+   "tsx": "ARTG",
+   "us_ticker": null,
+   "sector": "Mining / Gold",
+   "tier": "composite"
+  },
+  {
+   "name": "Perpetua Resources",
+   "tsx": "PPTA",
+   "us_ticker": "PPTA",
+   "sector": "Mining / Gold & antimony",
+   "tier": "composite"
+  },
+  {
+   "name": "Pan American Silver",
+   "tsx": "PAAS",
+   "us_ticker": "PAAS",
+   "sector": "Mining / Silver",
+   "tier": "composite"
+  },
+  {
+   "name": "First Majestic Silver",
+   "tsx": "AG",
+   "us_ticker": "AG",
+   "sector": "Mining / Silver",
+   "tier": "composite"
+  },
+  {
+   "name": "Endeavour Silver",
+   "tsx": "EDR",
+   "us_ticker": "EXK",
+   "sector": "Mining / Silver",
+   "tier": "composite"
+  },
+  {
+   "name": "Aya Gold & Silver",
+   "tsx": "AYA",
+   "us_ticker": null,
+   "sector": "Mining / Silver",
+   "tier": "composite"
+  },
+  {
+   "name": "Energy Fuels",
+   "tsx": "EFR",
+   "us_ticker": "UUUU",
+   "sector": "Mining / Uranium",
+   "tier": "composite"
+  },
+  {
+   "name": "Ero Copper",
+   "tsx": "ERO",
+   "us_ticker": "ERO",
+   "sector": "Mining / Copper",
+   "tier": "composite"
+  },
+  {
+   "name": "Foran Mining",
+   "tsx": "FOM",
+   "us_ticker": null,
+   "sector": "Mining / Copper",
+   "tier": "composite"
+  },
+  {
+   "name": "Labrador Iron Ore Royalty",
+   "tsx": "LIF",
+   "us_ticker": null,
+   "sector": "Mining / Iron ore",
+   "tier": "composite"
+  },
+  {
+   "name": "Champion Iron",
+   "tsx": "CIA",
+   "us_ticker": null,
+   "sector": "Mining / Iron ore",
+   "tier": "composite"
+  },
+  {
+   "name": "Sigma Lithium",
+   "tsx": "SGML",
+   "us_ticker": "SGML",
+   "sector": "Mining / Lithium",
+   "tier": "composite"
+  },
+  {
+   "name": "Nutrien",
+   "tsx": "NTR",
+   "us_ticker": "NTR",
+   "sector": "Materials / Fertilizer",
+   "tier": "composite"
+  },
+  {
+   "name": "West Fraser Timber",
+   "tsx": "WFG",
+   "us_ticker": "WFG",
+   "sector": "Materials / Forestry",
+   "tier": "composite"
+  },
+  {
+   "name": "Canfor",
+   "tsx": "CFP",
+   "us_ticker": null,
+   "sector": "Materials / Forestry",
+   "tier": "composite"
+  },
+  {
+   "name": "Interfor",
+   "tsx": "IFP",
+   "us_ticker": null,
+   "sector": "Materials / Forestry",
+   "tier": "composite"
+  },
+  {
+   "name": "Stella-Jones",
+   "tsx": "SJ",
+   "us_ticker": null,
+   "sector": "Materials / Wood products",
+   "tier": "composite"
+  },
+  {
+   "name": "CCL Industries",
+   "tsx": "CCL.B",
+   "us_ticker": null,
+   "sector": "Materials / Packaging",
+   "tier": "composite"
+  },
+  {
+   "name": "Winpak",
+   "tsx": "WPK",
+   "us_ticker": null,
+   "sector": "Materials / Packaging",
+   "tier": "composite"
+  },
+  {
+   "name": "Methanex",
+   "tsx": "MX",
+   "us_ticker": "MEOH",
+   "sector": "Materials / Chemicals",
+   "tier": "composite"
+  },
+  {
+   "name": "Chemtrade Logistics",
+   "tsx": "CHE.UN",
+   "us_ticker": null,
+   "sector": "Materials / Chemicals",
+   "tier": "composite"
+  },
+  {
+   "name": "Canadian National Railway",
+   "tsx": "CNR",
+   "us_ticker": "CNI",
+   "sector": "Industrials / Rail",
+   "tier": "composite"
+  },
+  {
+   "name": "Canadian Pacific Kansas City",
+   "tsx": "CP",
+   "us_ticker": "CP",
+   "sector": "Industrials / Rail",
+   "tier": "composite"
+  },
+  {
+   "name": "TFI International",
+   "tsx": "TFII",
+   "us_ticker": "TFII",
+   "sector": "Industrials / Transportation",
+   "tier": "composite"
+  },
+  {
+   "name": "Waste Connections",
+   "tsx": "WCN",
+   "us_ticker": "WCN",
+   "sector": "Industrials / Environmental",
+   "tier": "composite"
+  },
+  {
+   "name": "Thomson Reuters",
+   "tsx": "TRI",
+   "us_ticker": "TRI",
+   "sector": "Industrials / Information services",
+   "tier": "composite"
+  },
+  {
+   "name": "WSP Global",
+   "tsx": "WSP",
+   "us_ticker": null,
+   "sector": "Industrials / Engineering",
+   "tier": "composite"
+  },
+  {
+   "name": "AtkinsRealis",
+   "tsx": "ATRL",
+   "us_ticker": null,
+   "sector": "Industrials / Engineering",
+   "tier": "composite"
+  },
+  {
+   "name": "Toromont Industries",
+   "tsx": "TIH",
+   "us_ticker": null,
+   "sector": "Industrials / Equipment",
+   "tier": "composite"
+  },
+  {
+   "name": "Finning International",
+   "tsx": "FTT",
+   "us_ticker": null,
+   "sector": "Industrials / Equipment",
+   "tier": "composite"
+  },
+  {
+   "name": "CAE",
+   "tsx": "CAE",
+   "us_ticker": "CAE",
+   "sector": "Industrials / Aerospace & defence",
+   "tier": "composite"
+  },
+  {
+   "name": "Bombardier",
+   "tsx": "BBD.B",
+   "us_ticker": null,
+   "sector": "Industrials / Aerospace",
+   "tier": "composite"
+  },
+  {
+   "name": "MDA Space",
+   "tsx": "MDA",
+   "us_ticker": null,
+   "sector": "Industrials / Space",
+   "tier": "composite"
+  },
+  {
+   "name": "Air Canada",
+   "tsx": "AC",
+   "us_ticker": null,
+   "sector": "Industrials / Airlines",
+   "tier": "composite"
+  },
+  {
+   "name": "Chorus Aviation",
+   "tsx": "CHR",
+   "us_ticker": null,
+   "sector": "Industrials / Aviation",
+   "tier": "composite"
+  },
+  {
+   "name": "Cargojet",
+   "tsx": "CJT",
+   "us_ticker": null,
+   "sector": "Industrials / Air cargo",
+   "tier": "composite"
+  },
+  {
+   "name": "Exchange Income",
+   "tsx": "EIF",
+   "us_ticker": null,
+   "sector": "Industrials / Aviation & manufacturing",
+   "tier": "composite"
+  },
+  {
+   "name": "Aecon Group",
+   "tsx": "ARE",
+   "us_ticker": null,
+   "sector": "Industrials / Construction",
+   "tier": "composite"
+  },
+  {
+   "name": "Badger Infrastructure",
+   "tsx": "BDGI",
+   "us_ticker": null,
+   "sector": "Industrials / Services",
+   "tier": "composite"
+  },
+  {
+   "name": "Boyd Group Services",
+   "tsx": "BYD",
+   "us_ticker": null,
+   "sector": "Industrials / Auto services",
+   "tier": "composite"
+  },
+  {
+   "name": "FirstService",
+   "tsx": "FSV",
+   "us_ticker": "FSV",
+   "sector": "Real Estate / Services",
+   "tier": "composite"
+  },
+  {
+   "name": "Colliers International",
+   "tsx": "CIGI",
+   "us_ticker": "CIGI",
+   "sector": "Real Estate / Services",
+   "tier": "composite"
+  },
+  {
+   "name": "Magna International",
+   "tsx": "MG",
+   "us_ticker": "MGA",
+   "sector": "Consumer / Auto parts",
+   "tier": "composite"
+  },
+  {
+   "name": "Linamar",
+   "tsx": "LNR",
+   "us_ticker": null,
+   "sector": "Consumer / Auto parts",
+   "tier": "composite"
+  },
+  {
+   "name": "Martinrea International",
+   "tsx": "MRE",
+   "us_ticker": null,
+   "sector": "Consumer / Auto parts",
+   "tier": "composite"
+  },
+  {
+   "name": "BRP",
+   "tsx": "DOO",
+   "us_ticker": "DOOO",
+   "sector": "Consumer / Powersports",
+   "tier": "composite"
+  },
+  {
+   "name": "Dollarama",
+   "tsx": "DOL",
+   "us_ticker": null,
+   "sector": "Consumer / Retail",
+   "tier": "composite"
+  },
+  {
+   "name": "Alimentation Couche-Tard",
+   "tsx": "ATD",
+   "us_ticker": null,
+   "sector": "Consumer / Convenience",
+   "tier": "composite"
+  },
+  {
+   "name": "Loblaw",
+   "tsx": "L",
+   "us_ticker": null,
+   "sector": "Consumer / Grocery",
+   "tier": "composite"
+  },
+  {
+   "name": "George Weston",
+   "tsx": "WN",
+   "us_ticker": null,
+   "sector": "Consumer / Grocery",
+   "tier": "composite"
+  },
+  {
+   "name": "Metro",
+   "tsx": "MRU",
+   "us_ticker": null,
+   "sector": "Consumer / Grocery",
+   "tier": "composite"
+  },
+  {
+   "name": "Empire Company",
+   "tsx": "EMP.A",
+   "us_ticker": null,
+   "sector": "Consumer / Grocery",
+   "tier": "composite"
+  },
+  {
+   "name": "North West Company",
+   "tsx": "NWC",
+   "us_ticker": null,
+   "sector": "Consumer / Retail",
+   "tier": "composite"
+  },
+  {
+   "name": "Canadian Tire",
+   "tsx": "CTC.A",
+   "us_ticker": null,
+   "sector": "Consumer / Retail",
+   "tier": "composite"
+  },
+  {
+   "name": "Aritzia",
+   "tsx": "ATZ",
+   "us_ticker": null,
+   "sector": "Consumer / Apparel",
+   "tier": "composite"
+  },
+  {
+   "name": "Gildan Activewear",
+   "tsx": "GIL",
+   "us_ticker": "GIL",
+   "sector": "Consumer / Apparel",
+   "tier": "composite"
+  },
+  {
+   "name": "Pet Valu",
+   "tsx": "PET",
+   "us_ticker": null,
+   "sector": "Consumer / Retail",
+   "tier": "composite"
+  },
+  {
+   "name": "Saputo",
+   "tsx": "SAP",
+   "us_ticker": null,
+   "sector": "Consumer / Food",
+   "tier": "composite"
+  },
+  {
+   "name": "Maple Leaf Foods",
+   "tsx": "MFI",
+   "us_ticker": null,
+   "sector": "Consumer / Food",
+   "tier": "composite"
+  },
+  {
+   "name": "Premium Brands",
+   "tsx": "PBH",
+   "us_ticker": null,
+   "sector": "Consumer / Food",
+   "tier": "composite"
+  },
+  {
+   "name": "Lassonde",
+   "tsx": "LAS.A",
+   "us_ticker": null,
+   "sector": "Consumer / Food",
+   "tier": "composite"
+  },
+  {
+   "name": "Cineplex",
+   "tsx": "CGX",
+   "us_ticker": null,
+   "sector": "Consumer / Entertainment",
+   "tier": "composite"
+  },
+  {
+   "name": "Spin Master",
+   "tsx": "TOY",
+   "us_ticker": null,
+   "sector": "Consumer / Toys",
+   "tier": "composite"
+  },
+  {
+   "name": "Leon's Furniture",
+   "tsx": "LNF",
+   "us_ticker": null,
+   "sector": "Consumer / Retail",
+   "tier": "composite"
+  },
+  {
+   "name": "Shopify",
+   "tsx": "SHOP",
+   "us_ticker": "SHOP",
+   "sector": "Technology / Software",
+   "tier": "composite"
+  },
+  {
+   "name": "Constellation Software",
+   "tsx": "CSU",
+   "us_ticker": null,
+   "sector": "Technology / Software",
+   "tier": "composite"
+  },
+  {
+   "name": "Topicus.com",
+   "tsx": "TOI",
+   "us_ticker": null,
+   "sector": "Technology / Software",
+   "tier": "composite"
+  },
+  {
+   "name": "Lumine Group",
+   "tsx": "LMN",
+   "us_ticker": null,
+   "sector": "Technology / Software",
+   "tier": "composite"
+  },
+  {
+   "name": "Descartes Systems",
+   "tsx": "DSG",
+   "us_ticker": "DSGX",
+   "sector": "Technology / Software",
+   "tier": "composite"
+  },
+  {
+   "name": "CGI",
+   "tsx": "GIB.A",
+   "us_ticker": "GIB",
+   "sector": "Technology / IT services",
+   "tier": "composite"
+  },
+  {
+   "name": "Kinaxis",
+   "tsx": "KXS",
+   "us_ticker": null,
+   "sector": "Technology / Software",
+   "tier": "composite"
+  },
+  {
+   "name": "Enghouse Systems",
+   "tsx": "ENGH",
+   "us_ticker": null,
+   "sector": "Technology / Software",
+   "tier": "composite"
+  },
+  {
+   "name": "Coveo Solutions",
+   "tsx": "CVO",
+   "us_ticker": null,
+   "sector": "Technology / Software",
+   "tier": "composite"
+  },
+  {
+   "name": "Dye & Durham",
+   "tsx": "DND",
+   "us_ticker": null,
+   "sector": "Technology / Software",
+   "tier": "composite"
+  },
+  {
+   "name": "BlackBerry",
+   "tsx": "BB",
+   "us_ticker": "BB",
+   "sector": "Technology / Software",
+   "tier": "composite"
+  },
+  {
+   "name": "Sangoma",
+   "tsx": "STC",
+   "us_ticker": "SANG",
+   "sector": "Technology / Software",
+   "tier": "composite"
+  },
+  {
+   "name": "Telus",
+   "tsx": "T",
+   "us_ticker": "TU",
+   "sector": "Communications / Telecom",
+   "tier": "composite"
+  },
+  {
+   "name": "BCE",
+   "tsx": "BCE",
+   "us_ticker": "BCE",
+   "sector": "Communications / Telecom",
+   "tier": "composite"
+  },
+  {
+   "name": "Rogers Communications",
+   "tsx": "RCI.B",
+   "us_ticker": "RCI",
+   "sector": "Communications / Telecom",
+   "tier": "composite"
+  },
+  {
+   "name": "Quebecor",
+   "tsx": "QBR.B",
+   "us_ticker": null,
+   "sector": "Communications / Telecom",
+   "tier": "composite"
+  },
+  {
+   "name": "Cogeco Communications",
+   "tsx": "CCA",
+   "us_ticker": null,
+   "sector": "Communications / Telecom",
+   "tier": "composite"
+  },
+  {
+   "name": "Manulife Financial",
+   "tsx": "MFC",
+   "us_ticker": "MFC",
+   "sector": "Financials / Insurance",
+   "tier": "composite"
+  },
+  {
+   "name": "Sun Life Financial",
+   "tsx": "SLF",
+   "us_ticker": "SLF",
+   "sector": "Financials / Insurance",
+   "tier": "composite"
+  },
+  {
+   "name": "Great-West Lifeco",
+   "tsx": "GWO",
+   "us_ticker": null,
+   "sector": "Financials / Insurance",
+   "tier": "composite"
+  },
+  {
+   "name": "iA Financial",
+   "tsx": "IAG",
+   "us_ticker": null,
+   "sector": "Financials / Insurance",
+   "tier": "composite"
+  },
+  {
+   "name": "Intact Financial",
+   "tsx": "IFC",
+   "us_ticker": null,
+   "sector": "Financials / Insurance",
+   "tier": "composite"
+  },
+  {
+   "name": "Fairfax Financial",
+   "tsx": "FFH",
+   "us_ticker": null,
+   "sector": "Financials / Insurance",
+   "tier": "composite"
+  },
+  {
+   "name": "Power Corporation",
+   "tsx": "POW",
+   "us_ticker": null,
+   "sector": "Financials / Holding co",
+   "tier": "composite"
+  },
+  {
+   "name": "IGM Financial",
+   "tsx": "IGM",
+   "us_ticker": null,
+   "sector": "Financials / Asset management",
+   "tier": "composite"
+  },
+  {
+   "name": "Onex",
+   "tsx": "ONEX",
+   "us_ticker": null,
+   "sector": "Financials / Private equity",
+   "tier": "composite"
+  },
+  {
+   "name": "TMX Group",
+   "tsx": "X",
+   "us_ticker": null,
+   "sector": "Financials / Exchanges",
+   "tier": "composite"
+  },
+  {
+   "name": "Equitable Group",
+   "tsx": "EQB",
+   "us_ticker": null,
+   "sector": "Financials / Banking",
+   "tier": "composite"
+  },
+  {
+   "name": "ECN Capital",
+   "tsx": "ECN",
+   "us_ticker": null,
+   "sector": "Financials / Specialty finance",
+   "tier": "composite"
+  },
+  {
+   "name": "Trisura Group",
+   "tsx": "TSU",
+   "us_ticker": null,
+   "sector": "Financials / Insurance",
+   "tier": "composite"
+  },
+  {
+   "name": "Sprott",
+   "tsx": "SII",
+   "us_ticker": "SII",
+   "sector": "Financials / Asset management",
+   "tier": "composite"
+  },
+  {
+   "name": "Propel Holdings",
+   "tsx": "PRL",
+   "us_ticker": null,
+   "sector": "Financials / Consumer lending",
+   "tier": "composite"
+  },
+  {
+   "name": "Brookfield Wealth Solutions",
+   "tsx": "BNT",
+   "us_ticker": "BNT",
+   "sector": "Financials / Insurance",
+   "tier": "composite"
+  },
+  {
+   "name": "Canadian Apartment Properties REIT",
+   "tsx": "CAR.UN",
+   "us_ticker": null,
+   "sector": "Real Estate / Residential",
+   "tier": "composite"
+  },
+  {
+   "name": "RioCan REIT",
+   "tsx": "REI.UN",
+   "us_ticker": null,
+   "sector": "Real Estate / Retail",
+   "tier": "composite"
+  },
+  {
+   "name": "SmartCentres REIT",
+   "tsx": "SRU.UN",
+   "us_ticker": null,
+   "sector": "Real Estate / Retail",
+   "tier": "composite"
+  },
+  {
+   "name": "Choice Properties REIT",
+   "tsx": "CHP.UN",
+   "us_ticker": null,
+   "sector": "Real Estate / Retail",
+   "tier": "composite"
+  },
+  {
+   "name": "First Capital REIT",
+   "tsx": "FCR.UN",
+   "us_ticker": null,
+   "sector": "Real Estate / Retail",
+   "tier": "composite"
+  },
+  {
+   "name": "H&R REIT",
+   "tsx": "HR.UN",
+   "us_ticker": null,
+   "sector": "Real Estate / Diversified",
+   "tier": "composite"
+  },
+  {
+   "name": "Allied Properties REIT",
+   "tsx": "AP.UN",
+   "us_ticker": null,
+   "sector": "Real Estate / Office",
+   "tier": "composite"
+  },
+  {
+   "name": "Dream Industrial REIT",
+   "tsx": "DIR.UN",
+   "us_ticker": null,
+   "sector": "Real Estate / Industrial",
+   "tier": "composite"
+  },
+  {
+   "name": "Dream Office REIT",
+   "tsx": "D.UN",
+   "us_ticker": null,
+   "sector": "Real Estate / Office",
+   "tier": "composite"
+  },
+  {
+   "name": "Boardwalk REIT",
+   "tsx": "BEI.UN",
+   "us_ticker": null,
+   "sector": "Real Estate / Residential",
+   "tier": "composite"
+  },
+  {
+   "name": "Killam Apartment REIT",
+   "tsx": "KMP.UN",
+   "us_ticker": null,
+   "sector": "Real Estate / Residential",
+   "tier": "composite"
+  },
+  {
+   "name": "Primaris REIT",
+   "tsx": "PMZ.UN",
+   "us_ticker": null,
+   "sector": "Real Estate / Retail",
+   "tier": "composite"
+  },
+  {
+   "name": "Crombie REIT",
+   "tsx": "CRR.UN",
+   "us_ticker": null,
+   "sector": "Real Estate / Retail",
+   "tier": "composite"
+  },
+  {
+   "name": "Nexus Industrial REIT",
+   "tsx": "NXR.UN",
+   "us_ticker": null,
+   "sector": "Real Estate / Industrial",
+   "tier": "composite"
+  },
+  {
+   "name": "Altus Group",
+   "tsx": "AIF",
+   "us_ticker": null,
+   "sector": "Real Estate / Services",
+   "tier": "composite"
+  },
+  {
+   "name": "Sienna Senior Living",
+   "tsx": "SIA",
+   "us_ticker": null,
+   "sector": "Real Estate / Seniors housing",
+   "tier": "composite"
+  },
+  {
+   "name": "Extendicare",
+   "tsx": "EXE",
+   "us_ticker": null,
+   "sector": "Healthcare / Seniors care",
+   "tier": "composite"
+  },
+  {
+   "name": "DRI Healthcare",
+   "tsx": "DHT.UN",
+   "us_ticker": null,
+   "sector": "Healthcare / Royalties",
+   "tier": "composite"
+  },
+  {
+   "name": "Jamieson Wellness",
+   "tsx": "JWEL",
+   "us_ticker": null,
+   "sector": "Healthcare / Consumer health",
+   "tier": "composite"
+  },
+  {
+   "name": "Knight Therapeutics",
+   "tsx": "GUD",
+   "us_ticker": null,
+   "sector": "Healthcare / Pharma",
+   "tier": "composite"
+  },
+  {
+   "name": "Bausch + Lomb",
+   "tsx": "BLCO",
+   "us_ticker": "BLCO",
+   "sector": "Healthcare / Eye health",
+   "tier": "composite"
+  },
+  {
+   "name": "Hut 8",
+   "tsx": "HUT",
+   "us_ticker": "HUT",
+   "sector": "Technology / Digital infrastructure",
+   "tier": "composite"
+  },
+  {
+   "name": "Bitfarms",
+   "tsx": "BITF",
+   "us_ticker": "BITF",
+   "sector": "Technology / Digital infrastructure",
+   "tier": "composite"
   }
  ]
 }

@@ -7,15 +7,20 @@ Writes data/prospects_auto.json; the site shows these as AUTO prospects (or as n
 signals on an existing prospect) until a human verifies them.
 """
 import json, os, re, sys, time, urllib.parse, urllib.request
+import budget
 import xml.etree.ElementTree as ET
 from datetime import datetime, timezone
 from email.utils import parsedate_to_datetime
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 KEY = os.environ.get("ANTHROPIC_API_KEY")
-MODEL = os.environ.get("ECM_TRIGGER_MODEL", "claude-sonnet-5-5")
+MODEL = os.environ.get("ECM_TRIGGER_MODEL", "claude-haiku-5-5")
 DAYS = int(os.environ.get("TRIGGER_DAYS", "14"))
-MAX_COMPANIES = int(os.environ.get("TRIGGER_MAX", "50"))
+MAX_COMPANIES = int(os.environ.get("TRIGGER_MAX", "400"))
+MAX_CALLS = int(os.environ.get("TRIGGER_CALLS", "30"))  # AI calls per run; strongest headlines first
+STRONG = re.compile(r"acqui|merger|takeover|bridge|offering|bought deal|private placement|\bIPO\b|initial public|spin|carve|"
+                    r"strategic review|strategic alternatives|sale process|stake|secondary|lock-up|project sanction|FID|dividend cut", re.I)
+DEAL_TYPES = {"IPO", "Bought deal", "Follow-on", "Marketed offering", "Secondary", "Block trade", "Private placement", "ATM", "Convertible"}
 HINT = re.compile(r"acqui|merger|takeover|bridge|credit facilit|financing|offering|bought deal|private placement|"
                   r"\bIPO\b|initial public|spin|carve|strategic review|strategic alternatives|sale process|stake|"
                   r"secondary|lock-up|capex|capital (plan|budget|program)|guidance|leverage|debt|notes|"
@@ -58,7 +63,7 @@ strategic holder with a large stake selling or able to sell; leverage above the 
 capex / project sanction; a strategic review, spin-off or carve-out; IPO filing or IPO talk.
 NOT triggers: routine results with nothing financing-related, dividends, buybacks, analyst ratings, price moves,
 debt refinancing at normal leverage, an equity deal that already closed (call that "Recently raised").
-Use web search (max 2) only to read the key release and confirm facts and amounts. Never invent numbers.
+Use web search (max 1) only to read the key release and confirm facts and amounts. Never invent numbers.
 
 Headlines:
 {headlines}
@@ -72,7 +77,7 @@ Output ONLY JSON Lines, one object per distinct trigger (or nothing if none):
 
 def judge(co, items):
     body = json.dumps({"model": MODEL, "max_tokens": 2500,
-                       "tools": [{"type": "web_search_20250305", "name": "web_search", "max_uses": 2}],
+                       "tools": [{"type": "web_search_20250305", "name": "web_search", "max_uses": 1}],
                        "messages": [{"role": "user", "content": PROMPT.format(
                            name=co["name"], tsx=co.get("tsx") or "private", sector=co.get("sector", ""),
                            headlines="\n".join(f"- {i['date']} | {i['title']} ({i['publisher']})" for i in items[:15]),
@@ -80,6 +85,7 @@ def judge(co, items):
     raw = fetch("https://api.anthropic.com/v1/messages", data=body, timeout=300, headers={
         "x-api-key": KEY, "anthropic-version": "2023-06-01", "content-type": "application/json"})
     resp = json.loads(raw)
+    budget.record("triggers", MODEL, resp)
     text = "".join(b.get("text", "") for b in resp.get("content", []) if b.get("type") == "text")
     out = []
     for line in text.splitlines():
@@ -94,15 +100,42 @@ def judge(co, items):
     return out, resp.get("usage", {})
 
 
+def grow(uni_doc):
+    """Auto-grow: add issuers of C$50M+ equity deals seen on the Newswire that are not yet in the universe."""
+    try:
+        feed = json.load(open(os.path.join(ROOT, "data", "auto.json")))["items"]
+    except Exception:
+        return []
+    have = {c["name"].lower() for c in uni_doc["companies"]}
+    added = []
+    for it in feed:
+        n = (it.get("issuer") or "").strip()
+        size = it.get("size_cad_m") or 0
+        if n and n.lower() not in have and it.get("type") in DEAL_TYPES and isinstance(size, (int, float)) and size >= 50:
+            uni_doc["companies"].append({"name": n, "tsx": None, "us_ticker": None, "sector": "", "tier": "auto",
+                                         "auto_added": datetime.now(timezone.utc).strftime("%Y-%m-%d"),
+                                         "why": f"{it.get('type')} C${size:.0f}M on {it.get('date')}"})
+            have.add(n.lower()); added.append(n)
+    return added
+
+
 def main():
     if not KEY:
         sys.exit("ANTHROPIC_API_KEY required")
-    uni = json.load(open(os.path.join(ROOT, "data", "universe.json")))["companies"][:MAX_COMPANIES]
+    if not budget.ok("triggers"):
+        return
+    upath = os.path.join(ROOT, "data", "universe.json")
+    uni_doc = json.load(open(upath))
+    grown = grow(uni_doc)
+    if grown:
+        json.dump(uni_doc, open(upath, "w"), indent=1, ensure_ascii=False)
+    uni = uni_doc["companies"][:MAX_COMPANIES]
     path = os.path.join(ROOT, "data", "prospects_auto.json")
     db = json.load(open(path)) if os.path.exists(path) else {"prospects": [], "seen": {}}
     only = set(filter(None, os.environ.get("ONLY", "").split(",")))
-    log, usage = [], {"input_tokens": 0, "output_tokens": 0, "calls": 0}
+    log, usage = [f"auto-grow added: {g}" for g in grown], {"input_tokens": 0, "output_tokens": 0, "calls": 0}
     today = datetime.now(timezone.utc).strftime("%Y-%m-%d")
+    queue = []
     for co in uni:
         if only and co["name"] not in only:
             continue
@@ -113,11 +146,21 @@ def main():
             continue
         seen = set(db["seen"].get(co["name"], []))
         fresh = [i for i in items if i["title"] not in seen and HINT.search(i["title"])]
+        if fresh:
+            strong = sum(1 for i in fresh if STRONG.search(i["title"]))
+            queue.append((strong, len(fresh), co, fresh, items))
+        else:
+            db["seen"][co["name"]] = list(seen | {i["title"] for i in items})[-200:]
+        time.sleep(0.4)
+    # strongest first; weak-only companies wait for a later run (their headlines stay unseen until judged)
+    queue.sort(key=lambda q: (-q[0], -q[1]))
+    for strong, nfresh, co, fresh, items in queue[:MAX_CALLS]:
+        if not budget.ok("triggers"):
+            log.append("budget pace reached; stopping"); break
+        seen = set(db["seen"].get(co["name"], []))
         db["seen"][co["name"]] = list(seen | {i["title"] for i in items})[-200:]
-        if not fresh:
-            continue
         try:
-            trig, u = judge(co, fresh)
+            trig, u = judge(co, sorted(fresh, key=lambda i: not STRONG.search(i["title"])))
             usage["calls"] += 1
             usage["input_tokens"] += u.get("input_tokens", 0)
             usage["output_tokens"] += u.get("output_tokens", 0)
@@ -141,8 +184,9 @@ def main():
                     "auto": True, "verified": False, "first_seen": today, "last_seen": today})
                 log.append(f"NEW {co['name']}: {t['trigger_type']} ({t.get('confidence')})")
         time.sleep(1)
+    log.append(f"queue {len(queue)} companies with fresh headlines; judged {usage['calls']}; deferred {max(0, len(queue) - MAX_CALLS)}")
     db["updated"] = datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M UTC")
-    db["last_run"] = {"log": log[-60:], "usage": usage}
+    db["last_run"] = {"log": log[-80:], "usage": usage}
     json.dump(db, open(path, "w"), indent=1, ensure_ascii=False)
     print("\n".join(log)); print(usage)
 

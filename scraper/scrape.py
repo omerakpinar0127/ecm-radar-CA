@@ -10,6 +10,7 @@ structured fields (issuer, deal type, size, banks). Without a key it falls back
 to keyword rules. Every item is labelled "auto-detected" until verified by hand.
 """
 import json, os, re, sys, time, urllib.parse, urllib.request
+import budget
 import xml.etree.ElementTree as ET
 from datetime import datetime, timezone
 from email.utils import parsedate_to_datetime
@@ -131,6 +132,7 @@ def classify_llm(items, key):
     raw = fetch("https://api.anthropic.com/v1/messages", data=body, timeout=120, headers={
         "x-api-key": key, "anthropic-version": "2023-06-01", "content-type": "application/json"})
     resp = json.loads(raw)
+    budget.record("scrape", MODEL, resp)
     text = "".join(b.get("text", "") for b in resp.get("content", []) if b.get("type") == "text")
     out = {}
     for line in text.splitlines():

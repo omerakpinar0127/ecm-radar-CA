@@ -5,10 +5,8 @@ on:
       only:
         description: "Comma-separated company names (blank = all)"
         required: false
-  push:
-    paths: ["scraper/edgar.py", ".github/workflows/edgar.yml", "data/universe.json"]
   schedule:
-    - cron: "43 9 * * 1"
+    - cron: "43 9 2 * *"   # monthly (2nd of the month)
 permissions:
   contents: write
 jobs:
@@ -31,5 +29,5 @@ jobs:
         run: |
           git config user.name "ecm-radar-bot"
           git config user.email "actions@users.noreply.github.com"
-          git add data/relationships.json data/edgar_log.json || true
+          git add data/relationships.json data/edgar_log.json data/spend || true
           git diff --cached --quiet || (git commit -m "Update relationship graph" && git pull --rebase && git push)

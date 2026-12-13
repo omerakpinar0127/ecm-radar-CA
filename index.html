@@ -146,17 +146,17 @@ select.in{border:0;font-family:var(--mono);font-size:12.5px;cursor:pointer}
     <div class="txt">
       <p><b>What this is.</b> An origination tool from the sell side's point of view: which Canadian issuers are likely to come to market, with what product, and which banks already have the relationship.</p>
       <p><b>1) Prospects.</b> Issuers with a sourced trigger (sponsor sell-down, acquisition funding, IPO filing, lock-up, management statement). Strength 1–5 is set by rule from the trigger type: IPO filed / live deal / repeated sponsor sell-down 5, sponsor overhang 4, strategic-holder sell-down / post-IPO supply / pending acquisition / IPO readiness 3, management statement 2, recently raised 1. Product, size and timing are analyst estimates and are labelled as such.</p>
-      <p><b>Tiers.</b> AUTO = found by an engine from one source. CONFIRMED = two independent sources agree, or the source is a primary document (SEC filing, newswire release, company IR); facts solid, interpretation unreviewed. Low-confidence items stay on the Watchlist either way, because solid facts do not make a weak trigger strong. ✓ = checked by a person; its text is locked and new findings appear as NEW SIGNAL only when they are newer than the card or a different trigger.</p>
+      <p><b>Tiers.</b> AUTO = found by an engine from one source. Every new AUTO card gets a weekly second check: a stronger model re-reads the primary source; supported or partly-supported cards show CONFIRMED, unsupported ones drop to the Watchlist. CONFIRMED = two independent sources agree, or the source is a primary document (SEC filing, newswire release, company IR); facts solid, interpretation unreviewed. Low-confidence items stay on the Watchlist either way, because solid facts do not make a weak trigger strong. ✓ = checked by a person; its text is locked and new findings appear as NEW SIGNAL only when they are newer than the card or a different trigger.</p>
       <p><b>Bank lens.</b> Pick a bank and every prospect with a live trigger is tagged DEFEND · LEAD (bank was lead-left, i.e. first-named bookrunner, on a recent equity deal), DEFEND (bank was a joint bookrunner or co-manager), ADJACENT (relationship only through debt, lending or ATM-free DCM roles: the way in) or WHITESPACE (no relationship found in public data, which can also mean a data gap). Est. fee wallet = midpoint size × assumed gross spread (IPO 4.5%, primary 3.5%, secondary 3.0%, ATM 1.5%, convertible 4.0%). Spreads vary by deal; treat as order-of-magnitude.</p>
       <p><b>Market window.</b> Companies tend to issue into strength. Daily, from Yahoo Finance chart data (unofficial; derived metrics only): <b>Open</b> if within 10% of the 52-week high and up over 3 months, <b>Closed</b> if more than 25% below the high or down over 15% in 3 months, else Neutral. Open windows rank prospects up slightly (×1.15), closed down (×0.8).</p>
-      <p><b>2) Coverage.</b> Relationship strength by issuer and bank. Built automatically from SEC filings (EDGAR full-text search, roles extracted by an LLM), newswire syndicate lists and this site's deal tape. Weights: lead-left 5, joint bookrunner 4, ATM agent / admin agent / lead arranger 3, co-manager / underwriter 2, lender 1; equity roles ×1.5; older deals decay.</p>
+      <p><b>2) Coverage.</b> Relationship strength by issuer and bank. Built automatically from SEC filings (EDGAR full-text search, roles extracted by an LLM), newswire syndicate lists and this site's deal tape. A quarterly lending sweep adds named lenders from credit-facility releases (lead arranger / admin agent 3, lender 1), which is what makes ADJACENT meaningful. Weights: lead-left 5, joint bookrunner 4, ATM agent / admin agent / lead arranger 3, co-manager / underwriter 2, lender 1; equity roles ×1.5; older deals decay.</p>
       <p><b>3) Calendar.</b> Dated catalysts (closings, lock-up windows, IPO windows) plus sell-down patterns computed from the deal tape: when a holder has sold two or more times, the next window is projected from the average gap. Projections only.</p>
       <p><b>4) Deals.</b> Verified Canadian equity offerings with bookrunner credit. <b>5) Newswire.</b> Newswire scraper, hourly, LLM-classified, unverified until checked.</p>
       <p class="dm">Public sources only (no SEDAR+ scraping, no licensed data). Not affiliated with any financial institution. Not investment advice.</p>
     </div>
   </section>
   <div class="sugg"><div>Suggested Functions</div><div><b>LENS</b>Re-rank prospects for one bank</div><div><b>NEWS</b>Newswire feed + auto syndicates, hourly</div></div>
-  <footer class="legend">ECMR · <span class="am">site v2026-12-13 15:31</span> · Built by Omer Akpinar · Font: Bergoom (SIL OFL) · Sources linked on every entry · C$ unless noted · Sizes include over-allotment where exercised · <span id="upd"></span></footer>
+  <footer class="legend">ECMR · <span class="am">site v2026-12-13 18:00</span> · Built by Omer Akpinar · Font: Bergoom (SIL OFL) · Sources linked on every entry · C$ unless noted · Sizes include over-allotment where exercised · <span id="upd"></span></footer>
 </div>
 <script>
 const $=s=>document.querySelector(s);
@@ -239,7 +239,7 @@ function renderProspects(){
   const head=()=>{if(!LENS)return`<div class="hl"><span>Prospects<b>${rows.length}</b></span><span>Auto<b style="color:#7fb2ff">${rows.filter(x=>x.p.auto).length}</b></span><span>Hot / live<b class="g">${rows.filter(x=>x.p.strength>=5).length}</b></span><span>Est. wallet C$<b>${money(Math.round(rows.reduce((s,x)=>s+(x.p.strength>1&&x.w?x.w:0),0)))}</b></span><span>Lens<b class="dm">pick a bank above</b></span></div>`;
     const d=rows.filter(x=>x.lens.startsWith("DEFEND")),ad=rows.filter(x=>x.lens=="ADJACENT"),ws=rows.filter(x=>x.lens=="WHITESPACE"),sum=a=>money(Math.round(a.reduce((s,x)=>s+(x.w||0),0)));
     return`<div class="hl"><span>${esc(LENS)} lens</span><span>Defend<b class="g">${d.length}</b> <b>C$${sum(d)}</b></span><span>Adjacent<b style="color:#7fb2ff">${ad.length}</b> <b>C$${sum(ad)}</b></span><span>Whitespace<b class="y">${ws.length}</b> <b>C$${sum(ws)}</b></span></div>`};
-  const isWatch=x=>x.p.auto&&x.p.confidence==="low";
+  const isWatch=x=>x.p.auto&&(x.p.confidence==="low"||(x.p.check&&x.p.check.verdict==="unsupported"));
   const draw=()=>{
     const watch=rows.filter(isWatch);
     const list=rows.filter(x=>!isWatch(x)).filter(x=>f==="All"||(f==="Hot"&&x.p.as.st==="Hot")||(f==="Auto"?x.p.auto||(x.p.signals&&x.p.signals.length):false)||(f==="Defend"?x.lens.startsWith("DEFEND"):f==="Adjacent"?x.lens=="ADJACENT":f==="Whitespace"?x.lens=="WHITESPACE":x.p.product.toUpperCase().includes(f.toUpperCase())));
@@ -254,7 +254,7 @@ function renderProspects(){
       <dt>Likely product</dt><dd>${esc(p.product)} <span class="dm">(estimate)</span></dd>
       <dt>Size C$</dt><dd>${p.size_cad_m?money(p.size_cad_m[0])+"–"+money(p.size_cad_m[1]):"—"} ${w?`<span class="dm">· est. fees C$${money(Math.round(w*10)/10)}</span>`:""}</dd>
       <dt>Timing</dt><dd>${esc(p.timing)}</dd><dt>Angle</dt><dd>${esc(p.angle)}</dd>
-      ${p.auto?`<dt>Review</dt><dd><span class="${p.confirmed?"g":"y"}">${p.confirmed?`Confirmed automatically (${esc(p.confirm_why)})`:"Auto-detected, single source"} · first seen ${esc(p.first_seen||"")} · confidence ${esc(p.confidence||"?")} · not yet human-verified</span></dd><dt>Evidence</dt><dd>${(p.evidence||[]).map(e=>`${fd(e.date)} · ${esc(e.text)}`).join("<br>")}</dd>`:""}
+      ${p.auto?`<dt>Review</dt><dd><span class="${p.confirmed?"g":"y"}">${p.confirmed?`Confirmed automatically (${esc(p.confirm_why)})`:p.check&&p.check.verdict==="unsupported"?`Failed second check: ${esc(p.check.note||"")}`:"Auto-detected, single source, second check pending"} · first seen ${esc(p.first_seen||"")} · confidence ${esc(p.confidence||"?")} · not yet human-verified</span></dd><dt>Evidence</dt><dd>${(p.evidence||[]).map(e=>`${fd(e.date)} · ${esc(e.text)}`).join("<br>")}</dd>`:""}
       ${p.signals&&p.signals.length?`<dt>New signals</dt><dd>${p.signals.map(a=>`<span class="y">${esc(a.trigger_type)}</span> · ${esc(a.trigger)} ${(a.sources||[]).map(u=>`<a class="lnk" style="margin:0" href="${esc(u)}" target="_blank" rel="noopener">${host(u)}</a>`).join("")}`).join("<br>")}</dd>`:""}
       ${(()=>{const e=window.__E&&Object.entries(window.__E).find(([k])=>k.toLowerCase()===p.name.toLowerCase());if(!e)return"";const c=e[1];
         return`<dt>Scorecard</dt><dd><span class="am">${esc(c.period||"")}</span> <span class="dm">(${esc(c.method==="edgar"?"SEC filing":"IR / newswire")}, read ${esc(c.read||"")})</span><br>
@@ -385,7 +385,7 @@ function renderLive(A){
 }
 
 (async()=>{
-  let [D,P,A,R,L,PA,C,B,E,M,BF]=await Promise.all([j("data/deals.json"),j("data/prospects.json"),j("data/auto.json"),j("data/relationships.json"),j("data/relationships_live.json"),j("data/prospects_auto.json"),j("data/calendar.json"),j("data/backtest.json"),j("data/earnings.json"),j("data/market.json"),j("data/relationships_backfill.json")]);
+  let [D,P,A,R,L,PA,C,B,E,M,BF,LN]=await Promise.all([j("data/deals.json"),j("data/prospects.json"),j("data/auto.json"),j("data/relationships.json"),j("data/relationships_live.json"),j("data/prospects_auto.json"),j("data/calendar.json"),j("data/backtest.json"),j("data/earnings.json"),j("data/market.json"),j("data/relationships_backfill.json"),j("data/relationships_lending.json")]);
   if(BF&&BF.events){L=L||{events:[]};L.events=[...(L.events||[]),...BF.events]}
   window.__M=(M&&M.companies)||{};
   window.__E=(E&&E.companies)||{};
@@ -398,7 +398,7 @@ function renderLive(A){
         const fresh=newest>(m.as_of||"")||(a.trigger_type!==m.trigger_type&&a.trigger_type!=="Recently raised");
         (fresh?(m.signals=m.signals||[]):(m.seen_signals=m.seen_signals||[])).push(a)}
       else if(m&&m.auto){m.evidence=[...(m.evidence||[]),...(a.evidence||[])];m.sources=[...new Set([...(m.sources||[]),...(a.sources||[])])];m.origins=[...new Set([...(m.origins||[m.origin||"news"]),a.origin||"news"])];
-        if((rank[a.confidence]||0)>(rank[m.confidence]||0)){for(const k of["trigger_type","trigger","product","size_cad_m","timing","angle","confidence"])m[k]=a[k]}}
+        m.check=m.check||a.check;if((rank[a.confidence]||0)>(rank[m.confidence]||0)){for(const k of["trigger_type","trigger","product","size_cad_m","timing","angle","confidence"])m[k]=a[k]}}
       else P.prospects.push({...a,origins:[a.origin||"news"]})}
     // CONFIRMED tier: two independent sources, or a primary document
     const PRIMARY=/sec\.gov|globenewswire\.com|newswire\.ca|newsfilecorp\.com|businesswire\.com|q4cdn\.com|prnewswire|investors\.|\/investors\/|ir\./i;
@@ -406,8 +406,10 @@ function renderLive(A){
       const links=[...(p.sources||[]),...(p.evidence||[]).map(e=>e.link)].filter(Boolean);
       const hosts=new Set(links.map(u=>{try{return new URL(u).hostname.replace(/^www\./,"")}catch{return""}}).filter(Boolean));
       p.confirmed=hosts.size>=2||(p.origins||[]).length>=2||links.some(u=>PRIMARY.test(u));
-      p.confirm_why=(p.origins||[]).length>=2?"news and quarterly filing agree":hosts.size>=2?`${hosts.size} independent sources`:"primary-source document"}}
+      p.confirm_why=(p.origins||[]).length>=2?"news and quarterly filing agree":hosts.size>=2?`${hosts.size} independent sources`:"primary-source document";
+      const ck=p.check;if(ck){if(ck.verdict==="unsupported"){p.confirmed=false}else{p.confirmed=true;p.confirm_why="second check "+ck.verdict+": "+(ck.note||"")}}}}
   P0=P;window.__L=L;buildRel(R,D,P,L);
+  if(LN&&LN.events)for(const e of LN.events)(e.banks||[]).forEach(b=>addRel(e.issuer,b.bank,b.role,e.event,e.date,e.source,(e.size||"")+" · lending sweep"));
   DEALEV=[...(D?D.deals.map(d=>({issuer:d.issuer.replace(/\s*\(.*\)/,""),date:d.date,what:d.type+" "+money(d.size_cad_m)})):[]),
     ...((L&&L.events)||[]).filter(e=>!/files|filing|amendment|S-1|F-1|preliminary|confidential/i.test((e.headline||"")+" "+(e.source||""))).map(e=>({issuer:e.issuer,date:e.date,what:(e.event||"Deal")+" (auto)"})),
     ...((A&&A.items)||[]).filter(i=>i.method==="llm"&&/IPO$|Bought deal|Marketed offering|Secondary/.test(i.type||"")&&!/files|filing|amendment|S-1|preliminary|weighs|considers|plans/i.test(i.title)).map(i=>({issuer:i.issuer,date:i.date,what:i.type+" headline"}))];

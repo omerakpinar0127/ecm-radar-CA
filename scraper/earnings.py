@@ -8,12 +8,14 @@ A scorecard that shows a funding gap becomes a trigger (AUTO prospect or NEW SIG
 Writes data/earnings.json and merges triggers into data/prospects_auto.json.
 """
 import html, json, os, re, sys, time, urllib.request
+import budget
 from datetime import datetime, timezone
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 UA = os.environ.get("SEC_CONTACT")
 KEY = os.environ.get("ANTHROPIC_API_KEY")
 MODEL = os.environ.get("ECM_EARNINGS_MODEL", "claude-haiku-5-5")
+WEB_MAX = int(os.environ.get("EARN_WEB_MAX", "25"))  # web reads per run (TSX-only names)
 FORMS = {"6-K", "40-F", "10-Q", "10-K", "20-F"}
 KW = re.compile(r"net debt|debt[- ]to[- ]|leverage|EBITDA|capital expenditure|capital program|capital plan|capex|"
                 r"liquidity|maturit|credit facilit|financing plan|fund(ed|ing) (through|with|by)|equity|at-the-market|"
@@ -75,10 +77,11 @@ Only set "trigger" when the documents show a concrete gap (e.g. leverage above t
 def claude(prompt, search=False):
     body = {"model": MODEL, "max_tokens": 6000, "messages": [{"role": "user", "content": prompt}]}
     if search:
-        body["tools"] = [{"type": "web_search_20250305", "name": "web_search", "max_uses": 4}]
+        body["tools"] = [{"type": "web_search_20250305", "name": "web_search", "max_uses": 2}]
     raw = get("https://api.anthropic.com/v1/messages", data=json.dumps(body).encode(), timeout=300, headers={
         "x-api-key": KEY, "anthropic-version": "2023-06-01", "content-type": "application/json"})
     resp = json.loads(raw)
+    budget.record("earnings", MODEL, resp)
     text = "".join(b.get("text", "") for b in resp.get("content", []) if b.get("type") == "text")
     text = text.replace("```json", "").replace("```", "")
     start = text.find('{"period"') if '{"period"' in text else text.find("{")
@@ -136,6 +139,8 @@ def merge_trigger(name, co, card, today):
 def main():
     if not KEY:
         sys.exit("ANTHROPIC_API_KEY required")
+    if not budget.ok("earnings"):
+        return
     uni = json.load(open(os.path.join(ROOT, "data", "universe.json")))["companies"]
     path = os.path.join(ROOT, "data", "earnings.json")
     out = json.load(open(path)) if os.path.exists(path) else {"companies": {}}
@@ -145,6 +150,7 @@ def main():
         tick = {v["ticker"].upper(): str(v["cik_str"]).zfill(10) for v in json.loads(get("https://www.sec.gov/files/company_tickers.json", sec=True)).values()}
     today = datetime.now(timezone.utc).strftime("%Y-%m-%d")
     log = []
+    web_calls = 0
     for co in uni:
         name = co["name"]
         if only and name not in only:
@@ -163,8 +169,11 @@ def main():
                 if co.get("private") and not co.get("tsx"):
                     continue
                 prev = out["companies"].get(name, {})
-                if prev.get("read") and (datetime.now(timezone.utc) - datetime.fromisoformat(prev["read"]).replace(tzinfo=timezone.utc)).days < 7:
+                if prev.get("read") and (datetime.now(timezone.utc) - datetime.fromisoformat(prev["read"]).replace(tzinfo=timezone.utc)).days < 40:
+                    continue  # results are quarterly; re-read ~every 40 days
+                if web_calls >= WEB_MAX or not budget.ok("earnings"):
                     continue
+                web_calls += 1
                 card = claude(f"Find the most recent quarterly results release and MD&A of {name} (TSX: {co.get('tsx')}), "
                               f"ideally on the company's investor-relations site or a newswire. Read the financing sections "
                               f"(leverage, capital plan, liquidity, maturities, funding). Then:\n{SCHEMA}", search=True)
