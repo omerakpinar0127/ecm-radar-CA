@@ -30,7 +30,7 @@ def main():
     for co in uni:
         if not co.get("tsx"):
             continue
-        sym = ysym(co["tsx"])
+        sym = ysym(co["tsx"])[:-3] + ".V" if co.get("venture") else ysym(co["tsx"])
         try:
             pts, cur = chart(sym)
             if len(pts) < 60:

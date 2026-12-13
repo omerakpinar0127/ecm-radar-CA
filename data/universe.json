@@ -293,7 +293,8 @@
    "name": "Elevate Service Group",
    "tsx": "SERV",
    "us_ticker": null,
-   "sector": "Industrials / Services"
+   "sector": "Industrials / Services",
+   "venture": true
   },
   {
    "name": "Vale Base Metals",
