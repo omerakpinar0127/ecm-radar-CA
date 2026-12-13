@@ -18,7 +18,7 @@ START = "2023-01-01"
 QUERIES = ['"bought deal"', '"joint bookrunners"', '"underwriting agreement"', '"at-the-market"',
            '"administrative agent"', '"lead arrangers"']
 FORMS = "6-K,F-10,F-10/A,SUPPL,40-F,F-3,424B5,8-K,10-K"
-MAX_DOCS = 18
+MAX_DOCS = 25
 BANK_HINT = re.compile(r"underwrit|bookrunner|agent|arranger|lender|dealer|advis|syndicate", re.I)
 
 _last = [0.0]

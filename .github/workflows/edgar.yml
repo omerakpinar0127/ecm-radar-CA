@@ -24,7 +24,7 @@ jobs:
         env:
           SEC_CONTACT: ${{ secrets.SEC_CONTACT }}
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
-          ONLY: ${{ github.event.inputs.only || (github.event_name == 'push' && 'Enbridge,Fortis,Barrick Mining') || '' }}
+          ONLY: ${{ github.event.inputs.only || '' }}
         run: python scraper/edgar.py
       - name: Commit
         if: always()
