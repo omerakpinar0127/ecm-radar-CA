@@ -1,4 +1,4 @@
-# v1.3
+# v1.4
 """ECM Radar scraper.
 
 Pulls Canadian equity-deal and IPO-signal headlines from Google News RSS
@@ -68,6 +68,27 @@ def google_news(query, days=3):
 
 NOISE = re.compile(r"stock price, news, quote|interactive stock chart|issuer bid|stock options|dividend|"
                    r"wall street|sell-off|stocks to watch|weekly losses", re.I)
+
+
+DIRECT_FEEDS = ["https://www.newswire.ca/rss/financial-services-latest-news/financial-services-latest-news-list.rss",
+                "https://www.newswire.ca/rss/news-releases-list.rss"]
+DEAL_WORDS = re.compile(r"bought deal|initial public offering|\bIPO\b|prospectus|secondary offering|marketed offering|"
+                        r"over-allotment|underwrit|at-the-market|convertible debenture|preferred shares|flow-through", re.I)
+
+
+def direct_feed(url):
+    root = ET.fromstring(fetch(url))
+    for it in root.iter("item"):
+        title = (it.findtext("title") or "").strip()
+        desc = re.sub(r"<[^>]+>", " ", it.findtext("description") or "")
+        if not DEAL_WORDS.search(title + " " + desc):
+            continue
+        try:
+            dt = parsedate_to_datetime(it.findtext("pubDate")).astimezone(timezone.utc)
+        except Exception:
+            dt = datetime.now(timezone.utc)
+        yield {"title": title, "link": (it.findtext("link") or "").strip(), "publisher": "Newswire.ca",
+               "date": dt.strftime("%Y-%m-%d"), "kind": "ipo" if re.search(r"initial public|\bIPO\b", title, re.I) else "deal"}
 
 
 def rules(item, kind):
@@ -147,6 +168,15 @@ def main():
             except Exception as e:
                 print(f"feed failed: {q}: {e}", file=sys.stderr)
             time.sleep(1)
+    for url in DIRECT_FEEDS:
+        try:
+            for it in direct_feed(url):
+                key = it["title"].lower()
+                if key not in seen and not NOISE.search(it["title"]):
+                    seen.add(key)
+                    new.append(it)
+        except Exception as e:
+            print(f"direct feed failed: {url}: {e}", file=sys.stderr)
     print(f"{len(new)} new headlines")
 
     log = {"run": datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M UTC"), "new": len(new), "errors": []}

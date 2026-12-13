@@ -183,7 +183,8 @@ function addRel(co,bank,role,event,date,src,note){const b=normBank(bank);if(!b)r
   const w=(ROLEW[role]||1)*(EQ.test(event||"")?1.5:1)*decay(date);
   (REL[co]=REL[co]||{});const x=(REL[co][b]=REL[co][b]||{score:0,eq:0,ll:0,jb:0,cm:0,items:[]});x.score+=w;
   if(EQ.test(event||"")){x.eq+=w;if(role==="Lead-left bookrunner")x.ll++;else if(role==="Joint bookrunner")x.jb++;else x.cm++}REL[co][b].items.push({role,event,date,src,note})}
-function buildRel(R,D,P){REL={};
+function buildRel(R,D,P,L){REL={};
+  if(L&&L.events)for(const e of L.events)(e.banks||[]).forEach(b=>addRel(e.issuer,b.bank,b.role,e.event,e.date,e.source,(e.size||"")+" · auto"));
   if(R&&R.companies)for(const[co,v]of Object.entries(R.companies))for(const e of v.events||[])for(const b of e.banks||[])addRel(co,b.bank,b.role,e.event,e.date,e.source,e.size);
   if(D)for(const d of D.deals){const co=d.issuer.replace(/\s*\(.*\)/,"");const ev=/IPO/i.test(d.type)?"IPO":/second/i.test(d.type)?"Secondary":"Equity offering";
     d.leads.forEach((b,i)=>addRel(co,b,i==0&&d.leads.length>1?"Lead-left bookrunner":"Joint bookrunner",ev,d.date,d.source,money(d.size_cad_m)));
@@ -232,7 +233,7 @@ function renderCoverage(R){
   const others={};cos.forEach(([c,r])=>Object.entries(r).forEach(([b,v])=>{if(!BIG6.includes(b))others[b]=(others[b]||0)+v.score}));
   const cols=BIG6.concat(Object.entries(others).sort((a,b)=>b[1]-a[1]).slice(0,4).map(x=>x[0]));
   const n=Object.values(R&&R.companies||{}).reduce((s,v)=>s+(v.events||[]).length,0);
-  $("#coverage").innerHTML=`<div class="hl"><span>Issuers<b>${cos.length}</b></span><span>EDGAR events<b>${n}</b></span><span>Graph built<b>${esc((R&&R.updated)||"pending")}</b></span><span>● strong ◐ some ○ light</span></div>
+  $("#coverage").innerHTML=`<div class="hl"><span>Issuers<b>${cos.length}</b></span><span>EDGAR events<b>${n}</b></span><span>Auto syndicates<b>${(window.__L&&window.__L.events.length)||0}</b></span><span>Graph built<b>${esc((R&&R.updated)||"pending")}</b></span><span>● strong ◐ some ○ light</span></div>
   <div class="tbl mx"><table><tr><th>Issuer</th>${cols.map(c=>`<th>${esc(c.replace("National Bank","NBF").replace("Scotiabank","Scotia").replace("Morgan Stanley","MS").replace("Goldman Sachs","GS").replace("J.P. Morgan","JPM").replace("Wells Fargo","WF"))}</th>`).join("")}</tr>
   ${cos.map(([c,r])=>`<tr><td>${esc(c)}</td>${cols.map(b=>{const v=r[b];return`<td class="${b===LENS?"h":""} ${v&&v.score>=6?"y":"am"}" title="${v?esc(v.items.map(i=>i.role+" · "+i.event+" · "+(i.date||"")).join("\n")):""}">${v?dot(v.score):""}</td>`}).join("")}</tr>`).join("")}</table></div>
   <div class="legend">Score per issuer–bank pair: role weight × <span>1.5 for equity</span> × recency. Hover a dot for the underlying roles. In Canada the big six sit on most large deals, so position matters more than presence: LL = lead-left (first-named bookrunner), JB = joint bookrunner, CM = co-manager. Sources: SEC EDGAR, newswires, deal tape.</div>`;
@@ -285,8 +286,8 @@ function renderLive(A){
 }
 
 (async()=>{
-  const [D,P,A,R]=await Promise.all([j("data/deals.json"),j("data/prospects.json"),j("data/auto.json"),j("data/relationships.json")]);
-  P0=P;buildRel(R,D,P);
+  const [D,P,A,R,L]=await Promise.all([j("data/deals.json"),j("data/prospects.json"),j("data/auto.json"),j("data/relationships.json"),j("data/relationships_live.json")]);
+  P0=P;window.__L=L;buildRel(R,D,P,L);
   renderProspects();renderCoverage(R);if(D)renderDeals(D);renderLive(A);
   $("#lens").onchange=e=>{LENS=e.target.value;renderProspects();renderCoverage(R)};
   $("#upd").textContent="Data "+((A&&A.updated)||(D&&D.updated)||"");
