@@ -539,6 +539,107 @@
      "date": "2026-11-10",
      "text": "Q3 2026 results / MD&A: Leverage is above target, with a peak expected at year-end 2026, and no new equity plan is disclosed after the June 2026 bought deal. A supply event is possible but not confirmed.",
      "link": "https://www.keyera.com/news-and-stories/news-releases/keyera-announces-2026-third-quarter-results-and-2027-guidance/"
+    },
+    {
+     "date": "2026-11-10",
+     "text": "Q3 2026 results / MD&A: Leverage 3.6x is above target, with return expected in 2028; liquidity exceeds $2B and no ATM, DRIP or follow-on was disclosed. No clear equity gap seen in 12 months.",
+     "link": "https://www.keyera.com/news-and-stories/news-releases/keyera-announces-2026-third-quarter-results-and-2027-guidance/"
+    }
+   ],
+   "relationships": [],
+   "auto": true,
+   "verified": false,
+   "first_seen": "2026-12-13",
+   "last_seen": "2026-12-13",
+   "origin": "earnings"
+  },
+  {
+   "name": "TransAlta",
+   "tsx": "TA",
+   "sector": "Utilities / Power",
+   "owner": "",
+   "status": "Auto",
+   "trigger_type": "Leverage above target",
+   "trigger": "Leverage of 4.1x sits above the 3.0x target and a common equity offering already occurred in 2026, but no new ATM, DRIP, or capex funding gap is disclosed in these excerpts, so near-term equity need is unclear.",
+   "product": "Primary follow-on",
+   "size_cad_m": null,
+   "timing": "Next 12 months",
+   "angle": "Reaching 3.0x would need either sizable EBITDA growth or equity; the recent common offering makes another near-term follow-on less likely.",
+   "confidence": "low",
+   "sources": [
+    "https://www.sec.gov/Archives/edgar/data/1144800/000114480026000050/a20260930tac6k.htm"
+   ],
+   "evidence": [
+    {
+     "date": "2026-11-03",
+     "text": "Q3 2026 results / MD&A: Leverage of 4.1x sits above the 3.0x target and a common equity offering already occurred in 2026, but no new ATM, DRIP, or capex funding gap is disclosed in these excerpts, so near-term equity need is unclear.",
+     "link": "https://www.sec.gov/Archives/edgar/data/1144800/000114480026000050/a20260930tac6k.htm"
+    }
+   ],
+   "relationships": [],
+   "auto": true,
+   "verified": false,
+   "first_seen": "2026-12-13",
+   "last_seen": "2026-12-13",
+   "origin": "earnings"
+  },
+  {
+   "name": "Chartwell Retirement Residences",
+   "tsx": "CSH.UN",
+   "sector": "Real Estate / Seniors housing",
+   "owner": "",
+   "status": "Auto",
+   "trigger_type": "Acquisition funding",
+   "trigger": "Yes. The Dec 10, 2026 announcement of a $750M bought deal of trust units (up to 15% more) to fund the $2.55B Revera portfolio is a near-term equity supply event, though Q3 itself used no ATM.",
+   "product": "Primary follow-on",
+   "size_cad_m": [
+    750,
+    862.5
+   ],
+   "timing": "Bought deal announced Dec 10, 2026; closing expected around Dec 17, 2026",
+   "angle": "Equity-funded $2.55B Revera acquisition: $750M of units at $20.20 hits the market now, though the company says leverage stays below 7.5x.",
+   "confidence": "high",
+   "sources": [
+    "https://s202.q4cdn.com/903809940/files/doc_financials/2026/q3/Q3-2026-MD-A-Final.pdf"
+   ],
+   "evidence": [
+    {
+     "date": "2026-11-05",
+     "text": "Q3 2026 results / MD&A: Yes. The Dec 10, 2026 announcement of a $750M bought deal of trust units (up to 15% more) to fund the $2.55B Revera portfolio is a near-term equity supply event, though Q3 itself used no ATM.",
+     "link": "https://s202.q4cdn.com/903809940/files/doc_financials/2026/q3/Q3-2026-MD-A-Final.pdf"
+    }
+   ],
+   "relationships": [],
+   "auto": true,
+   "verified": false,
+   "first_seen": "2026-12-13",
+   "last_seen": "2026-12-13",
+   "origin": "earnings"
+  },
+  {
+   "name": "Elevate Service Group",
+   "tsx": "SERV",
+   "sector": "Industrials / Services",
+   "owner": "",
+   "status": "Auto",
+   "trigger_type": "Acquisition funding",
+   "trigger": "The Q3 release shows $13.4M liquidity and a new $25M acquisition facility, but no leverage ratio, target, or capex figures were found. A $15M bought deal reported in December, closing around Dec 15, 2026, is a near-term equity supply event.",
+   "product": "Equity (acquisition funding)",
+   "size_cad_m": [
+    15,
+    15
+   ],
+   "timing": "Closing on or about Dec 15, 2026",
+   "angle": "Second equity raise in about five months, with proceeds for acquisitions, integration and working capital; the recent $25M acquisition facility adds debt capacity.",
+   "confidence": "medium",
+   "sources": [
+    "https://finance.yahoo.com/markets/stocks/articles/elevate-group-reports-record-q3-232800614.html"
+   ],
+   "evidence": [
+    {
+     "date": "2026-11-30",
+     "text": "Q3 2026 results / MD&A: The Q3 release shows $13.4M liquidity and a new $25M acquisition facility, but no leverage ratio, target, or capex figures were found. A $15M bought deal reported in December, closing around Dec 15, 2026, is a near-term equity supply event.",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/elevate-group-reports-record-q3-232800614.html"
     }
    ],
    "relationships": [],

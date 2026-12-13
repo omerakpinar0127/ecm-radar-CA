@@ -47,28 +47,28 @@
    "period": "Q3 2026",
    "filed": "2026-11-10",
    "source": "https://www.keyera.com/news-and-stories/news-releases/keyera-announces-2026-third-quarter-results-and-2027-guidance/",
-   "net_debt_to_ebitda": "Approximately 3.6 times at September 30, 2026, per the company's net debt to adjusted EBITDA measure.",
-   "leverage_target": "Long-term target range of 2.5 to 3.0 times net debt to adjusted EBITDA.",
+   "net_debt_to_ebitda": "Approximately 3.6 times at September 30, 2026 (company's own definition; net debt $8,120,201K, adjusted EBITDA excludes Plains transaction costs)",
+   "leverage_target": "Long-term target range of 2.5 to 3.0 times",
    "vs_target": "above",
-   "capex_guidance": "2027 growth capital $630M-$670M, mainly KAPS Zone 4, KFS Frac III and ACE Rail Terminal; 2027 maintenance capital $250M-$280M.",
-   "capex_change": "2026 growth capital now expected toward the upper end of the prior $650M-$725M range; ACE spending shifted from 2028 into 2027.",
-   "liquidity": "Over $2 billion of available credit facility capacity at September 30, 2026, per DBRS; Keyera's own Q3 liquidity figure was not retrieved.",
+   "capex_guidance": "2027 growth capex $630M–$670M, mainly KAPS Zone 4, KFS Frac III and ACE Rail Terminal; 2027 maintenance capex $250M–$280M.",
+   "capex_change": "2026 growth capex now expected toward upper end of prior $650M–$725M range; 2026 maintenance raised to $260M–$280M from $240M–$260M.",
+   "liquidity": "Over $2 billion available under credit facilities as of September 30, 2026 (per DBRS); $480M drawn on credit facility at Q3 2026.",
    "maturities_24m": null,
    "funding_language": [
-    "\"additional debt or equity, as required\" (Q2 2026 report, on funding Plains purchase obligations)",
-    "\"Keyera has sufficient liquidity to address near-term maturities and funding requirements\" (DBRS, Q3 2026 basis)",
-    "\"be equity self-funded\" (May 2026 presentation, standalone 2026-2027 growth capital)"
+    "\"Keyera has sufficient liquidity to address near-term maturities and funding requirements\" (DBRS, Sept 30, 2026 liquidity)",
+    "May 2026 deck: 2026–27 standalone growth capex of $350–$450M a year to be \"equity self-funded\"; predates Plains close and 2027 guidance.",
+    "\"Keyera remains focused on deleveraging and returning to within its targeted range in 2028.\""
    ],
    "equity_tools": [
     "Hybrid"
    ],
-   "assessment": "Leverage is above target, with a peak expected at year-end 2026, and no new equity plan is disclosed after the June 2026 bought deal. A supply event is possible but not confirmed.",
+   "assessment": "Leverage 3.6x is above target, with return expected in 2028; liquidity exceeds $2B and no ATM, DRIP or follow-on was disclosed. No clear equity gap seen in 12 months.",
    "trigger": {
     "trigger_type": "Leverage above target",
     "product": "Primary follow-on",
     "size_cad_m": null,
-    "timing": "2027-2028 deleveraging window",
-    "angle": "Returning from 3.6x to the 2.5-3.0x range by 2028 alongside 2027 growth capex may require equity; no sized offering is disclosed.",
+    "timing": "2027–2028 if deleveraging lags plan",
+    "angle": "Leverage at 3.6x versus 2.5–3.0x target relies on cash flow and deleveraging; no equity issuance is disclosed as planned.",
     "confidence": "low"
    },
    "method": "web",
@@ -77,23 +77,21 @@
   "AltaGas": {
    "period": "Q3 2026",
    "filed": "2026-10-29",
-   "source": "https://www.newswire.ca/news-releases/altagas-reports-record-third-quarter-results-835658171.html",
-   "net_debt_to_ebitda": "4.3x trailing adjusted net debt to normalized EBITDA, including 50% debt treatment on hybrids and preferred shares (4.7x at Dec 31, 2025)",
-   "leverage_target": "4.5x to 5.0x adjusted net debt to normalized EBITDA (approximately 4.65x cited as the midpoint)",
+   "source": "https://www.altagas.ca/newsroom/news-releases/altagas-reports-record-third-quarter-results",
+   "net_debt_to_ebitda": "Adjusted net debt to normalized EBITDA of 4.3x at Sept 30, 2026 (4.7x at Dec 31, 2025). Adjusted net debt excludes finance leases and counts 50% of hybrids and preferred shares.",
+   "leverage_target": "4.5x to 5.0x target leverage range",
    "vs_target": "below",
-   "capex_guidance": "2026 capital program of approximately $1.8 billion excluding ARO, described as disciplined and self-funded; about 61% Utilities, 36% Midstream",
-   "capex_change": "Prior guidance was approximately $1.6 billion (Dec 2025); Q3 2026 materials describe the $1.8B as maintained, with no major capital changes",
+   "capex_guidance": "AltaGas is maintaining a disciplined, self-funded 2026 capital program of approximately $1.8 billion, excluding ARO.",
+   "capex_change": "Q3 maintains the $1.8B budget. The Q2 2026 MD&A says AltaGas increased its 2026 capital budget from $1.7 billion to $1.8 billion, reflecting higher capital for NEBC Liquids Expansion, Groundbirch and MVP Southgate.",
    "liquidity": null,
-   "maturities_24m": "Current portion of long-term debt of $377 million at Sept 30, 2026; no longer-dated maturity schedule found in the sources reviewed",
+   "maturities_24m": null,
    "funding_language": [
     "AltaGas is maintaining a disciplined, self-funded 2026 capital program of approximately $1.8 billion",
-    "Financing capex investments with a balance of new debt, utilization of hybrids and new common equity.",
-    "The Company will fund 2026 capital spending through a combination of internally generated cash flows and higher investment capacity"
+    "2026 committed capital program is expected to be funded through internally-generated cash flows",
+    "will fund 2026 capital requirements through a combination of internally generated cash flows and the higher investment capacity"
    ],
-   "equity_tools": [
-    "DRIP"
-   ],
-   "assessment": "Leverage is below the target range and the Q3 release calls the 2026 plan self-funded, so no near-term gap is shown. The August 2026 deck does reference future equity issuances and DRIP shares for 2026-2029, while an April 2026 deck said the DRIP was turned off; treat equity timing as unclear.",
+   "equity_tools": [],
+   "assessment": "Leverage is below the 4.5x-5.0x target and management describes the 2026 capex as self-funded, with no new equity program in the Q3 materials. The DRIP was turned off per a July 2026 investor deck, so no equity gap is evident in the next 12 months. Liquidity and maturity schedules were not verified from the Q3 MD&A.",
    "trigger": null,
    "method": "web",
    "read": "2026-12-13"
@@ -141,28 +139,1069 @@
    "net_debt_to_ebitda": null,
    "leverage_target": null,
    "vs_target": "unknown",
-   "capex_guidance": "Projected capital investments of $3,951 million for 2026 and $5,955 million for 2027; JRAP28 proposes about $27 billion for 2028-2032, not yet approved.",
-   "capex_change": null,
-   "liquidity": "Consolidated facilities of $3,900 million with nothing drawn at Sept 30, 2026 (MD&A summary); one investor summary cites $3,650 million undrawn.",
-   "maturities_24m": "Principal repayments table shows nil in the first column and 1,725 in the 1-3 year column; column labels inferred from a summary.",
+   "capex_guidance": "JRAP 2028 proposal: about $27B transmission and distribution capex for 2028-2032 (transmission $16.7B, distribution $10.9B), subject to OEB approval.",
+   "capex_change": "Q3 materials extend the capex forecast through 2032. The $27B figure differs from the roughly $37B headline filed earlier, which sources describe as broader in scope.",
+   "liquidity": "$3,650 million undrawn credit facilities as of September 30, 2026, per a third-party summary of the Q3 slides; commercial paper program also used.",
+   "maturities_24m": "Principal repayment schedule shows $1,725M in the 1-3 year bucket and nil in year one; maturities described as spread across 2032, 2034 and 2054.",
    "funding_language": [
-    "funds from operations, senior secured debt, hybrid debt and equity, with equity expected to be raised in the next rate period",
-    "equity issuance is not anticipated for this planned capital investment program",
-    "raised over $1.3 billion of long-term debt year-to-date in 2026"
+    "Debt Shelf Prospectus is expected to be filed in the fourth quarter of 2026.",
+    "Short-term liquidity is provided through FFO",
+    "meets its short-term liquidity requirements in part through the issuance of commercial paper"
    ],
    "equity_tools": [],
-   "assessment": "No equity gap or supply event is evident within 12 months; sources conflict on equity, with one saying equity is expected in the next rate period.",
+   "assessment": "No ATM, DRIP, hybrid or equity issuance is mentioned in the Q3 materials reviewed; the plan appears funded by debt, FFO and commercial paper. No near-term equity gap is evidenced, though the roughly $27B plan remains subject to OEB approval.",
+   "trigger": null,
+   "method": "web",
+   "read": "2026-12-13"
+  },
+  "TC Energy": {
+   "period": "Q3 2026",
+   "filed": "2026-11-05",
+   "source": "https://www.sec.gov/Archives/edgar/data/1232384/000123238426000060/0001232384-26-000060-index-headers.html",
+   "net_debt_to_ebitda": "Q3 2026 ratio not in excerpt. FY2025 Adjusted Debt/Adjusted Comparable EBITDA reconciles to 55,430/11,517 (about 4.8x, value truncated).",
+   "leverage_target": "Debt-to-EBITDA below our 4.… target (value truncated in excerpt)",
+   "vs_target": "unknown",
+   "capex_guidance": "2026 capex expected at lower end of $6.… billion range; 2027 capex expected $6.… billion (values truncated).",
+   "capex_change": "Not stated as a change vs prior guidance in excerpt; 2026 comparable EBITDA outlook raised to $11.… billion.",
+   "liquidity": null,
+   "maturities_24m": null,
+   "funding_language": [
+    "while maintaining debt-to-EBITDA below our 4.… times",
+    "our proportionate share of equity contributions is approximately US$0.1 billion",
+    "our proportionate share of committed equity is up to approximately $250 million"
+   ],
+   "equity_tools": [],
+   "assessment": "No ATM, DRIP, or new equity issuance is disclosed in the excerpt. Company says leverage is maintained below target and EBITDA outlook was raised. Project equity commitments are modest, so no concrete equity gap is evident.",
+   "trigger": null,
+   "method": "edgar",
+   "read": "2026-12-13"
+  },
+  "Pembina Pipeline": {
+   "period": "Q3 2026",
+   "filed": "2026-11-05",
+   "source": "https://www.sec.gov/Archives/edgar/data/1546066/000154606626000082/0001546066-26-000082-index-headers.html",
+   "net_debt_to_ebitda": null,
+   "leverage_target": null,
+   "vs_target": "unknown",
+   "capex_guidance": null,
+   "capex_change": null,
+   "liquidity": "Cash and unutilized debt facilities of $2,037 million at September 30, 2026 (December 31, 2025: $2,294 million).",
+   "maturities_24m": null,
+   "funding_language": [
+    "Pembina currently anticipates that its cash flow from operating activities... will be more than sufficient to meet its operating obligations, to fund its dividends and to fund its capital expenditures in the short and long term.",
+    "Pembina expects to source funds required for debt maturities from cash, its credit facilities, and by accessing the capital markets, as required.",
+    "To maintain or modify Pembina's capital structure in the future, Pembina may... issue additional equity or hybrid securities"
+   ],
+   "equity_tools": [
+    "Hybrid"
+   ],
+   "assessment": "No concrete equity funding gap is shown in the excerpt; management says operating cash flow is sufficient for dividends and capex. Leverage target and capex guidance are absent, so the picture is incomplete.",
+   "trigger": null,
+   "method": "edgar",
+   "read": "2026-12-13"
+  },
+  "South Bow": {
+   "period": "Q3 2026",
+   "filed": "2026-11-04",
+   "source": "https://www.sec.gov/Archives/edgar/data/2019061/000201906126000037/0002019061-26-000037-index-headers.html",
+   "net_debt_to_ebitda": "4.3 times at September 30, 2026 (company definition; includes 50% equity treatment of Junior Notes; excerpt truncated)",
+   "leverage_target": null,
+   "vs_target": "unknown",
+   "capex_guidance": "2026: growth 80 +/-10, maintenance 25 +/-10 (CAD millions, unchanged). 2027: growth 65, maintenance 40 +/-10.",
+   "capex_change": "2026 capex guidance unchanged from August 2026; 2026 distributable cash flow guidance raised to 690 +/-2% from 665 +/-2%.",
+   "liquidity": null,
+   "maturities_24m": "The Company's nearest-term debt maturity is in September 2027. Senior unsecured notes - current of $590 million at September 30, 2026.",
+   "funding_language": [
+    "South Bow expects its net debt-to-normalized EBITDA ratio to decline modestly through 2027, reflecting continued progress on the Company's deleveraging priority.",
+    "The Company will evaluate accelerating certain pre-FID development spending as greater regulatory certainty and permit durability are achieved.",
+    "South Bow manages liquidity risk by maintaining bank credit facilities, continuously managing forecasted and actual cash flows"
+   ],
+   "equity_tools": [],
+   "assessment": "No concrete equity funding gap or supply event is evident in the next 12 months. Leverage is declining, 2026 capex is unchanged, and no ATM, DRIP, or equity plans are mentioned.",
+   "trigger": null,
+   "method": "edgar",
+   "read": "2026-12-13"
+  },
+  "Cenovus Energy": {
+   "period": "Q3 2026",
+   "filed": "2026-11-04",
+   "source": "https://www.sec.gov/Archives/edgar/data/1475260/000147526026000041/cve-20260930.htm",
+   "net_debt_to_ebitda": "Company reports Net Debt to Adjusted Funds Flow (times) as '0. …' (truncated in excerpt). Net Debt $2,999M; Adjusted Funds Flow $16,098M (nine months).",
+   "leverage_target": "Net Debt to Adjusted Funds Flow of approximately 1.0 times over the long term; Net Debt at or below $4.… (value truncated in excerpt).",
+   "vs_target": "within",
+   "capex_guidance": null,
+   "capex_change": null,
+   "liquidity": "Committed credit facility (amount truncated in excerpt, '$3.…') with nothing drawn at September 30, 2026; cash and cash equivalents $5,548M.",
+   "maturities_24m": null,
+   "funding_language": [
+    "The cash portion of the consideration will be funded with cash on hand and certain short-term borrowings.",
+    "To ensure financial resilience, Cenovus may, among other actions, adjust capital and operating spending, steward working capital, draw down on its credit facilities or repay existing debt",
+    "purchase the Company's common shares for cancellation, issue new debt, or issue new shares."
+   ],
+   "equity_tools": [],
+   "assessment": "Net Debt of $2,999M is well below the target and about 0.2x Adjusted Funds Flow, with no equity program disclosed. No equity funding gap or supply event is evident in the next 12 months.",
+   "trigger": null,
+   "method": "edgar",
+   "read": "2026-12-13"
+  },
+  "Tourmaline Oil": {
+   "period": "Q3 2026",
+   "filed": "2026-11-04",
+   "source": "https://www.newswire.ca/news-releases/tourmaline-announces-third-quarter-results-with-strong-earnings-and-ep-performance-and-a-gt-70-increase-to-the-previous-2027-free-cash-flow-estimate-now-1-8-billion-813367646.html",
+   "net_debt_to_ebitda": "Company reports about 0.3x net debt to 2027 forecast cash flow (its own cash-flow measure, not EBITDA); net debt C$1.54B at Sept 30, 2026.",
+   "leverage_target": "Long-term net debt target of C$1.75 billion",
+   "vs_target": "below",
+   "capex_guidance": "Planning C$2.6B of 2027 E&P capital spending; 2026 E&P capital budget remains C$2.55B after the March 2026 C$350M reduction.",
+   "capex_change": "2027 figure is new in this release; 2026 budget unchanged since the March 4, 2026 reduction. No earlier 2027 figure found in sources reviewed.",
+   "liquidity": null,
+   "maturities_24m": null,
+   "funding_language": [
+    "Emerald intends to pursue private equity financing",
+    "which will partially fund Emerald's purchase of Tourmaline's water recycling facilities",
+    "continued share repurchases"
+   ],
+   "equity_tools": [],
+   "assessment": "No equity gap evident: stated 2027 FCF of C$1.8B follows the C$2.6B capital plan, and leverage is below target. Emerald's planned private equity raise is subsidiary-level, not a Tourmaline equity supply event.",
+   "trigger": null,
+   "method": "web",
+   "read": "2026-12-13"
+  },
+  "Topaz Energy": {
+   "period": "Q3 2026",
+   "filed": "2026-11-02",
+   "source": "https://www.newswire.ca/news-releases/topaz-announces-third-quarter-2026-financial-results-including-9-royalty-production-growth-855443710.html",
+   "net_debt_to_ebitda": "1.1x net debt to Q3 2026 annualized EBITDA (company's own net debt definition: total debt less adjusted working capital)",
+   "leverage_target": "Targets M&A that keeps leverage below 2.0x debt to EBITDA, per Q4 2025 presentation coverage",
+   "vs_target": "below",
+   "capex_guidance": "Estimated 2026e capital expenditures (excluding acquisitions) of $4.0 to $5.0 million; no significant capex commitments as royalty company",
+   "capex_change": "No change in the $4.0 to $5.0 million range versus the July 27, 2026 presentation",
+   "liquidity": "As at November 2, 2026, approximately $0.5 billion of available credit capacity",
+   "maturities_24m": null,
+   "funding_language": [
+    "provides financial flexibility for strategic growth opportunities",
+    "the Company may from time-to-time issue equity, utilize available credit facilities",
+    "does not have any significant capital expenditure commitments, which enhances its financial flexibility"
+   ],
+   "equity_tools": [],
+   "assessment": "No equity gap or supply event visible in the next 12 months: leverage is 1.1x, guidance capex is minimal, and exit net debt guidance was lowered to $425-430M. Syndicated facility matures April 30, 2030.",
+   "trigger": null,
+   "method": "web",
+   "read": "2026-12-13"
+  },
+  "Emera": {
+   "period": "Q3 2026",
+   "filed": "2026-11-06",
+   "source": "https://www.sec.gov/Archives/edgar/data/0001127248/000119312526454958/d168416dex991.htm",
+   "net_debt_to_ebitda": null,
+   "leverage_target": null,
+   "vs_target": "unknown",
+   "capex_guidance": "Five-year $21.5 billion capital plan (2027-2031); approximately $4B capital plan in 2026 on track. Rate base growth 7.5%-8.5% through 2031.",
+   "capex_change": "Approximately $1.1 billion or 5% higher than the plan shared last year; prior plan was about $20 billion for 2026-2030.",
+   "liquidity": "As of June 30, 2026 (Q2 MD&A, Q3 figure not verified): about $1.0B CAD and $1.0B USD undrawn of $3.3B CAD and $2.1B USD committed credit facilities.",
+   "maturities_24m": null,
+   "funding_language": [
+    "Equity will continue to play a small role in our funding plan.",
+    "DRIP and ATM programs to fund 10% to 15% of capital requirements.",
+    "We are no longer forecasting proceeds from asset sales in this plan."
+   ],
+   "equity_tools": [
+    "ATM",
+    "DRIP",
+    "Hybrid"
+   ],
+   "assessment": "Equity need is an ongoing, explicitly planned DRIP/ATM program (about $600M/year, weighted to 2027-2029), not a discrete gap; management says 2026 financing is largely done and liquidity is sufficient. No deal is announced in the sources reviewed.",
+   "trigger": null,
+   "method": "web",
+   "read": "2026-12-13"
+  },
+  "Capital Power": {
+   "period": "Q3 2026",
+   "filed": "2026-11-02",
+   "source": "https://www.capitalpower.com/media/media_releases/capital-power-reports-third-quarter-2026-results/",
+   "net_debt_to_ebitda": null,
+   "leverage_target": null,
+   "vs_target": "unknown",
+   "capex_guidance": "Sustaining capital expenditures 2026 target revised to $350 million to $370 million; $270 million spent through September 30, 2026.",
+   "capex_change": "Revised target: $350 million to $370 million. Original target: $290 million to $330 million.",
+   "liquidity": null,
+   "maturities_24m": null,
+   "funding_language": [
+    "will be fully financed with equity with no incremental leverage"
+   ],
+   "equity_tools": [
+    "DRIP"
+   ],
+   "assessment": "No ATM or public equity raise is documented in the sources reviewed. The Dec 2026 take-private by Apollo and CPP is reported as all-equity, closing 2H 2027. Q3 MD&A financing sections were not verified.",
+   "trigger": null,
+   "method": "web",
+   "read": "2026-12-13"
+  },
+  "Northland Power": {
+   "period": "Q3 2026",
+   "filed": "2026-11-12",
+   "source": "https://northlandpower.com/northland-power-reports-third-quarter-2026-results-value-accretive-growth-updates-and-reaffirms-2026-guidance/",
+   "net_debt_to_ebitda": null,
+   "leverage_target": null,
+   "vs_target": "unknown",
+   "capex_guidance": "Approximately CAD 6 billion of gross investment through 2030 (earnings call), with about 75% expected from project debt and the rest from Northland and partners.",
+   "capex_change": null,
+   "liquidity": "Approximately CAD 800 million of available liquidity, including CAD 80 million cash and more than CAD 700 million of corporate revolving facility capacity.",
+   "maturities_24m": null,
+   "funding_language": [
+    "Fund growth plan without new equity",
+    "Approximately 75% is expected to come from project debt with Northlands Capital and our partners funding the remainder.",
+    "targeting approximately CAD 300 million of net proceeds towards the front end of this plan"
+   ],
+   "equity_tools": [],
+   "assessment": "No explicit equity gap or equity supply event is disclosed for the next 12 months; management says the plan is funded without new equity, though the CFO noted quick-payback projects may warrant higher equity.",
+   "trigger": null,
+   "method": "web",
+   "read": "2026-12-13"
+  },
+  "TransAlta": {
+   "period": "Q3 2026",
+   "filed": "2026-11-03",
+   "source": "https://www.sec.gov/Archives/edgar/data/1144800/000114480026000050/a20260930tac6k.htm",
+   "net_debt_to_ebitda": "4.1 times per reconciliation (Adjusted Net Debt $4,121M / Adjusted EBITDA $1,006M); company ratio truncated in excerpt",
+   "leverage_target": "Long-term target stated as '3. …' (truncated in excerpt)",
+   "vs_target": "above",
+   "capex_guidance": null,
+   "capex_change": null,
+   "liquidity": "Available liquidity $1,867M as at Sept. 30, 2026; MD&A text cites about $1.9 billion",
+   "maturities_24m": null,
+   "funding_language": [
+    "The Company expects cash flow from operating activities to be sufficient to meet its obligations, support sustaining capital expenditures and fund dividends",
+    "Credit facilities are the primary source of short-term liquidity after internally generated cash flow.",
+    "primarily due to a public offering of common shares in the current period"
+   ],
+   "equity_tools": [],
+   "assessment": "Leverage of 4.1x sits above the 3.0x target and a common equity offering already occurred in 2026, but no new ATM, DRIP, or capex funding gap is disclosed in these excerpts, so near-term equity need is unclear.",
+   "trigger": {
+    "trigger_type": "Leverage above target",
+    "product": "Primary follow-on",
+    "size_cad_m": null,
+    "timing": "Next 12 months",
+    "angle": "Reaching 3.0x would need either sizable EBITDA growth or equity; the recent common offering makes another near-term follow-on less likely.",
+    "confidence": "low"
+   },
+   "method": "edgar",
+   "read": "2026-12-13"
+  },
+  "Brookfield Renewable": {
+   "period": "Q3 2026",
+   "filed": "2026-11-04",
+   "source": "https://www.sec.gov/Archives/edgar/data/1533232/000153323226000030/bepq32026-ex991.htm",
+   "net_debt_to_ebitda": null,
+   "leverage_target": null,
+   "vs_target": "unknown",
+   "capex_guidance": "expect to deliver ~10,000 MW of new projects per year in 2027 and ~11,000 MW starting in 2028",
+   "capex_change": null,
+   "liquidity": "Available liquidity $5,137 million as at September 30, 2026 (December 31, 2025: $4,625 million)",
+   "maturities_24m": "Corporate borrowings ... with no material maturities over the next five years",
+   "funding_language": [
+    "Our business is funded by internally generated cash flows, asset recycling and upfinancing which support organic development and acquisition activities",
+    "established an at-the-market (\"ATM\") equity program ... may ... offer and sell up to $400 million of BEPC exchangeable shares directly from treasury",
+    "has access to financing under Brookfield sponsored credit facilities"
+   ],
+   "equity_tools": [
+    "ATM"
+   ],
+   "assessment": "No leverage target or capex dollars disclosed; corporate debt-to-cap up to 17% from 14%. $5.1B liquidity and $400M ATM suggest no concrete gap.",
+   "trigger": null,
+   "method": "edgar",
+   "read": "2026-12-13"
+  },
+  "Brookfield Infrastructure": {
+   "period": "H1 2025",
+   "filed": "2026-11-24",
+   "source": "https://www.sec.gov/Archives/edgar/data/2155396/000110465926131578/tm2629882d1_ex99-1.htm",
+   "net_debt_to_ebitda": null,
+   "leverage_target": null,
+   "vs_target": "unknown",
+   "capex_guidance": null,
+   "capex_change": null,
+   "liquidity": "$500 million credit facility; no borrowings as of June 30, 2025 and December 31, 2024",
+   "maturities_24m": null,
+   "funding_language": [
+    "The Company issues commercial paper to fund working capital requirements as well as to temporarily fund capital expenditures.",
+    "its liquidity and capital resources will be sufficient to meet its current working capital, capital expenditure, and other anticipated cash requirements.",
+    "The Company maintains a revolving credit facility with a group of banks, which serves as back-up liquidity for the Company's commercial paper program."
+   ],
+   "equity_tools": [],
+   "assessment": "Excerpts are Colonial Enterprises, Inc. statements, not Brookfield Infrastructure, and lack leverage or capex guidance. Undrawn facility and stated sufficiency suggest no near-term equity gap or supply event.",
+   "trigger": null,
+   "method": "edgar",
+   "read": "2026-12-13"
+  },
+  "Barrick Mining": {
+   "period": "FY 2025",
+   "filed": "2026-12-11",
+   "source": "https://www.sec.gov/Archives/edgar/data/756894/000119312526494641/d166294dex991.htm",
+   "net_debt_to_ebitda": null,
+   "leverage_target": null,
+   "vs_target": "unknown",
+   "capex_guidance": "2025 attributable capital expenditures of $896 million; no forward capex guidance in excerpts.",
+   "capex_change": null,
+   "liquidity": null,
+   "maturities_24m": null,
+   "funding_language": [
+    "In connection with the Separation, we expect to enter into a new revolving credit facility concurrently with the completion of this offering.",
+    "After giving effect to the Transactions, we expect to have a strong balance sheet of approximately zero net debt.",
+    "providing each company with its own equity to facilitate acquisitions and to better incentivize management."
+   ],
+   "equity_tools": [],
+   "assessment": "No explicit equity funding gap in the next 12 months is shown; leverage is described as near zero net debt post-separation. The spin-off offering itself is a supply event, but excerpts give no shortfall or ATM/DRIP plans.",
+   "trigger": null,
+   "method": "edgar",
+   "read": "2026-12-13"
+  },
+  "Agnico Eagle": {
+   "period": "Q3 2026",
+   "filed": "2026-11-02",
+   "source": "https://www.sec.gov/Archives/edgar/data/2809/000110465926121185/tm2628539d1_ex99-1.htm",
+   "net_debt_to_ebitda": null,
+   "leverage_target": null,
+   "vs_target": "unknown",
+   "capex_guidance": "Total capital expenditures expected for 2026 (excluding capitalized exploration) remain between $2.",
+   "capex_change": "Described as 'remain between $2.' (unchanged wording; prior figures not shown in excerpts).",
+   "liquidity": "No amounts outstanding under the revolver at September 30, 2026; available liquidity approximately $2 billion, excluding the uncommitted $1 billion accordion.",
+   "maturities_24m": "Not disclosed in excerpts. Revolver maturity extended to October 28, 2031.",
+   "funding_language": [
+    "Strong Cash Flow Generation and Enhanced Liquidity Support a Balanced Capital Allocation Strategy",
+    "increasing the facility to $3 billion and with a maturity date of October 28, 2031",
+    "The Company will continue to monitor market conditions and opportunistically add to its operating currency hedges"
+   ],
+   "equity_tools": [
+    "DRIP"
+   ],
+   "assessment": "No concrete equity funding gap is evident: Q3 free cash flow was $852M, no revolver borrowings, and liquidity was raised to $3B. Capex guidance was reaffirmed, so no supply event is indicated.",
+   "trigger": null,
+   "method": "edgar",
+   "read": "2026-12-13"
+  },
+  "Kinross Gold": {
+   "period": "Q3 2026",
+   "filed": "2026-10-28",
+   "source": "https://www.sec.gov/Archives/edgar/data/701818/000110465926119698/tm2628014d1_6k.htm",
+   "net_debt_to_ebitda": null,
+   "leverage_target": null,
+   "vs_target": "unknown",
+   "capex_guidance": "Remains on track to meet annual attributable capital expenditures guidance of $1,500 million (+/- 5%) for 2026.",
+   "capex_change": null,
+   "liquidity": "Available under revolving credit facility $1,494.0 million and available under EDC credit facility $250.1 million, as at September 30, 2026.",
+   "maturities_24m": null,
+   "funding_language": [
+    "expected operating cash flows based on current assumptions will be sufficient to fund operations, our forecasted capital expenditures",
+    "cash flow from its existing operations, available credit through existing debt facilities and access to debt and capital markets is adequate"
+   ],
+   "equity_tools": [],
+   "assessment": "No equity funding gap evident in the next 12 months; management says operating cash flow and existing credit cover forecast capex and interest. No equity programs are mentioned. Maturity detail is not in the excerpts.",
+   "trigger": null,
+   "method": "edgar",
+   "read": "2026-12-13"
+  },
+  "Teck Resources": {
+   "period": "Q3 2026",
+   "filed": "2026-10-30",
+   "source": "https://www.sec.gov/Archives/edgar/data/886986/000095014226002897/eh260849343_ex9901.htm",
+   "net_debt_to_ebitda": "(0.2) per company table at Sept 30, 2026 (net cash of $1,899M; company's own definition)",
+   "leverage_target": null,
+   "vs_target": "unknown",
+   "capex_guidance": "2026 total capex before partner contributions $2,780–3,400M; net of partner contributions $2,480–3,050M (sustaining $1,300–1,500M; growth $1,470–1,880M).",
+   "capex_change": "Sustaining copper capex expected in the top half of the prior $1,150–1,300M range, as Rock Bench 6 at the QB TMF was not in prior guidance.",
+   "liquidity": "Liquidity as at September 30, 2026 was $10.… (truncated in excerpt); cash and cash equivalents $6,685M.",
+   "maturities_24m": null,
+   "funding_language": [
+    "Our strong balance sheet provides resilience to market uncertainty.",
+    "Partner contributions to capital expenditures (250) ... (300) – (350)",
+    "establishes the commercial framework for an equity-like investment by CGF of up to $400 million directly into the facility"
+   ],
+   "equity_tools": [],
+   "assessment": "No concrete equity funding gap is shown in the next 12 months: net cash of $1,899M, liquidity near $10B, and partner contributions cover part of capex. The Rock Bench 6 sustaining increase is not tied to any stated shortfall. Weather disruptions were noted but not quantified as a supply event.",
+   "trigger": null,
+   "method": "edgar",
+   "read": "2026-12-13"
+  },
+  "Hudbay Minerals": {
+   "period": "Q3 2026",
+   "filed": "2026-11-13",
+   "source": "https://www.sec.gov/Archives/edgar/data/1322422/000106299326005991/exhibit99-1.htm",
+   "net_debt_to_ebitda": "Net debt negative at Sep 30, 2026; ratio reported as '0. …' (truncated in excerpt)",
+   "leverage_target": null,
+   "vs_target": "unknown",
+   "capex_guidance": "FY2026 consolidated sustaining capex expected $35 million lower than guidance levels. Copper World initial growth capex '…84 billion net of precious metals stream deposit' (truncated).",
+   "capex_change": "Full year 2026 consolidated sustaining capital expenditures expected to be $35 million lower than guidance levels",
+   "liquidity": "Total liquidity was $964.3 million at end of Q3 2026, before the $250 million facility increase in November 2026",
+   "maturities_24m": "Revolver maturity extended from November 2028 to November 2030; MD&A cites 'maturity of Hudbay's 2029 senior unsecured notes'",
+   "funding_language": [
+    "Hudbay expects that its current liquidity, together with cash flows from operations, will be sufficient to meet the Company's liquidity needs for the next 12 months.",
+    "Hudbay has put in place prudent funding and a low leverage financing plan.",
+    "approximately $650 million in anticipated project-level debt financing, representing less than 30% leverage."
+   ],
+   "equity_tools": [],
+   "assessment": "No concrete equity funding gap or supply event is evident in the next 12 months: net cash, about $964M liquidity, and Copper World funding from JV equity, stream deposit and project debt. Pro-rata equity contributions are deferred to 2028.",
+   "trigger": null,
+   "method": "edgar",
+   "read": "2026-12-13"
+  },
+  "NexGen Energy": {
+   "period": "Q3 2026",
+   "filed": "2026-11-10",
+   "source": "https://www.sec.gov/Archives/edgar/data/1698535/000106299326005850/exhibit99-2.htm",
+   "net_debt_to_ebitda": null,
+   "leverage_target": null,
+   "vs_target": "unknown",
+   "capex_guidance": null,
+   "capex_change": null,
+   "liquidity": "Cash C$567,172K and short-term investments C$254,398K at Sept 30, 2026; company states it has sufficient cash for ongoing construction.",
+   "maturities_24m": "No maturity within about 24 months stated in excerpt; 2024 Debentures mature May 29, 2029; aggregate US$320 million Debentures due at maturity.",
+   "funding_language": [
+    "will continue to require additional financing to fund construction of the Rook I Project to completion",
+    "is dependent on third-party financing, whether through debt, equity, or other means",
+    "The Company currently has sufficient cash to fund ongoing construction activities"
+   ],
+   "equity_tools": [
+    "Hybrid"
+   ],
+   "assessment": "Cash and investments are stated as sufficient for ongoing construction, but completion financing is still needed. Amount and timing of any raise are not quantified in the excerpt.",
+   "trigger": null,
+   "method": "edgar",
+   "read": "2026-12-13"
+  },
+  "Denison Mines": {
+   "period": "Q3 2026",
+   "filed": "2026-11-05",
+   "source": "https://www.sec.gov/Archives/edgar/data/1063259/000106325926000032/0001063259-26-000032-index-headers.html",
+   "net_debt_to_ebitda": null,
+   "leverage_target": null,
+   "vs_target": "unknown",
+   "capex_guidance": "Updated Capex (January 2026) for Phoenix totals ($700,000) thousand, with YTD actual of $161,143 thousand and life-to-date actual of $213,274 thousand.",
+   "capex_change": "Updated Capex is compared with the 2023 Phoenix FS (2022 dollars). The exact change figure is not legible in the excerpt.",
+   "liquidity": "Cash and cash equivalents were $362,749,000 at September 30, 2026. Credit Facility letters of credit up to $28,478,000, partially utilized.",
+   "maturities_24m": "Revolving Credit Facility matures January 31, 2027, after a January 2026 extension. Convertible Notes mature September 15, 2031.",
+   "funding_language": [
+    "The proceeds from the sale of the Company's physical uranium holdings and inventory are an important part of the Company's project financing plans for Phoenix.",
+    "All uranium sales in 2026 will be fulfilled from the Company's investments in physical uranium"
+   ],
+   "equity_tools": [],
+   "assessment": "Cash of $362.7M against $700M updated Phoenix capex, with financing plans relying on uranium sales. The revolver matures January 2027. No equity program is disclosed, so a gap is possible but not quantified.",
+   "trigger": null,
+   "method": "edgar",
+   "read": "2026-12-13"
+  },
+  "Equinox Gold": {
+   "period": "Q3 2026",
+   "filed": "2026-11-10",
+   "source": "https://www.sec.gov/Archives/edgar/data/1756607/000117184326007282/exh_991.htm",
+   "net_debt_to_ebitda": null,
+   "leverage_target": null,
+   "vs_target": "unknown",
+   "capex_guidance": null,
+   "capex_change": null,
+   "liquidity": "Available liquidity of $1.… billion, including $1.… million undrawn revolver; cash $527.… million at Sept 30, 2026 (excerpt truncated)",
+   "maturities_24m": null,
+   "funding_language": [
+    "Our operating priority ... is to translate progress at Valentine and Greenstone combined with Musselwhite into consistent production and stronger cash generation.",
+    "the 2023 convertible notes ... were redeemed subsequent to the quarter and converted to equity.",
+    "Available liquidity of $1.… billion, including $1.… million of undrawn amount under the revolving credit facility"
+   ],
+   "equity_tools": [],
+   "assessment": "No explicit equity raise, ATM, or DRIP is mentioned; record adjusted EBITDA and sizeable liquidity suggest no near-term equity gap. Excerpt is garbled, so guidance and maturities cannot be verified.",
+   "trigger": null,
+   "method": "edgar",
+   "read": "2026-12-13"
+  },
+  "Wheaton Precious Metals": {
+   "period": "Q3 2026 (inferred from filing date)",
+   "filed": "2026-11-06",
+   "source": "https://www.sec.gov/Archives/edgar/data/1323404/000127956926001052/ex991.htm",
+   "net_debt_to_ebitda": null,
+   "leverage_target": null,
+   "vs_target": "unknown",
+   "capex_guidance": null,
+   "capex_change": null,
+   "liquidity": null,
+   "maturities_24m": null,
+   "funding_language": [
+    "the Company has elected to issue common shares under the DRIP through treasury at the Average Market Price, as defined in the DRIP, without a discount",
+    "The Company may, from time to time, in its discretion, apply, change or eliminate any discount applicable to Treasury Acquisitions"
+   ],
+   "equity_tools": [
+    "DRIP"
+   ],
+   "assessment": "Excerpt shows only DRIP treasury issuance without discount for the quarterly dividend, a modest ongoing supply source. No leverage or capex data provided; funding gap cannot be confirmed.",
+   "trigger": null,
+   "method": "edgar",
+   "read": "2026-12-13"
+  },
+  "Generation Mining": {
+   "period": "Q3 2026",
+   "filed": "2026-11-12",
+   "source": "https://genmining.com/site/assets/files/4720/genm_mda_2026-09-30.pdf",
+   "net_debt_to_ebitda": null,
+   "leverage_target": null,
+   "vs_target": "unknown",
+   "capex_guidance": "Initial Capital: C$992 million (2025 FS basis); Sustaining Capital shown as 565 in the Q3 2026 MD&A table.",
+   "capex_change": null,
+   "liquidity": "Q3 2026 MD&A: 'The Company does not have any debt or credit facilities with financial institutions.' No liquidity amount found.",
+   "maturities_24m": null,
+   "funding_language": [
+    "The Company intends to use the net proceeds from the Bought Deal Financing",
+    "we have completed a fully financed construction package for the Marathon Project",
+    "The Company relies on equity, metal streams, and potentially debt or other structured financings to fund"
+   ],
+   "equity_tools": [],
+   "assessment": "Marathon financing is described as fully arranged, and the debt package closed Dec 1, 2026. No concrete 12-month equity gap is documented in these sources, so no trigger is set.",
+   "trigger": null,
+   "method": "web",
+   "read": "2026-12-13"
+  },
+  "Cadillac Mines": {
+   "period": "Q3 2026",
+   "filed": "2026-11-12",
+   "source": "https://www.globenewswire.com/news-release/2026/11/12/3401553/0/en/cadillac-mines-announces-filing-of-third-quarter-financial-results-with-cash-and-equivalents-of-280-million-at-the-quarter-end.html",
+   "net_debt_to_ebitda": null,
+   "leverage_target": null,
+   "vs_target": "unknown",
+   "capex_guidance": "\"we'll spend about CAD 250 million in 2027 and 2028 advancing the project\" (conference transcript, not the Q3 MD&A)",
+   "capex_change": null,
+   "liquidity": "\"cash and equivalents of $280.0 million and no debt\"",
+   "maturities_24m": null,
+   "funding_language": [
+    "\"sufficient working capital to execute on our plans through 2027 and beyond\"",
+    "\"Cadillac Mines finished the third quarter with cash and equivalents of $280.0 million and no debt.\""
+   ],
+   "equity_tools": [],
+   "assessment": "No debt and $280.0M cash; management says funds cover plans through 2027 and beyond, so no near-term equity gap is evident. MD&A text not reviewed.",
+   "trigger": null,
+   "method": "web",
+   "read": "2026-12-13"
+  },
+  "GFL Environmental": {
+   "period": "Q3 2026",
+   "filed": "2026-10-30",
+   "source": "https://www.sec.gov/Archives/edgar/data/1780232/000110465926120719/tm2626649d1_6k.htm",
+   "net_debt_to_ebitda": null,
+   "leverage_target": "Revolving Credit Agreement maintenance covenant: Total Net Funded Debt to Adjusted EBITDA equal to or less than 5 (as truncated in excerpt).",
+   "vs_target": "unknown",
+   "capex_guidance": null,
+   "capex_change": null,
+   "liquidity": "Cash on hand $296.6M and amounts available under Revolving Credit Facility $820.1M as at September 30, 2026 (excerpt digits split by ellipses).",
+   "maturities_24m": "Revolving Credit Facility matures April 29, 2030; no debt maturing within 24 months identified in excerpt.",
+   "funding_language": [
+    "We intend to meet our currently anticipated capital requirements through cash flows from operations and borrowing capacity under our Revolving Credit Facility.",
+    "We expect that these sources will be sufficient to meet our current operating capital needs, pay our dividends and fund certain tuck-in acquisitions consistent with our strategy.",
+    "We have the option to repurchase the balance of the equity of GFL Environmental Services within five years of the closing date of the divestiture (the Call Option)."
+   ],
+   "equity_tools": [],
+   "assessment": "No equity funding gap or supply event is evident in the excerpt; management states cash flows and revolver capacity cover operating needs, dividends and tuck-in M&A. The Call Option is a possible future cash need with no stated timing.",
+   "trigger": null,
+   "method": "edgar",
+   "read": "2026-12-13"
+  },
+  "Bird Construction": {
+   "period": "Q3 2026",
+   "filed": "2026-11-11",
+   "source": "https://www.bird.ca/news/2026/11/11/bird-reports-record-2026-third-quarter-results-and-raises-2027-revenue-outlook-37-q3-revenue-growth-and-adjusted-ebitda-exceeding-100-million/",
+   "net_debt_to_ebitda": "0.76x adjusted net debt to TTM adjusted EBITDA; gross debt including ROU liabilities 1.38x",
+   "leverage_target": null,
+   "vs_target": "unknown",
+   "capex_guidance": null,
+   "capex_change": null,
+   "liquidity": "$267.8M cash and $476.5M available under the Syndicated Credit Facility at Sept 30, 2026 (press coverage; MD&A text not directly verified)",
+   "maturities_24m": "Syndicated Facility maturity extended to Sept 3, 2028 (per 2025 annual report); term loan amortizes 2.5% quarterly until then",
+   "funding_language": [
+    "Investment-grade credit profile of available liquidity and strong free cash flow support project execution, working capital and selective growth investments",
+    "Bird continues to evaluate acquisitions and has a pipeline of strategic companies at different stages of discussion"
+   ],
+   "equity_tools": [],
+   "assessment": "No concrete equity gap seen: 0.76x adjusted leverage and roughly $744M combined cash and undrawn revolver. No ATM, DRIP or equity plan found in coverage; MD&A text not directly reviewed.",
+   "trigger": null,
+   "method": "web",
+   "read": "2026-12-13"
+  },
+  "ATS Corporation": {
+   "period": "Q2 2027 (quarter ended 2026-09-27)",
+   "filed": "2026-11-04",
+   "source": "https://www.sec.gov/Archives/edgar/data/1394832/000139483226000028/ats-financialstatementsxfy.htm",
+   "net_debt_to_ebitda": "Net debt to pro forma adjusted EBITDA ratio at Sept 27, 2026 (digits truncated in excerpt; reconciliation shows '3. … 8x'); company says it may exceed target range at times",
+   "leverage_target": null,
+   "vs_target": "above",
+   "capex_guidance": "FY2027 tangible and intangible capex expected between $60 million and $80 million",
+   "capex_change": "Just below the Company's previously disclosed range",
+   "liquidity": "Cash and equivalents $231. … million (truncated); unutilized credit under facilities; additional $277. … 2 million available under letter of credit facilities",
+   "maturities_24m": "Scheduled principal: $177K due <1 year and $475K in 1-2 years; $495,398K due in 2-3 years; Credit Facility matures Dec 4, 2029",
+   "funding_language": [
+    "cash flows from operations, together with cash on hand and credit available... will be sufficient to fund its requirements",
+    "Acquisitions could result in additional debt or equity financing requirements for the Company.",
+    "restructuring and other related costs to be funded by proceeds of the sale of buildings"
+   ],
+   "equity_tools": [],
+   "assessment": "Leverage is at or above the target range while the company repurchased 2,244,461 shares under its NCIB. No ATM, DRIP or equity issuance is mentioned, so no near-term equity supply event is evident.",
+   "trigger": null,
+   "method": "edgar",
+   "read": "2026-12-13"
+  },
+  "Stantec": {
+   "period": "Q3 2026",
+   "filed": "2026-11-12",
+   "source": "https://www.sec.gov/Archives/edgar/data/1131383/000113138326000022/a6kq32026.htm",
+   "net_debt_to_ebitda": "Company reports 1.x at Sep 30, 2026 (excerpt truncated). Net debt 1,565.8 and TTM adjusted EBITDA 1,280.7 per excerpt, implying about 1.2x.",
+   "leverage_target": "Internal guideline of maintaining net debt to adjusted EBITDA (actual TTM) below 2. … 6 (excerpt truncated).",
+   "vs_target": "within",
+   "capex_guidance": null,
+   "capex_change": null,
+   "liquidity": "\"…3 million was available in our credit facilities for future activities\" (amount truncated in excerpt).",
+   "maturities_24m": null,
+   "funding_language": [
+    "\"internally generated cash flows, supplemented by borrowings, if necessary, will be sufficient to cover our normal operating and capital expenditures\"",
+    "\"under certain favorable market conditions, we do consider issuing common shares to facilitate acquisition growth or to reduce borrowings\"",
+    "\"we were in compliance with the covenants related to our credit facilities as at and throughout the period ended September 30, 2026\""
+   ],
+   "equity_tools": [],
+   "assessment": "No concrete equity funding gap in the next 12 months: leverage appears within the internal guideline, covenants are met, and no capex increase is tied to unfunded needs. Common share issuance is only a conditional consideration.",
+   "trigger": null,
+   "method": "edgar",
+   "read": "2026-12-13"
+  },
+  "RB Global": {
+   "period": "Q1 2025",
+   "filed": "2025-05-07",
+   "source": "https://www.sec.gov/Archives/edgar/data/1046102/000162828025023159/ex-101projectjewelxequityp.htm",
+   "net_debt_to_ebitda": null,
+   "leverage_target": null,
+   "vs_target": "unknown",
+   "capex_guidance": null,
+   "capex_change": null,
+   "liquidity": null,
+   "maturities_24m": null,
+   "funding_language": [
+    "such Closing Indebtedness shall be repaid in full and that all Encumbrances shall be released",
+    "Each of the Sellers and the Purchaser hereby waives any and all other remedies (other than claims or causes of action arising from Fraud)"
+   ],
+   "equity_tools": [],
+   "assessment": "The excerpt is an equity purchase agreement for an acquisition, with no leverage, capex, liquidity, or financing-plan data. No equity funding gap or supply event can be identified from it, so this is not evidence either way.",
+   "trigger": null,
+   "method": "edgar",
+   "read": "2026-12-13"
+  },
+  "Celestica": {
+   "period": "Q3 2026",
+   "filed": "2026-10-26",
+   "source": "https://www.sec.gov/Archives/edgar/data/1030894/000103089426000050/cls-20260930.htm",
+   "net_debt_to_ebitda": null,
+   "leverage_target": null,
+   "vs_target": "unknown",
+   "capex_guidance": "We expect a net use of cash in 2027 driven by higher working capital requirements and capital expenditures to support our business growth.",
+   "capex_change": null,
+   "liquidity": "Cash and cash equivalents $3,961.6 million at September 30, 2026; total borrowings under Credit Facility $735.5 million.",
+   "maturities_24m": null,
+   "funding_language": [
+    "We expect to use the net proceeds from this Public Offering for working capital and to support investments in capital expenditures",
+    "we continue to believe that our current and projected sources of liquidity will be sufficient to fund our anticipated liquidity needs for the next twelve months and beyond."
+   ],
+   "equity_tools": [],
+   "assessment": "Cash of about $3.96B exceeds $735M of borrowings, and management says liquidity is sufficient for 12 months and beyond. A 2026 public offering was already completed. No concrete unfunded gap is disclosed, though 2027 net cash use is expected.",
+   "trigger": null,
+   "method": "edgar",
+   "read": "2026-12-13"
+  },
+  "Lightspeed Commerce": {
+   "period": "Q2 FY2026 (six months ended Sept 30, 2026)",
+   "filed": "2026-11-05",
+   "source": "https://www.sec.gov/Archives/edgar/data/1823306/000182330626000052/ceo52-109f2certnovember520.htm",
+   "net_debt_to_ebitda": null,
+   "leverage_target": null,
+   "vs_target": "unknown",
+   "capex_guidance": "We plan to continue to invest in our platform to drive market adoption, particularly with retail customers in North America and hospitality customers in Europe.",
+   "capex_change": null,
+   "liquidity": null,
+   "maturities_24m": "Company debt maturities not in excerpts. Senior secured bridge note maturity extended to November 24, 2026 is a receivable from the Upserve purchaser, not company debt.",
+   "funding_language": [
+    "We believe that our current cash balance, cash flows from operations and credit available under our credit facility are adequate for the Company's future operating cash needs.",
+    "Given our existing cash and available financing, we believe there is sufficient liquidity to meet our current and short-term growth requirements.",
+    "our operating cash flows may fluctuate and our profitability may be impacted as we make these investments."
+   ],
+   "equity_tools": [],
+   "assessment": "No explicit equity raise, ATM, or DRIP plan appears in the excerpts, and management cites adequate cash and credit. Six-month operating cash use and a $100M financing outflow warrant monitoring, but no concrete gap is shown.",
+   "trigger": null,
+   "method": "edgar",
+   "read": "2026-12-13"
+  },
+  "Docebo": {
+   "period": "Q3 2026",
+   "filed": "2026-11-06",
+   "source": "https://www.sec.gov/Archives/edgar/data/1829959/000162828026071289/docebo-20260930.htm",
+   "net_debt_to_ebitda": null,
+   "leverage_target": null,
+   "vs_target": "unknown",
+   "capex_guidance": null,
+   "capex_change": null,
+   "liquidity": "Given our existing cash and cash equivalents, and the additional funds available through the First Amended Facility to manage short-term cash needs",
+   "maturities_24m": null,
+   "funding_language": [
+    "we believe there is sufficient liquidity to meet our current and short-term growth requirements in addition to our long-term strategic objectives",
+    "The Facility... was available for general corporate purposes, acquisitions, and investments, subject to certain limitations"
+   ],
+   "equity_tools": [],
+   "assessment": "No leverage target, capex guidance, or equity program appears in the excerpts. Borrowings are $88.2M against a $150M revolver, and management cites sufficient liquidity. No concrete 12-month equity gap is shown.",
+   "trigger": null,
+   "method": "edgar",
+   "read": "2026-12-13"
+  },
+  "Open Text": {
+   "period": "Q1 FY2027 (quarter ended 2026-09-30)",
+   "filed": "2026-11-05",
+   "source": "https://www.sec.gov/Archives/edgar/data/1002638/000100263826000098/otex-20260930.htm",
+   "net_debt_to_ebitda": null,
+   "leverage_target": "Maximum consolidated net leverage covenant of 4.x under the Revolver and Acquisition Term Loan; excerpt truncated, exact ratio not shown.",
+   "vs_target": "unknown",
+   "capex_guidance": null,
+   "capex_change": null,
+   "liquidity": "$750.0 million committed Revolver; total available liquidity not stated in excerpts.",
+   "maturities_24m": "Senior Secured Notes 2027 outstanding; amount and maturity date not in excerpts. Revolver extended to October 1, 2031.",
+   "funding_language": [
+    "On October 1, 2026, we amended the Revolver to, among other things, extend its maturity from December 19, 2028 to October 1, 2031",
+    "As of September 30, 2026, we are in compliance with the consolidated net leverage ratio."
+   ],
+   "equity_tools": [],
+   "assessment": "No concrete equity funding gap is shown in these excerpts. The company reports covenant compliance, a Revolver extension, and a share repurchase plan, with no ATM, DRIP, or equity issuance mentioned.",
+   "trigger": null,
+   "method": "edgar",
+   "read": "2026-12-13"
+  },
+  "Bausch Health": {
+   "period": "Q3 2026",
+   "filed": "2026-10-29",
+   "source": "https://www.sec.gov/Archives/edgar/data/885590/000088559026000123/bhc-20260930.htm",
+   "net_debt_to_ebitda": null,
+   "leverage_target": null,
+   "vs_target": "unknown",
+   "capex_guidance": null,
+   "capex_change": null,
+   "liquidity": "B+L 2030 Revolving Credit Facility: $100 million drawn, $34 million letters of credit, remaining availability of $666 million.",
+   "maturities_24m": "No maturities through about Oct 2028 appear in the excerpts. B+L September 2028 Term Loan B shows as repaid (—) at Sept 30, 2026.",
+   "funding_language": [
+    "The completion of the full B+L Separation, which may be accomplished by the monetization of all or a portion of the Company's ownership interest in Bausch + Lomb",
+    "may consider executing opportunistic financing transactions, including ... issuing equity or equity-linked securities",
+    "permits it, subject to certain conditions, to sell certain receivables to a third-party financial institution"
+   ],
+   "equity_tools": [],
+   "assessment": "Excerpts show no leverage ratio, leverage target, or capex guidance, so a gap cannot be confirmed. Possible B+L stake monetization is contingent on leverage targets, with no concrete plan or timing.",
+   "trigger": null,
+   "method": "edgar",
+   "read": "2026-12-13"
+  },
+  "Apotex Health": {
+   "period": "Q2 2027 (three months ended Sep 30, 2026)",
+   "filed": "2026-11-12",
+   "source": "https://investors.apotex.com/quarterly-results",
+   "net_debt_to_ebitda": "2.3x Net Debt Leverage Ratio: Net Debt of C$2,274.3M divided by trailing-twelve-month Adjusted EBITDA",
+   "leverage_target": "Comfortable leverage target of 2.5x, as stated by the CFO on the Q2 call (not found in the release)",
+   "vs_target": "below",
+   "capex_guidance": null,
+   "capex_change": null,
+   "liquidity": null,
+   "maturities_24m": null,
+   "funding_language": [
+    "The proceeds were used to refinance existing debt, further strengthening our capital structure, extending maturities and enhancing financial flexibility.",
+    "we funded both the Cumberland transaction and the contingent consideration payment in the quarter"
+   ],
+   "equity_tools": [],
+   "assessment": "No evident equity gap: 2.3x leverage is below the cited 2.5x comfort level, and October bonds refinanced debt. Capex and liquidity details were not retrieved.",
+   "trigger": null,
+   "method": "web",
+   "read": "2026-12-13"
+  },
+  "Canada Goose": {
+   "period": "Q2 FY2027 (quarter ended September 27, 2026)",
+   "filed": "2026-11-05",
+   "source": "https://www.sec.gov/Archives/edgar/data/1690511/000169051126000021/ceocertification-sox302q2f.htm",
+   "net_debt_to_ebitda": "2.6 times adjusted EBITDA as at September 27, 2026 (company's non-IFRS net debt leverage; excerpt truncated)",
+   "leverage_target": null,
+   "vs_target": "unknown",
+   "capex_guidance": null,
+   "capex_change": null,
+   "liquidity": null,
+   "maturities_24m": null,
+   "funding_language": [
+    "The primary source of liquidity is funds generated by operating activities",
+    "We finance these needs through a combination of cash on hand and borrowings on our revolving credit facility, the Mainland China credit facilities, and the Japan credit facility."
+   ],
+   "equity_tools": [],
+   "assessment": "No equity issuance plan or funding gap is stated. Net debt rose to $781m from $383m a year earlier and leverage is 2.6x, but funding relies on existing credit facilities. Cash flow from operations was negative in the period.",
+   "trigger": null,
+   "method": "edgar",
+   "read": "2026-12-13"
+  },
+  "Restaurant Brands International": {
+   "period": "Q3 2026",
+   "filed": "2026-10-29",
+   "source": "https://www.sec.gov/Archives/edgar/data/1618756/000161875626000056/qsr-20260930.htm",
+   "net_debt_to_ebitda": null,
+   "leverage_target": null,
+   "vs_target": "unknown",
+   "capex_guidance": null,
+   "capex_change": null,
+   "liquidity": "As of September 30, 2026, borrowing availability under our Revolving Credit Facility was $1,248 million.",
+   "maturities_24m": "Current maturities of debt were $56 million at September 30, 2026. Term Loan B matures September 21, 2030.",
+   "funding_language": [
+    "Funds available under the Revolving Credit Facility may be used to repay other debt, finance debt redemptions or equity repurchases"
+   ],
+   "equity_tools": [],
+   "assessment": "The excerpts show no concrete equity funding gap or supply event in the next 12 months, and no ATM, DRIP, or hybrid plans. Leverage and capex guidance are not in the excerpts, so the gap cannot be fully assessed.",
+   "trigger": null,
+   "method": "edgar",
+   "read": "2026-12-13"
+  },
+  "Groupe Dynamite": {
+   "period": "Q3 2026",
+   "filed": "2026-12-08",
+   "source": "https://www.newswire.ca/news-releases/groupe-dynamite-reports-strong-third-quarter-fiscal-2026-results-as-the-elevation-of-its-brands-and-real-estate-model-continue-to-fuel-growth-864106888.html",
+   "net_debt_to_ebitda": "0.77x net leverage ratio (net debt incl. lease liabilities less cash, over TTM adjusted EBITDA; total net debt $494.9M)",
+   "leverage_target": null,
+   "vs_target": "unknown",
+   "capex_guidance": "Capital expenditure guidance of $100 million to $110 million",
+   "capex_change": "Unchanged at $100 million to $110 million",
+   "liquidity": "$149.7 million in cash and $325 million of credit facilities, all of it undrawn and no funded debt",
+   "maturities_24m": null,
+   "funding_language": [
+    "growth funded entirely from our own cash flow",
+    "providing ample capacity to fund expansion and return capital to shareholders",
+    "our framework has not changed"
+   ],
+   "equity_tools": [],
+   "assessment": "No visible equity gap: $149.7M cash, $325M undrawn facilities, no funded debt, capex guidance unchanged. Based on release and call; full MD&A PDF not directly reviewed.",
+   "trigger": null,
+   "method": "web",
+   "read": "2026-12-13"
+  },
+  "Element Fleet Management": {
+   "period": "Q3 2026",
+   "filed": "2026-11-03",
+   "source": "https://www.elementfleet.com/about/news/element-reports-q3-2026-results",
+   "net_debt_to_ebitda": null,
+   "leverage_target": "Debt-to-capital ratio target range of 73% to 77%",
+   "vs_target": "within",
+   "capex_guidance": null,
+   "capex_change": null,
+   "liquidity": null,
+   "maturities_24m": null,
+   "funding_language": [
+    "continues to evaluate syndication and equity residual funding opportunities",
+    "complementary funding channels, with decisions guided by overall economics and capital efficiency",
+    "preserving capital efficiency and balance sheet flexibility"
+   ],
+   "equity_tools": [],
+   "assessment": "Debt-to-capital of 76.7% sits within the 73-77% target and no common-equity raise is flagged, so no equity gap is evident. Liquidity, maturity and capex sections were not retrievable.",
+   "trigger": null,
+   "method": "web",
+   "read": "2026-12-13"
+  },
+  "Definity Financial": {
+   "period": "Q3 2026",
+   "filed": null,
+   "source": "https://www.newswire.ca/news-releases/definity-financial-corporation-reports-third-quarter-2026-results-806478384.html",
+   "net_debt_to_ebitda": null,
+   "leverage_target": "Long-term debt-to-capital target of approximately 25%",
+   "vs_target": "above",
+   "capex_guidance": "Capital priorities: organic growth first, then a growing dividend, then M&A; no separate capex guidance found.",
+   "capex_change": null,
+   "liquidity": "Approximately $1.2 billion of financial capacity at September 30, 2026, after Travelers capital deployment and external dividends.",
+   "maturities_24m": null,
+   "funding_language": [
+    "we are in an enviable capital position to continue funding our organic and inorganic growth plans",
+    "we don't have any other immediate plans for that excess capital",
+    "that's before any equity raise"
+   ],
+   "equity_tools": [],
+   "assessment": "Debt-to-capital of 26.9% sits slightly above the ~25% target, but management cites about $1.2B of financial capacity and no immediate plans for excess capital. No explicit ATM, DRIP or equity plan was found, so an equity gap or supply event in 12 months is not evident.",
+   "trigger": null,
+   "method": "web",
+   "read": "2026-12-13"
+  },
+  "Granite REIT": {
+   "period": "Q3 2026",
+   "filed": "2026-11-04",
+   "source": "https://www.businesswire.com/news/home/20261104738155/en/Granite-REIT-Announces-2026-Third-Quarter-Results-the-Closing-of-$270.5-Million-of-New-Acquisitions-and-a-4.2-Distribution-Increase-Commencing-in-December-2026",
+   "net_debt_to_ebitda": "Debt to EBITDA 6.5x per Q3 call (company ratio is total debt to Adjusted EBITDA, not net debt); net leverage 32%",
+   "leverage_target": "Net leverage 30%-35%; total debt to EBITDA 6.5x-7.0x (per Q2 2026 materials)",
+   "vs_target": "within",
+   "capex_guidance": "Capital expenditures expected to be $40 million in 2026, compared with $34 million incurred in 2025 (Q3 call)",
+   "capex_change": null,
+   "liquidity": "Approximately $993 million: $108 million cash plus $885 million undrawn operating line (Q3 call)",
+   "maturities_24m": "$300 million senior unsecured debentures maturing December 11, 2026, expected to be refinanced through an unsecured term loan; weighted average term 2.7 years",
+   "funding_language": [
+    "expected to be refinanced through an unsecured term loan at an interest rate slightly below 4%",
+    "expected to be funded through disposition proceeds, credit facility draws, and cash on hand (Q2 2026 pending acquisitions)",
+    "We will use debt to grow if we have to in the near term."
+   ],
+   "equity_tools": [],
+   "assessment": "No clear equity gap within 12 months: leverage is within target, liquidity about C$993M, and the Dec 2026 debentures are slated for a term loan.",
+   "trigger": null,
+   "method": "web",
+   "read": "2026-12-13"
+  },
+  "Chartwell Retirement Residences": {
+   "period": "Q3 2026",
+   "filed": "2026-11-05",
+   "source": "https://s202.q4cdn.com/903809940/files/doc_financials/2026/q3/Q3-2026-MD-A-Final.pdf",
+   "net_debt_to_ebitda": "6.8x at Sept 30, 2026 (company's non-GAAP Net Debt to Adjusted EBITDA; 6.9x at Dec 31, 2025)",
+   "leverage_target": "Below 7.5x Net Debt to Adjusted EBITDA target",
+   "vs_target": "within",
+   "capex_guidance": "Three-year plan to 2028: roughly $2B of acquisitions and $1B of dispositions. No Q3 2026 capex figure found in the sources reviewed.",
+   "capex_change": null,
+   "liquidity": "$467.4M at Sept 30, 2026 ($72.3M cash plus $395.1M available credit facility capacity); $573.4M at Nov 5, 2026.",
+   "maturities_24m": null,
+   "funding_language": [
+    "we may need to raise additional funds through debt and/or equity offerings.",
+    "we were able to satisfy our capital needs between that retained cash flow and disposition proceeds.",
+    "with the balance funded from committed debt financing."
+   ],
+   "equity_tools": [
+    "ATM"
+   ],
+   "assessment": "Yes. The Dec 10, 2026 announcement of a $750M bought deal of trust units (up to 15% more) to fund the $2.55B Revera portfolio is a near-term equity supply event, though Q3 itself used no ATM.",
+   "trigger": {
+    "trigger_type": "Acquisition funding",
+    "product": "Primary follow-on",
+    "size_cad_m": [
+     750,
+     862.5
+    ],
+    "timing": "Bought deal announced Dec 10, 2026; closing expected around Dec 17, 2026",
+    "angle": "Equity-funded $2.55B Revera acquisition: $750M of units at $20.20 hits the market now, though the company says leverage stays below 7.5x.",
+    "confidence": "high"
+   },
+   "method": "web",
+   "read": "2026-12-13"
+  },
+  "Rockpoint Gas Storage": {
+   "period": "Q2 2027",
+   "filed": "2026-11-03",
+   "source": "https://www.newswire.ca/news-releases/rockpoint-reports-second-quarter-fiscal-2027-results-and-declares-quarterly-dividend-868233787.html",
+   "net_debt_to_ebitda": "3.1x (LTM). Net Debt is total debt adjusted for unamortized discount and deferred financing costs, less cash and cash equivalents, divided by Adjusted EBITDA.",
+   "leverage_target": "Long-term Net Debt to Adjusted EBITDA target of 3.5x",
+   "vs_target": "below",
+   "capex_guidance": null,
+   "capex_change": null,
+   "liquidity": null,
+   "maturities_24m": "No maturity inside 24 months found in sources reviewed; the senior secured term loan B is described as maturing in 2031.",
+   "funding_language": [
+    "aim to invest in high-return, capital-efficient projects to grow our distributable cash flow",
+    "return capital to shareholders through a sustainable and growing dividend and share buyback activity"
+   ],
+   "equity_tools": [],
+   "assessment": "Leverage of 3.1x is below the 3.5x target and no equity need was disclosed in sources reviewed. Latest capital plan and liquidity figures could not be verified from the MD&A excerpts retrieved.",
+   "trigger": null,
+   "method": "web",
+   "read": "2026-12-13"
+  },
+  "Elevate Service Group": {
+   "period": "Q3 2026",
+   "filed": "2026-11-30",
+   "source": "https://finance.yahoo.com/markets/stocks/articles/elevate-group-reports-record-q3-232800614.html",
+   "net_debt_to_ebitda": null,
+   "leverage_target": null,
+   "vs_target": "unknown",
+   "capex_guidance": null,
+   "capex_change": null,
+   "liquidity": "Liquidity was $13.4 million at quarter-end, including $6.0 million undrawn on the revolving credit facility and cash of $7.4 million.",
+   "maturities_24m": null,
+   "funding_language": [
+    "provide capital to support the Company's acquisition pipeline, organic growth initiatives and working capital requirements",
+    "a flexible source of committed capital",
+    "give Elevate the financial flexibility to continue building the platform"
+   ],
+   "equity_tools": [
+    "Bought deal private placement (closed July 16, 2026)"
+   ],
+   "assessment": "The Q3 release shows $13.4M liquidity and a new $25M acquisition facility, but no leverage ratio, target, or capex figures were found. A $15M bought deal reported in December, closing around Dec 15, 2026, is a near-term equity supply event.",
+   "trigger": {
+    "trigger_type": "Acquisition funding",
+    "product": "Equity (acquisition funding)",
+    "size_cad_m": [
+     15,
+     15
+    ],
+    "timing": "Closing on or about Dec 15, 2026",
+    "angle": "Second equity raise in about five months, with proceeds for acquisitions, integration and working capital; the recent $25M acquisition facility adds debt capacity.",
+    "confidence": "medium"
+   },
+   "method": "web",
+   "read": "2026-12-13"
+  },
+  "Strathcona Resources": {
+   "period": "Q3 2026",
+   "filed": "2026-11-08",
+   "source": "https://www.newswire.ca/news-releases/strathcona-resources-ltd-reports-third-quarter-2026-financial-and-operating-results-and-announces-quarterly-dividend-812863631.html",
+   "net_debt_to_ebitda": null,
+   "leverage_target": null,
+   "vs_target": "unknown",
+   "capex_guidance": null,
+   "capex_change": null,
+   "liquidity": null,
+   "maturities_24m": null,
+   "funding_language": [
+    "pay cash consideration of up to approximately $740 million",
+    "issue between approximately 43 million and 60 million Strathcona shares to Greenfire shareholders",
+    "funded through existing revolving credit facilities (secondary source, rallies.ai)"
+   ],
+   "equity_tools": [],
+   "assessment": "No verified equity gap; Q3 debt net of swaps was C$1.711bn. Greenfire deal issues 43-60m shares to target holders at an early-2027 close: a supply event, not a market offering.",
    "trigger": null,
    "method": "web",
    "read": "2026-12-13"
   }
  },
- "updated": "2026-12-13 19:30 UTC",
+ "updated": "2026-12-13 19:45 UTC",
  "log": [
-  "ok Enbridge: Q3 2026 unknown",
+  "ok TC Energy: Q3 2026 unknown",
+  "ok Pembina Pipeline: Q3 2026 unknown",
+  "ok South Bow: Q3 2026 unknown",
   "TRIGGER Keyera: Leverage above target (low)",
   "ok AltaGas: Q3 2026 below",
-  "TRIGGER Fortis: Capex funding need (medium)",
-  "ok Hydro One: Q3 2026 unknown"
+  "ok Cenovus Energy: Q3 2026 within",
+  "ok Tourmaline Oil: Q3 2026 below",
+  "ok Topaz Energy: Q3 2026 below",
+  "ok Emera: Q3 2026 unknown",
+  "ok Hydro One: Q3 2026 unknown",
+  "ok Capital Power: Q3 2026 unknown",
+  "ok Northland Power: Q3 2026 unknown",
+  "TRIGGER TransAlta: Leverage above target (low)",
+  "ok Brookfield Renewable: Q3 2026 unknown",
+  "ok Brookfield Infrastructure: H1 2025 unknown",
+  "ok Barrick Mining: FY 2025 unknown",
+  "ok Agnico Eagle: Q3 2026 unknown",
+  "ok Kinross Gold: Q3 2026 unknown",
+  "ok Teck Resources: Q3 2026 unknown",
+  "ok Hudbay Minerals: Q3 2026 unknown",
+  "ok NexGen Energy: Q3 2026 unknown",
+  "ok Denison Mines: Q3 2026 unknown",
+  "ok Equinox Gold: Q3 2026 unknown",
+  "ok Wheaton Precious Metals: Q3 2026 (inferred from filing date) unknown",
+  "ok Generation Mining: Q3 2026 unknown",
+  "ok Cadillac Mines: Q3 2026 unknown",
+  "ok GFL Environmental: Q3 2026 unknown",
+  "ok Bird Construction: Q3 2026 unknown",
+  "ok ATS Corporation: Q2 2027 (quarter ended 2026-09-27) above",
+  "ok Stantec: Q3 2026 within",
+  "ok RB Global: Q1 2025 unknown",
+  "ok Celestica: Q3 2026 unknown",
+  "ok Lightspeed Commerce: Q2 FY2026 (six months ended Sept 30, 2026) unknown",
+  "ok Docebo: Q3 2026 unknown",
+  "ok Open Text: Q1 FY2027 (quarter ended 2026-09-30) unknown",
+  "ok Bausch Health: Q3 2026 unknown",
+  "ok Apotex Health: Q2 2027 (three months ended Sep 30, 2026) below",
+  "ok Canada Goose: Q2 FY2027 (quarter ended September 27, 2026) unknown",
+  "ok Restaurant Brands International: Q3 2026 unknown",
+  "ok Groupe Dynamite: Q3 2026 unknown",
+  "ok Element Fleet Management: Q3 2026 within",
+  "ok Definity Financial: Q3 2026 above",
+  "ok Granite REIT: Q3 2026 within",
+  "TRIGGER Chartwell Retirement Residences: Acquisition funding (high)",
+  "ok Rockpoint Gas Storage: Q2 2027 below",
+  "TRIGGER Elevate Service Group: Acquisition funding (medium)",
+  "ok Strathcona Resources: Q3 2026 unknown"
  ]
 }
