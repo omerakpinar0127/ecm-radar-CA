@@ -129,7 +129,7 @@ select.in{border:0;font-family:var(--mono);font-size:12.5px;cursor:pointer}
       <button data-t="coverage"><b>2)</b> Coverage</button>
       <button data-t="calendar"><b>3)</b> Calendar</button>
       <button data-t="deals"><b>4)</b> Deals</button>
-      <button data-t="live"><b>5)</b> Live</button>
+      <button data-t="live"><b>5)</b> Newswire</button>
       <button data-t="backtest"><b>6)</b> Backtest</button>
       <button data-t="about"><b>97)</b> Help</button>
     </div>
@@ -150,11 +150,11 @@ select.in{border:0;font-family:var(--mono);font-size:12.5px;cursor:pointer}
       <p><b>Market window.</b> Companies tend to issue into strength. Daily, from Yahoo Finance chart data (unofficial; derived metrics only): <b>Open</b> if within 10% of the 52-week high and up over 3 months, <b>Closed</b> if more than 25% below the high or down over 15% in 3 months, else Neutral. Open windows rank prospects up slightly (×1.15), closed down (×0.8).</p>
       <p><b>2) Coverage.</b> Relationship strength by issuer and bank. Built automatically from SEC filings (EDGAR full-text search, roles extracted by an LLM), newswire syndicate lists and this site's deal tape. Weights: lead-left 5, joint bookrunner 4, ATM agent / admin agent / lead arranger 3, co-manager / underwriter 2, lender 1; equity roles ×1.5; older deals decay.</p>
       <p><b>3) Calendar.</b> Dated catalysts (closings, lock-up windows, IPO windows) plus sell-down patterns computed from the deal tape: when a holder has sold two or more times, the next window is projected from the average gap. Projections only.</p>
-      <p><b>4) Deals.</b> Verified Canadian equity offerings with bookrunner credit. <b>5) Live.</b> Newswire scraper, hourly, LLM-classified, unverified until checked.</p>
+      <p><b>4) Deals.</b> Verified Canadian equity offerings with bookrunner credit. <b>5) Newswire.</b> Newswire scraper, hourly, LLM-classified, unverified until checked.</p>
       <p class="dm">Public sources only (no SEDAR+ scraping, no licensed data). Not affiliated with any financial institution. Not investment advice.</p>
     </div>
   </section>
-  <div class="sugg"><div>Suggested Functions</div><div><b>LENS</b>Re-rank prospects for one bank</div><div><b>LIVE</b>Newswire feed + auto syndicates, hourly</div></div>
+  <div class="sugg"><div>Suggested Functions</div><div><b>LENS</b>Re-rank prospects for one bank</div><div><b>NEWS</b>Newswire feed + auto syndicates, hourly</div></div>
   <footer class="legend">ECMR · Built by Omer Akpinar · Font: Bergoom (SIL OFL) · Sources linked on every entry · C$ unless noted · Sizes include over-allotment where exercised · <span id="upd"></span></footer>
 </div>
 <script>
@@ -167,7 +167,7 @@ async function j(p){try{const r=await fetch(p+"?v="+Date.now());if(!r.ok)return 
 function tick(){$("#clk").textContent=new Date().toLocaleString("en-CA",{timeZone:"America/Toronto",hour:"2-digit",minute:"2-digit",second:"2-digit",hour12:false})+" TOR"}
 tick();setInterval(tick,1000);
 
-const T={prospects:["ECMR CA Prospects","Origination Call List"],coverage:["ECMR CA Coverage","Relationship Map"],calendar:["ECMR CA Calendar","Catalysts & Sell-down Windows"],backtest:["ECMR CA Backtest","Would It Have Called It?"],deals:["ECMR CA Deals","Canadian Equity Offerings"],live:["ECMR CA Live","Live Newswire Feed"],about:["ECMR CA Help","Help"]};
+const T={prospects:["ECMR CA Prospects","Origination Call List"],coverage:["ECMR CA Coverage","Relationship Map"],calendar:["ECMR CA Calendar","Catalysts & Sell-down Windows"],backtest:["ECMR CA Backtest","Would It Have Called It?"],deals:["ECMR CA Deals","Canadian Equity Offerings"],live:["ECMR CA Newswire","Newswire Feed (raw)"],about:["ECMR CA Help","Help"]};
 const keys={1:"prospects",2:"coverage",3:"calendar",4:"deals",5:"live",6:"backtest",9:"about"};
 function go(t){document.querySelectorAll(".fk button").forEach(x=>x.classList.toggle("on",x.dataset.t===t));
   document.querySelectorAll("section").forEach(s=>s.classList.toggle("hidden",s.id!==t));
@@ -389,8 +389,11 @@ function renderLive(A){
   window.__M=(M&&M.companies)||{};
   window.__E=(E&&E.companies)||{};
   if(P&&PA&&PA.prospects){const man=P.prospects.map(x=>x.name.toLowerCase());
+    const rank={high:3,medium:2,low:1};
     for(const a of PA.prospects){if(a.rejected)continue;const m=P.prospects.find(x=>x.name.toLowerCase()===a.name.toLowerCase());
-      if(m){(m.signals=m.signals||[]).push(a)}else P.prospects.push(a)}}
+      if(m&&!m.auto){(m.signals=m.signals||[]).push(a)}
+      else if(m&&m.auto){m.evidence=[...(m.evidence||[]),...(a.evidence||[])];if((rank[a.confidence]||0)>(rank[m.confidence]||0)){for(const k of["trigger_type","trigger","product","size_cad_m","timing","angle","confidence","sources"])m[k]=a[k]}}
+      else P.prospects.push({...a})}}
   P0=P;window.__L=L;buildRel(R,D,P,L);
   DEALEV=[...(D?D.deals.map(d=>({issuer:d.issuer.replace(/\s*\(.*\)/,""),date:d.date,what:d.type+" "+money(d.size_cad_m)})):[]),
     ...((L&&L.events)||[]).filter(e=>!/files|filing|amendment|S-1|F-1|preliminary|confidential/i.test((e.headline||"")+" "+(e.source||""))).map(e=>({issuer:e.issuer,date:e.date,what:(e.event||"Deal")+" (auto)"})),
