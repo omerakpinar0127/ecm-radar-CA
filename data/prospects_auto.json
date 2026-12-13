@@ -230,6 +230,11 @@
      "date": "2026-12-07",
      "text": "Can Fortis (TSX:FTS) Extend Its Long Dividend Growth Record With a Bigger Capital Plan?",
      "link": "https://www.fortisinc.com/docs/default-source/finance-regulatory-reports/quarterly-reports/q3-2026-pr-mda-fs-for-website.pdf?sfvrsn=7fb08271_1"
+    },
+    {
+     "date": "2026-11-03",
+     "text": "Q3 2026 results / MD&A: Equity needs appear largely addressed by DRIP, hybrid junior subordinated notes and ATM sales, but the ATM expires January 10, 2027 with only $237 million remaining, so a re-established program is a supply event within 12 months.",
+     "link": "https://www.sec.gov/Archives/edgar/data/1666175/000166617526000042/a2026q3ex991pressrelease.htm"
     }
    ],
    "relationships": [],
@@ -512,6 +517,36 @@
    "verified": false,
    "first_seen": "2026-12-13",
    "last_seen": "2026-12-13"
+  },
+  {
+   "name": "Keyera",
+   "tsx": "KEY",
+   "sector": "Energy / Midstream",
+   "owner": "",
+   "status": "Auto",
+   "trigger_type": "Leverage above target",
+   "trigger": "Leverage is above target, with a peak expected at year-end 2026, and no new equity plan is disclosed after the June 2026 bought deal. A supply event is possible but not confirmed.",
+   "product": "Primary follow-on",
+   "size_cad_m": null,
+   "timing": "2027-2028 deleveraging window",
+   "angle": "Returning from 3.6x to the 2.5-3.0x range by 2028 alongside 2027 growth capex may require equity; no sized offering is disclosed.",
+   "confidence": "low",
+   "sources": [
+    "https://www.keyera.com/news-and-stories/news-releases/keyera-announces-2026-third-quarter-results-and-2027-guidance/"
+   ],
+   "evidence": [
+    {
+     "date": "2026-11-10",
+     "text": "Q3 2026 results / MD&A: Leverage is above target, with a peak expected at year-end 2026, and no new equity plan is disclosed after the June 2026 bought deal. A supply event is possible but not confirmed.",
+     "link": "https://www.keyera.com/news-and-stories/news-releases/keyera-announces-2026-third-quarter-results-and-2027-guidance/"
+    }
+   ],
+   "relationships": [],
+   "auto": true,
+   "verified": false,
+   "first_seen": "2026-12-13",
+   "last_seen": "2026-12-13",
+   "origin": "earnings"
   }
  ],
  "seen": {

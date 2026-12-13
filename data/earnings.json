@@ -20,15 +20,149 @@
    "trigger": null,
    "method": "edgar",
    "read": "2026-12-13"
+  },
+  "Enbridge": {
+   "period": "Q3 2026",
+   "filed": "2026-11-06",
+   "source": "https://www.sec.gov/Archives/edgar/data/895728/000119312526450714/enb-20260930.htm",
+   "net_debt_to_ebitda": null,
+   "leverage_target": null,
+   "vs_target": "unknown",
+   "capex_guidance": null,
+   "capex_change": null,
+   "liquidity": "Total committed credit facilities C$23,221M; draws C$16,309M; available C$6,912M at Sept 30, 2026 (C$M).",
+   "maturities_24m": "Current portion of long-term debt C$7,406M at Sept 30, 2026 (C$M). Facility maturities run 2027-2031 and beyond.",
+   "funding_language": [
+    "we also identify other potential sources of debt and equity funding alternatives, including reinstatement of our dividend reinvestment and share purchase plan or at-the-market equity issuances",
+    "On September 14, 2026, we closed a public offering of 44,735,000 common shares of Enbridge at a price of $ 66",
+    "primary sources of liquidity and capital resources are funds generated from operations, the issuance of commercial paper and draws under committed credit facilities, and long-term debt"
+   ],
+   "equity_tools": [],
+   "assessment": "No explicit leverage or capex gap is quantified in the excerpts. A C$66 common share offering closed in September 2026, and ATM and DRIP are only identified as alternatives, not in place.",
+   "trigger": null,
+   "method": "edgar",
+   "read": "2026-12-13"
+  },
+  "Keyera": {
+   "period": "Q3 2026",
+   "filed": "2026-11-10",
+   "source": "https://www.keyera.com/news-and-stories/news-releases/keyera-announces-2026-third-quarter-results-and-2027-guidance/",
+   "net_debt_to_ebitda": "Approximately 3.6 times at September 30, 2026, per the company's net debt to adjusted EBITDA measure.",
+   "leverage_target": "Long-term target range of 2.5 to 3.0 times net debt to adjusted EBITDA.",
+   "vs_target": "above",
+   "capex_guidance": "2027 growth capital $630M-$670M, mainly KAPS Zone 4, KFS Frac III and ACE Rail Terminal; 2027 maintenance capital $250M-$280M.",
+   "capex_change": "2026 growth capital now expected toward the upper end of the prior $650M-$725M range; ACE spending shifted from 2028 into 2027.",
+   "liquidity": "Over $2 billion of available credit facility capacity at September 30, 2026, per DBRS; Keyera's own Q3 liquidity figure was not retrieved.",
+   "maturities_24m": null,
+   "funding_language": [
+    "\"additional debt or equity, as required\" (Q2 2026 report, on funding Plains purchase obligations)",
+    "\"Keyera has sufficient liquidity to address near-term maturities and funding requirements\" (DBRS, Q3 2026 basis)",
+    "\"be equity self-funded\" (May 2026 presentation, standalone 2026-2027 growth capital)"
+   ],
+   "equity_tools": [
+    "Hybrid"
+   ],
+   "assessment": "Leverage is above target, with a peak expected at year-end 2026, and no new equity plan is disclosed after the June 2026 bought deal. A supply event is possible but not confirmed.",
+   "trigger": {
+    "trigger_type": "Leverage above target",
+    "product": "Primary follow-on",
+    "size_cad_m": null,
+    "timing": "2027-2028 deleveraging window",
+    "angle": "Returning from 3.6x to the 2.5-3.0x range by 2028 alongside 2027 growth capex may require equity; no sized offering is disclosed.",
+    "confidence": "low"
+   },
+   "method": "web",
+   "read": "2026-12-13"
+  },
+  "AltaGas": {
+   "period": "Q3 2026",
+   "filed": "2026-10-29",
+   "source": "https://www.newswire.ca/news-releases/altagas-reports-record-third-quarter-results-835658171.html",
+   "net_debt_to_ebitda": "4.3x trailing adjusted net debt to normalized EBITDA, including 50% debt treatment on hybrids and preferred shares (4.7x at Dec 31, 2025)",
+   "leverage_target": "4.5x to 5.0x adjusted net debt to normalized EBITDA (approximately 4.65x cited as the midpoint)",
+   "vs_target": "below",
+   "capex_guidance": "2026 capital program of approximately $1.8 billion excluding ARO, described as disciplined and self-funded; about 61% Utilities, 36% Midstream",
+   "capex_change": "Prior guidance was approximately $1.6 billion (Dec 2025); Q3 2026 materials describe the $1.8B as maintained, with no major capital changes",
+   "liquidity": null,
+   "maturities_24m": "Current portion of long-term debt of $377 million at Sept 30, 2026; no longer-dated maturity schedule found in the sources reviewed",
+   "funding_language": [
+    "AltaGas is maintaining a disciplined, self-funded 2026 capital program of approximately $1.8 billion",
+    "Financing capex investments with a balance of new debt, utilization of hybrids and new common equity.",
+    "The Company will fund 2026 capital spending through a combination of internally generated cash flows and higher investment capacity"
+   ],
+   "equity_tools": [
+    "DRIP"
+   ],
+   "assessment": "Leverage is below the target range and the Q3 release calls the 2026 plan self-funded, so no near-term gap is shown. The August 2026 deck does reference future equity issuances and DRIP shares for 2026-2029, while an April 2026 deck said the DRIP was turned off; treat equity timing as unclear.",
+   "trigger": null,
+   "method": "web",
+   "read": "2026-12-13"
+  },
+  "Fortis": {
+   "period": "Q3 2026",
+   "filed": "2026-11-03",
+   "source": "https://www.sec.gov/Archives/edgar/data/1666175/000166617526000042/a2026q3ex991pressrelease.htm",
+   "net_debt_to_ebitda": null,
+   "leverage_target": null,
+   "vs_target": "unknown",
+   "capex_guidance": "2027-2031 capital plan of \"$32. … 2 billion five-year capital plan, the largest in Fortis history\"; 2026 capex \"expected to be approximately $6. …\" (truncated in excerpt)",
+   "capex_change": "New 2027-2031 plan released; no prior-guidance comparison quoted in excerpts.",
+   "liquidity": "\"Credit facilities unutilized 3,556 1,357 4,913\" (regulated, corporate, total; $ millions) as at September 30, 2026",
+   "maturities_24m": "Current installments of long-term debt $3,967 million as at September 30, 2026; longer-dated maturity schedule not in excerpts.",
+   "funding_language": [
+    "\"The five-year capital plan is expected to be funded primarily by cash from operations and regulated utility debt.\"",
+    "\"Common equity is expected to be predominantly supported by the Corporation's dividend reinvestment plan.\"",
+    "\"The Corporation intends to file a new short-form base shelf prospectus and re-establish the ATM equity program in early 2027 to provide funding flexibility.\""
+   ],
+   "equity_tools": [
+    "ATM",
+    "DRIP",
+    "Hybrid"
+   ],
+   "assessment": "Equity needs appear largely addressed by DRIP, hybrid junior subordinated notes and ATM sales, but the ATM expires January 10, 2027 with only $237 million remaining, so a re-established program is a supply event within 12 months.",
+   "trigger": {
+    "trigger_type": "Capex funding need",
+    "product": "ATM program",
+    "size_cad_m": [
+     237,
+     500
+    ],
+    "timing": "Early 2027, when the current ATM expires and the new shelf is filed",
+    "angle": "Replacement ATM and shelf needed to fund the $32.2B 2027-2031 plan; prior program was $500M, with $237M left.",
+    "confidence": "medium"
+   },
+   "method": "edgar",
+   "read": "2026-12-13"
+  },
+  "Hydro One": {
+   "period": "Q3 2026",
+   "filed": "2026-11-10",
+   "source": "https://www.hydroone.com/investorrelations/Reports/Hydro%20One%20Limited%203Q26%20Results.pdf",
+   "net_debt_to_ebitda": null,
+   "leverage_target": null,
+   "vs_target": "unknown",
+   "capex_guidance": "Projected capital investments of $3,951 million for 2026 and $5,955 million for 2027; JRAP28 proposes about $27 billion for 2028-2032, not yet approved.",
+   "capex_change": null,
+   "liquidity": "Consolidated facilities of $3,900 million with nothing drawn at Sept 30, 2026 (MD&A summary); one investor summary cites $3,650 million undrawn.",
+   "maturities_24m": "Principal repayments table shows nil in the first column and 1,725 in the 1-3 year column; column labels inferred from a summary.",
+   "funding_language": [
+    "funds from operations, senior secured debt, hybrid debt and equity, with equity expected to be raised in the next rate period",
+    "equity issuance is not anticipated for this planned capital investment program",
+    "raised over $1.3 billion of long-term debt year-to-date in 2026"
+   ],
+   "equity_tools": [],
+   "assessment": "No equity gap or supply event is evident within 12 months; sources conflict on equity, with one saying equity is expected in the next rate period.",
+   "trigger": null,
+   "method": "web",
+   "read": "2026-12-13"
   }
  },
- "updated": "2026-12-13 19:26 UTC",
+ "updated": "2026-12-13 19:30 UTC",
  "log": [
-  "FAIL Enbridge: no JSON: {\"period\": \"Q3 2026\", \"filed\": \"2026-11-06\", \"source\": \"https://www.sec.gov/Archives/edgar/data/895728/000119312526450714/enb-20260930.htm\", \"net_debt_to_ebitda\": null, \"leverage_target\": null, \"vs_ta b''",
-  "FAIL Keyera: no JSON: {\"period\": \"Q3 2026\", \"filed\": \"2026-11-10\", \"source\": \"https://www.keyera.com/news-and-stories/news-releases/keyera-announces-2026-third-quarter-results-and-2027-guidance/\", \"net_debt_to_ebitda\": \"3. b''",
-  "FAIL AltaGas: no JSON: ```json\n{\"period\": \"Q3 2026\", \"filed\": \"2026-10-29\", \"source\": \"https://www.altagas.ca/newsroom/news-releases/altagas-reports-record-third-quarter-results\", \"net_debt_to_ebitda\": \"4.3x (adjusted net d b''",
-  "FAIL Fortis: no JSON: {\"period\": \"Q3 2026\", \"filed\": \"2026-11-03\", \"source\": \"https://www.sec.gov/Archives/edgar/data/1666175/000166617526000042/a2026q3ex991pressrelease.htm\", \"net_debt_to_ebitda\": null, \"leverage_target\": b''",
-  "FAIL Hydro One: no JSON:  b''",
-  "ok Cameco: Q3 2026 unknown"
+  "ok Enbridge: Q3 2026 unknown",
+  "TRIGGER Keyera: Leverage above target (low)",
+  "ok AltaGas: Q3 2026 below",
+  "TRIGGER Fortis: Capex funding need (medium)",
+  "ok Hydro One: Q3 2026 unknown"
  ]
 }
