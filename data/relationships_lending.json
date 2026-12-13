@@ -1,0 +1,465 @@
+{
+ "events": [
+  {
+   "issuer": "Bird Construction",
+   "date": "2020-12-07",
+   "event": "Credit facility",
+   "size": "$200 million committed",
+   "source": "https://www.bird.ca/who-we-are/news/2020/12/07/bird-construction-enters-into-200-million-committed-syndicated-credit-facility-with-50-million-accordion-feature",
+   "banks": [
+    {
+     "bank": "BMO",
+     "role": "Lead arranger"
+    },
+    {
+     "bank": "TD",
+     "role": "Lender"
+    },
+    {
+     "bank": "ATB",
+     "role": "Lender"
+    },
+    {
+     "bank": "CIBC",
+     "role": "Lender"
+    }
+   ],
+   "method": "lending",
+   "verified": false
+  },
+  {
+   "issuer": "Bird Construction",
+   "date": "2021-09-01",
+   "event": "Facility amendment",
+   "size": "expanded to $235 million",
+   "source": "https://www.bird.ca/who-we-are/news/2021/09/01/bird-construction-expands-committed-syndicated-credit-facility-to-235-million-and-extends-maturity-into-2024",
+   "banks": [
+    {
+     "bank": "BMO",
+     "role": "Lead arranger"
+    },
+    {
+     "bank": "TD",
+     "role": "Lender"
+    },
+    {
+     "bank": "ATB",
+     "role": "Lender"
+    },
+    {
+     "bank": "CIBC",
+     "role": "Lender"
+    }
+   ],
+   "method": "lending",
+   "verified": false
+  },
+  {
+   "issuer": "Apotex Health",
+   "date": "2026-07-16",
+   "event": "Facility amendment",
+   "size": "$1.2 billion revolving capacity (per Investing.com; the company's release does not state the size)",
+   "source": "https://www.apotex.com/us/news/news-release/2026/07/17/apotex-receives-investment-grade-issuer-rating-from-morningstar-dbrs-and-announces-amended-restated-credit-agreement",
+   "banks": [
+    {
+     "bank": "Scotiabank",
+     "role": "Administrative agent"
+    },
+    {
+     "bank": "RBC",
+     "role": "Lead arranger"
+    },
+    {
+     "bank": "TD",
+     "role": "Lead arranger"
+    }
+   ],
+   "method": "lending",
+   "verified": false
+  },
+  {
+   "issuer": "Whitecap Resources",
+   "date": "2025-05-12",
+   "event": "Credit facility",
+   "size": "$60 million",
+   "source": "https://www.sec.gov/Archives/edgar/data/1472879/000095014225001352/eh250623340_ex9901.htm",
+   "banks": [
+    {
+     "bank": "Scotiabank",
+     "role": "Lender"
+    }
+   ],
+   "method": "lending",
+   "verified": false
+  },
+  {
+   "issuer": "Brookfield Asset Management",
+   "date": "2022-12-15",
+   "event": "Facility amendment",
+   "size": "not stated in source excerpt",
+   "source": "https://www.sec.gov/Archives/edgar/data/1937926/000193792623000004/bam-20221231.htm",
+   "banks": [
+    {
+     "bank": "Wells Fargo",
+     "role": "Lender"
+    }
+   ],
+   "method": "lending",
+   "verified": false
+  },
+  {
+   "issuer": "Eldorado Gold",
+   "date": "2024-06-27",
+   "event": "Credit facility",
+   "size": "US$350 million revolving senior secured credit facility (previously US$250 million) with a US$100 million accordion feature",
+   "source": "https://www.eldoradogold.com/investors/news-releases/eldorado-gold-announces-extension-and-increase-its-senior-secured-credit",
+   "banks": [
+    {
+     "bank": "RBC",
+     "role": "Administrative agent"
+    },
+    {
+     "bank": "RBC",
+     "role": "Lead arranger"
+    },
+    {
+     "bank": "BMO",
+     "role": "Lead arranger"
+    },
+    {
+     "bank": "National Bank",
+     "role": "Lead arranger"
+    },
+    {
+     "bank": "CIBC",
+     "role": "Lead arranger"
+    },
+    {
+     "bank": "BofA",
+     "role": "Lender"
+    },
+    {
+     "bank": "Scotiabank",
+     "role": "Lender"
+    },
+    {
+     "bank": "Desjardins",
+     "role": "Lender"
+    },
+    {
+     "bank": "HSBC",
+     "role": "Lender"
+    }
+   ],
+   "method": "lending",
+   "verified": false
+  },
+  {
+   "issuer": "Perpetua Resources",
+   "date": "2026-05-21",
+   "event": "Credit facility",
+   "size": "$2.9 billion",
+   "source": "https://www.investors.perpetuaresources.com/investors/news/export-import-bank-of-the-united-states-approves-loan-for-development-of-perpetua-resources-stibnite-gold-project",
+   "banks": [
+    {
+     "bank": "EXIM",
+     "role": "Lender"
+    }
+   ],
+   "method": "lending",
+   "verified": false
+  },
+  {
+   "issuer": "Energy Fuels",
+   "date": null,
+   "event": "Term loan",
+   "size": "$250 Million Senior Secured Term Loan Facility",
+   "source": "https://www.sec.gov/Archives/edgar/data/1385849/000106299326003385/exhibit10-3.htm",
+   "banks": [
+    {
+     "bank": "GS Bank",
+     "role": "Lender"
+    }
+   ],
+   "method": "lending",
+   "verified": false
+  },
+  {
+   "issuer": "Canadian Pacific Kansas City",
+   "date": "2026-11-30",
+   "event": "Term loan",
+   "size": "C$700 million",
+   "source": "https://www.sec.gov/Archives/edgar/data/16875/000119312526486985/d191009d8k.htm",
+   "banks": [
+    {
+     "bank": "BMO",
+     "role": "Administrative agent"
+    },
+    {
+     "bank": "BMO",
+     "role": "Lead arranger"
+    },
+    {
+     "bank": "ATB",
+     "role": "Lead arranger"
+    },
+    {
+     "bank": "CIBC",
+     "role": "Lead arranger"
+    },
+    {
+     "bank": "Desjardins",
+     "role": "Lead arranger"
+    },
+    {
+     "bank": "RBC",
+     "role": "Lead arranger"
+    },
+    {
+     "bank": "SMBC",
+     "role": "Lead arranger"
+    },
+    {
+     "bank": "Scotiabank",
+     "role": "Lead arranger"
+    }
+   ],
+   "method": "lending",
+   "verified": false
+  },
+  {
+   "issuer": "Descartes Systems",
+   "date": "2019-01-25",
+   "event": "Credit facility",
+   "size": "$350.0 million revolving operating credit facility",
+   "source": "https://www.sec.gov/Archives/edgar/data/1050140/000092963819000176/exhibit99-3.htm",
+   "banks": [
+    {
+     "bank": "BMO",
+     "role": "Administrative agent"
+    }
+   ],
+   "method": "lending",
+   "verified": false
+  },
+  {
+   "issuer": "Hut 8",
+   "date": "2026-09-28",
+   "event": "Credit facility",
+   "size": "$1.07 billion",
+   "source": "https://www.nasdaq.com/press-release/hut-8-expands-corporate-liquidity-107-billion-senior-secured-revolving-credit",
+   "banks": [
+    {
+     "bank": "J.P. Morgan",
+     "role": "Lead arranger"
+    },
+    {
+     "bank": "J.P. Morgan",
+     "role": "Administrative agent"
+    },
+    {
+     "bank": "Citi",
+     "role": "Lead arranger"
+    },
+    {
+     "bank": "Goldman Sachs",
+     "role": "Lead arranger"
+    },
+    {
+     "bank": "Morgan Stanley",
+     "role": "Lead arranger"
+    }
+   ],
+   "method": "lending",
+   "verified": false
+  }
+ ],
+ "seen": {
+  "Cenovus Energy": [
+   "CORUS ENTERTAINMENT PROVIDES UPDATE REGARDING CREDIT FACILITY - Yahoo! Finance Canada",
+   "West Fraser Announces Term Loan Refinancing and Declares Dividend - Yahoo! Finance Canada",
+   "Centalion Americas Successfully Refinances Credit Facility to US$3.5 billion, Marking Strong Growth Momentum with Expanded Lender Group - Yahoo! Finance Canada",
+   "Grown Rogue (CN:GRIN) Signs FVCbank Term Loan, Names Investment Chief - Kalkine Media"
+  ],
+  "Fortis": [
+   "ORES secures €300M credit facility to fund Wallonia grid upgrades - Dealroom"
+  ],
+  "Capital Power": [
+   "telMAX secures $105 structured investment and $110M upsized credit facility - Private Capital Journal"
+  ],
+  "Barrick Mining": [
+   "Elemental Royalty Corporation (TSX:ELE) Closes Four Orion Interests and Expands Credit Facility - kalkine.ca"
+  ],
+  "Agnico Eagle": [
+   "Elemental Royalty Corporation (TSX:ELE) Closes Four Orion Interests and Expands Credit Facility - kalkine.ca"
+  ],
+  "NexGen Energy": [
+   "Ora Banda Mining Lifts Credit Facility to A$300 Million to Fund DRIVE to 300 Expansion - Kalkine"
+  ],
+  "GFL Environmental": [
+   "GFL (GFL) Closes the SECURE Waste Infrastructure Acquisition With 75M New Shares and a US$1B Term Loan. Can Scale Offset Dilution and Leverage? - Yahoo Finance",
+   "Citius Oncology Announces Closing of $7.0 Million in Concurrent Registered Direct Offering Priced At-The-Market Under Nasdaq Rules and Amended Credit Facility - TradingView"
+  ],
+  "Bird Construction": [
+   "Nepal Secures About US$105 Million Via IMF Rapid Credit Facility - Securities.io",
+   "Insulet Reprices $475 Million Term Loans, Expands Revolver to $750 Million in Credit Amendment - TradingView"
+  ],
+  "Apotex Health": [
+   "Addus HomeCare Expands Revolving Credit Facility to $800 Million and Extends Maturity to 2031 - TradingView",
+   "Chicago Atlantic BDC Extends $100 Million Revolver to 2029 and Shifts Borrowing to Subsidiary - TradingView"
+  ],
+  "Restaurant Brands International": [
+   "Restaurant Brands International Prices $1 Billion of Senior Secured Notes to Repay Term Loans - TradingView",
+   "RBI Subsidiaries Price $1 Billion Senior Secured Notes to Repay Term Loan B - Minichart"
+  ],
+  "Strathcona Resources": [
+   "STRACON Group Holding Inc. Announces US$150 Million Senior Secured Term Loan and Refinancing - Yahoo Finance"
+  ],
+  "Canadian Natural Resources": [
+   "West Fraser Announces Term Loan Refinancing and Declares Dividend - Yahoo! Finance Canada",
+   "CORUS ENTERTAINMENT PROVIDES UPDATE REGARDING CREDIT FACILITY - Yahoo! Finance Canada"
+  ],
+  "Whitecap Resources": [
+   "CORUS ENTERTAINMENT PROVIDES UPDATE REGARDING CREDIT FACILITY - Yahoo! Finance Canada"
+  ],
+  "International Petroleum": [
+   "Pakistan Secures $200 Million Petroleum Credit Facility From Oman - Pakwheels"
+  ],
+  "Secure Waste Infrastructure": [
+   "GFL (GFL) Closes the SECURE Waste Infrastructure Acquisition With 75M New Shares and a US$1B Term Loan. Can Scale Offset Dilution and Leverage? - Yahoo Finance"
+  ],
+  "North American Construction": [
+   "STRACON Group Holding Inc. Announces US$150 Million Senior Secured Term Loan and Refinancing - Yahoo Finance"
+  ],
+  "Brookfield Asset Management": [
+   "Castlelake Enters CRE CLO Market With $1.1B Bridge Loan Deal - Yahoo Finance"
+  ],
+  "Lundin Gold": [
+   "LunR Royalties Establishes Credit Facility of up to $150 Million - Yahoo Finance"
+  ],
+  "New Gold": [
+   "SigraFi secures US$35 million credit facility to finance gold supply - African Mining Market",
+   "New US$220 Million Credit Facility Might Change The Case For Investing In Power Solutions International (PSIX) - Yahoo Finance",
+   "Expanded ARCHER II Trial And New Credit Facility Might Change The Case For Investing In Annexon (ANNX) - Simply Wall St"
+  ],
+  "Eldorado Gold": [
+   "Atea Pharmaceuticals Secures Credit Facility for Up to $200 Million from Hercules Capital - GlobeNewswire"
+  ],
+  "Perpetua Resources": [
+   "Term Loan Repayment Drives Envista’s $430 Million Senior Note Sale - Securities.io"
+  ],
+  "Energy Fuels": [
+   "Addus HomeCare Expands Revolving Credit Facility to $800 Million and Extends Maturity to 2031 - TradingView",
+   "Chicago Atlantic BDC Extends $100 Million Revolver to 2029 and Shifts Borrowing to Subsidiary - TradingView"
+  ],
+  "West Fraser Timber": [
+   "West Fraser Announces Term Loan Refinancing and Declares Dividend - Yahoo! Finance Canada",
+   "West Fraser announces term loan refinancing, declares dividend - Woodworking Network"
+  ],
+  "Canadian Pacific Kansas City": [
+   "Canadian Pacific Kansas City - Cpkc And Cprc Enter C$700 Million Unsecured Term Loan Agreement With Seven Month Maturity On Nov 30 - SEC Filing - TradingView",
+   "CPKC secures $490M term loan to shore up liquidity - Dealroom"
+  ],
+  "Thomson Reuters": [
+   "Venezuela eyes Qatar bridge loan to clear IDB arrears, sources say - Reuters",
+   "Venezuela clears IDB arrears with US Treasury bridge loan - Reuters",
+   "India's NBFC body asks RBI to ease restrictions on revolving credit - Reuters",
+   "Anthropic's pre-IPO credit facility set to exceed $10 billion, Bloomberg News reports - Reuters",
+   "Italy's revolving-door governments — the numbers behind the instability - Reuters",
+   "Alphabet's Waymo secures $5 billion term loan to accelerate expansion - Reuters",
+   "Man United's revolving dugout pushes managerial bill beyond £100m landmark - Reuters"
+  ],
+  "WSP Global": [
+   "FalconX Backs $250M Credit Facility for Ibis as Crypto Lending Infrastructure Evolves - TradingView",
+   "BJ's Wholesale Club Secures $1 Billion Five-Year Revolving Credit Facility - TradingView"
+  ],
+  "Air Canada": [
+   "Bizcap secures $175 million credit facility to accelerate North American growth - Yahoo! Finance Canada",
+   "VERTEX RESOURCE GROUP LTD. ANNOUNCES SUBORDINATED TERM LOAN OF UP TO C$7,000,000 - Yahoo! Finance Canada",
+   "BJ’s Wholesale Club closes $1B unsecured revolving credit facility By Investing.com - Investing.com Canada"
+  ],
+  "Metro": [
+   "Pagaya launches its first revolving facility for $700 million - Asset Securitization Report",
+   "New 'revolving sushi bar' planned for Vancouver's West End - Vancouver Is Awesome",
+   "Threats, knives, revolving doors: Police fear Michigan man's mental health crisis will turn deadly - WXYZ Channel 7",
+   "New Japanese Revolving Sushi Bar To Land In West End - Noms Magazine",
+   "Atlanta homebuilder lands $50 million credit facility to fund future projects - The Business Journals",
+   "Dwight Investment Management Provides $73M Bridge Loan for Reno Multifamily Community - REBusinessOnline",
+   "Richmond’s New Hong Kong-Style Chicken Cafe Opens in the Revolving Corner Unit - Noms Magazine",
+   "'Revolving door at the courthouse': How a B.C. man racked up 21 impaired driving convictions - Vancouver Sun",
+   "Cross River: Police warn against unauthorised sirens, revolving lights - Daily Post Nigeria"
+  ],
+  "Premium Brands": [
+   "CORUS ENTERTAINMENT PROVIDES UPDATE REGARDING CREDIT FACILITY - Yahoo! Finance Canada"
+  ],
+  "Shopify": [
+   "Bizcap secures $175 million credit facility to accelerate North American growth - Yahoo! Finance Canada",
+   "Chicago Atlantic Provides $17.5 Million Senior Secured Term Loan to Azuna Inc. - Business Wire"
+  ],
+  "Descartes Systems": [
+   "H2 Ventures 1 Inc. (TSXV:HO.P) Amends Bon Intelligence Qualifying Transaction Terms and Proposes Second Bridge Loan - kalkine.ca"
+  ],
+  "Enghouse Systems": [
+   "Playtika (NASDAQ:PLTK) Sinks 5% as a Penny Stock Weighing Its Best Earnings Quarter Against a Credit Facility Expiring in 2027 - kalkine.ca"
+  ],
+  "Telus": [
+   "Chantal Desjardins, David Corey, Alex Paterson & more: Revolving Door - Broadcast Dialogue",
+   "Rhianne Campbell, James Lewis, Mitch Cormier, Tony Brar & more: Revolving Door - Broadcast Dialogue",
+   "Bill Carroll, Ian Kalushner, Jocelyn Lemieux & more: Revolving Door - Broadcast Dialogue"
+  ],
+  "Rogers Communications": [
+   "Keith Pelley, Erin Davis, Pablo Rodriguez, Simon Evans & more: Revolving Door - Broadcast Dialogue",
+   "Chantal Desjardins, David Corey, Alex Paterson & more: Revolving Door - Broadcast Dialogue",
+   "Nav Nanwa, Molly Thomas, Nataline Rodrigues & more: Revolving Door - Broadcast Dialogue",
+   "Bill Carroll, Ian Kalushner, Jocelyn Lemieux & more: Revolving Door - Broadcast Dialogue"
+  ],
+  "Power Corporation": [
+   "telMAX secures $105 structured investment and $110M upsized credit facility - Private Capital Journal",
+   "The defense revolving-door, Silicon Valley edition - Bulletin of the Atomic Scientists"
+  ],
+  "Hut 8": [
+   "Hut 8 Secures $1.07 Billion Revolving Credit Facility to Expand Liquidity - citybiz",
+   "Hut 8 Closes Two-Tier AI Data Center Finance Stack; JPMorgan Leads 12-Bank Revolver - Tech Times"
+  ]
+ },
+ "updated": "2026-12-13 21:57 UTC",
+ "log": [
+  "Cenovus Energy: 0 facilities with named lenders",
+  "Fortis: 0 facilities with named lenders",
+  "Capital Power: 0 facilities with named lenders",
+  "Barrick Mining: 0 facilities with named lenders",
+  "Agnico Eagle: 0 facilities with named lenders",
+  "NexGen Energy: 0 facilities with named lenders",
+  "GFL Environmental: 0 facilities with named lenders",
+  "Bird Construction: 2 facilities with named lenders",
+  "Apotex Health: 1 facilities with named lenders",
+  "Restaurant Brands International: 0 facilities with named lenders",
+  "Strathcona Resources: 0 facilities with named lenders",
+  "Canadian Natural Resources: 0 facilities with named lenders",
+  "Whitecap Resources: 1 facilities with named lenders",
+  "International Petroleum: 0 facilities with named lenders",
+  "Secure Waste Infrastructure: 0 facilities with named lenders",
+  "North American Construction: 0 facilities with named lenders",
+  "Brookfield Asset Management: 1 facilities with named lenders",
+  "Lundin Gold: 0 facilities with named lenders",
+  "New Gold: 0 facilities with named lenders",
+  "Eldorado Gold: 1 facilities with named lenders",
+  "Perpetua Resources: 1 facilities with named lenders",
+  "Energy Fuels: 1 facilities with named lenders",
+  "West Fraser Timber: 0 facilities with named lenders",
+  "Canadian Pacific Kansas City: 1 facilities with named lenders",
+  "Thomson Reuters: 0 facilities with named lenders",
+  "WSP Global: 0 facilities with named lenders",
+  "Air Canada: 0 facilities with named lenders",
+  "Metro: 0 facilities with named lenders",
+  "Premium Brands: 0 facilities with named lenders",
+  "Shopify: 0 facilities with named lenders",
+  "Descartes Systems: 1 facilities with named lenders",
+  "Enghouse Systems: 0 facilities with named lenders",
+  "Telus: 0 facilities with named lenders",
+  "Rogers Communications: 0 facilities with named lenders",
+  "Power Corporation: 0 facilities with named lenders",
+  "Hut 8: 1 facilities with named lenders",
+  "36 companies with credit news; read 36"
+ ]
+}
