@@ -16,6 +16,22 @@ html,body{background:var(--bg)}
 body{color:var(--wht);font:14px/1.35 Bergoom,"Source Sans 3","Helvetica Neue",Arial,sans-serif;-webkit-font-smoothing:antialiased;font-variant-numeric:tabular-nums}
 a{color:var(--amb);text-decoration:none}
 .wrap{max-width:980px;margin:0 auto;border:1px solid #1c1c1c}
+.hlp{padding:6px 0 10px}
+.hlp .hh{background:#1b1b1b;color:var(--amb);font:12.5px/1 var(--mono);padding:5px 8px;margin-top:8px;letter-spacing:.04em}
+.hlp .hr{display:grid;grid-template-columns:150px 1fr;gap:10px;padding:3px 8px;border-bottom:1px solid #141414;font-size:13.5px}
+.hlp .hr>span:first-child:not([class]){color:#bbb}
+@media (max-width:520px){.hlp .hr{grid-template-columns:108px 1fr;font-size:13px}}
+/* intro */
+#intro{position:fixed;inset:0;z-index:99;background:#000;display:flex;align-items:center;justify-content:center;cursor:pointer;transition:opacity .6s}
+#intro.out{opacity:0;pointer-events:none}
+#intro .box{max-width:560px;width:88%;font:15px/1.5 var(--mono);color:#ddd}
+#intro .tb{display:inline-block;background:var(--amb);color:#000;padding:4px 10px;font-size:16px;margin-bottom:18px}
+#intro .ln{opacity:0;transform:translateY(4px);animation:inln .5s forwards;margin:6px 0;padding-left:14px;position:relative}
+#intro .ln:before{content:">";position:absolute;left:0;color:var(--amb)}
+#intro .by{opacity:0;animation:inln .6s forwards;margin-top:22px;color:var(--amb);font-family:Bergoom,sans-serif;font-size:17px;letter-spacing:.02em}
+#intro .go{opacity:0;animation:inln .4s forwards;margin-top:26px;color:#fff;font-size:13px;letter-spacing:.12em}
+#intro .go span{animation:b 1.1s steps(1) 1s infinite}
+@keyframes inln{to{opacity:1;transform:none}}
 /* window chrome */
 .top{display:flex;justify-content:space-between;align-items:center;background:#1b1b1b;color:#ddd;padding:4px 8px;font-size:12.5px;border-bottom:1px solid #333}
 .top .sel{border:1px solid #555;background:#2a2a2a;padding:0 6px;color:#eee}
@@ -118,6 +134,18 @@ select.in{border:0;font-family:var(--mono);font-size:12.5px;cursor:pointer}
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
 </head>
 <body>
+<div id="intro" role="button" aria-label="Tap to start">
+  <div class="box">
+    <div class="tb">ECMR CA &lt;GO&gt;</div>
+    <div class="ln" style="animation-delay:.3s">ECM Radar: a sell-side origination tracker for Canadian equity capital markets</div>
+    <div class="ln" style="animation-delay:1.0s">Finds issuers likely to raise equity from news, earnings and deal flow</div>
+    <div class="ln" style="animation-delay:1.7s">Ranks them by trigger, fee wallet, timing and market window</div>
+    <div class="ln" style="animation-delay:2.4s">Shows which banks already hold the relationship</div>
+    <div class="ln" style="animation-delay:3.1s">Runs itself: hourly from public sources</div>
+    <div class="by" style="animation-delay:3.9s">Built by Omer Akpinar</div>
+    <div class="go" style="animation-delay:4.5s"><span>[ TAP TO START ]</span></div>
+  </div>
+</div>
 <div class="wrap">
   <div class="top"><span>&lt; &gt; <span class="sel">ECMR CA Equity ▾</span></span><span id="clk"></span></div>
   <div class="cmdbar"><span class="blk"></span></div>
@@ -131,7 +159,7 @@ select.in{border:0;font-family:var(--mono);font-size:12.5px;cursor:pointer}
       <button data-t="deals"><b>4)</b> Deals</button>
       <button data-t="live"><b>5)</b> Newswire</button>
       <button data-t="backtest"><b>6)</b> Backtest</button>
-      <button data-t="about"><b>97)</b> Help</button>
+      <button data-t="about"><b>7)</b> Help</button>
     </div>
     <div class="rtitle"><span>Page 1</span><span id="rt" style="color:#fff;font-size:14px;margin:0">Origination Call List</span></div>
   </div>
@@ -143,20 +171,48 @@ select.in{border:0;font-family:var(--mono);font-size:12.5px;cursor:pointer}
   <section id="live" class="hidden"></section>
   <section id="backtest" class="hidden"></section>
   <section id="about" class="hidden">
-    <div class="txt">
-      <p><b>What this is.</b> An origination tool from the sell side's point of view: which Canadian issuers are likely to come to market, with what product, and which banks already have the relationship.</p>
-      <p><b>1) Prospects.</b> Issuers with a sourced trigger (sponsor sell-down, acquisition funding, IPO filing, lock-up, management statement). Strength 1–5 is set by rule from the trigger type: IPO filed / live deal / repeated sponsor sell-down 5, sponsor overhang 4, strategic-holder sell-down / post-IPO supply / pending acquisition / IPO readiness 3, management statement 2, recently raised 1. Product, size and timing are analyst estimates and are labelled as such.</p>
-      <p><b>Status.</b> Set automatically from the deal tape, newswire and calendar. Just priced = a deal was announced or priced in the last 10 days (that raise is done; watch the greenshoe and the lock-up). Cooldown = raised in the last 60 days, usually quiet for a while. Hot = a calendar date within 30 days or a filed / live trigger. Stale = no new signal in 60+ days. Watch = everything else.</p><p><b>Tiers.</b> AUTO = found by an engine from one source. Every new AUTO card gets a weekly second check: a stronger model re-reads the primary source; supported or partly-supported cards show CONFIRMED, unsupported ones drop to the Watchlist. CONFIRMED = two independent sources agree, or the source is a primary document (SEC filing, newswire release, company IR); facts solid, interpretation unreviewed. Low-confidence items stay on the Watchlist either way, because solid facts do not make a weak trigger strong. ✓ = checked by a person; its text is locked. If an engine later finds something newer (or a different trigger), the card shows UPDATED SINCE ✓ and the finding is listed under New since ✓, so you know to re-check. Every other card updates itself.</p>
-      <p><b>Bank lens.</b> Pick a bank and every prospect with a live trigger is tagged DEFEND · LEAD (bank was lead-left, i.e. first-named bookrunner, on a recent equity deal), DEFEND (bank was a joint bookrunner or co-manager), ADJACENT (relationship only through debt, lending or ATM-free DCM roles: the way in) or WHITESPACE (no relationship found in public data, which can also mean a data gap). Est. fee wallet = midpoint size × assumed gross spread (IPO 4.5%, primary 3.5%, secondary 3.0%, ATM 1.5%, convertible 4.0%). Spreads vary by deal; treat as order-of-magnitude.</p>
-      <p><b>Market window.</b> Companies tend to issue into strength. Daily, from Yahoo Finance chart data (unofficial; derived metrics only): <b>Open</b> if within 10% of the 52-week high and up over 3 months, <b>Closed</b> if more than 25% below the high or down over 15% in 3 months, else Neutral. Open windows rank prospects up slightly (×1.15), closed down (×0.8).</p>
-      <p><b>2) Coverage.</b> Relationship strength by issuer and bank. Built automatically from SEC filings (EDGAR full-text search, roles extracted by an LLM), newswire syndicate lists and this site's deal tape. A quarterly lending sweep adds named lenders from credit-facility releases (lead arranger / admin agent 3, lender 1), which is what makes ADJACENT meaningful. Weights: lead-left 5, joint bookrunner 4, ATM agent / admin agent / lead arranger 3, co-manager / underwriter 2, lender 1; equity roles ×1.5; older deals decay.</p>
-      <p><b>3) Calendar.</b> Dated catalysts (closings, lock-up windows, IPO windows) plus sell-down patterns computed from the deal tape: when a holder has sold two or more times, the next window is projected from the average gap. Projections only.</p>
-      <p><b>4) Deals.</b> Verified Canadian equity offerings with bookrunner credit. <b>5) Newswire.</b> Newswire scraper, hourly, LLM-classified, unverified until checked.</p>
-      <p class="dm">Public sources only (no SEDAR+ scraping, no licensed data). Not affiliated with any financial institution. Not investment advice.</p>
+    <div class="hlp">
+      <div class="hh">WHAT THIS IS</div>
+      <div class="hr"><span>Purpose</span><span>Sell-side origination tracker: which Canadian issuers are likely to raise equity, with what product, when, and which banks already hold the relationship.</span></div>
+      <div class="hr"><span>Sources</span><span>Public only: newswires, company releases, SEC filings, MD&amp;As. No SEDAR+ scraping, no licensed data.</span></div>
+
+      <div class="hh">1) PROSPECTS</div>
+      <div class="hr"><span>Fed by</span><span>Trigger engine (news on ~233 issuers, every 3 days) + earnings reader (Q reports / MD&amp;A, Mon &amp; Thu).</span></div>
+      <div class="hr"><span>Rank</span><span>Strength × fee wallet × confidence × status × market window.</span></div>
+      <div class="hr"><span>Strength</span><span>5 IPO filed / sponsor sell-down · 4 spin-off / ATM renewal · 3 acquisition, leverage, capex, review · 2 mgmt statement · 1 just raised.</span></div>
+      <div class="hr"><span>Wallet</span><span>Mid size × fee: IPO 4.5% · follow-on 3.5% · secondary 3% · convert 4% · ATM 1.5%.</span></div>
+      <div class="hr"><span>Watchlist</span><span>Just raised, low confidence, or failed the second check.</span></div>
+
+      <div class="hh">TAGS</div>
+      <div class="hr"><span class="am">AUTO</span><span>Found by an engine, one source. Updates itself.</span></div>
+      <div class="hr"><span class="g">CONFIRMED</span><span>Two sources, news + earnings agree, a primary document, or passed the weekly second check.</span></div>
+      <div class="hr"><span class="g">✓</span><span>Checked by a person. Text locked.</span></div>
+      <div class="hr"><span class="am">UPDATED SINCE ✓</span><span>Newer finding on a ✓ card. Re-check.</span></div>
+
+      <div class="hh">STATUS</div>
+      <div class="hr"><span class="y">Hot ×1.3</span><span>Pre-mandate date within 30 days, or a strength-5 trigger.</span></div>
+      <div class="hr"><span class="g">Just priced</span><span>Deal in the last 10 days. Done; watch the lock-up.</span></div>
+      <div class="hr"><span class="dm">Cooldown ×0.5</span><span>Raised in the last 60 days.</span></div>
+      <div class="hr"><span class="rd">Stale ×0.6</span><span>No new signal in 60+ days.</span></div>
+      <div class="hr"><span>Window</span><span>Open ×1.15 (near 52w high, up 3m) · Closed ×0.8 (25%+ off high or down 15%+ in 3m).</span></div>
+
+      <div class="hh">BANK LENS</div>
+      <div class="hr"><span class="g">DEFEND · LEAD</span><span>Bank led their equity. Protect it.</span></div>
+      <div class="hr"><span class="g">DEFEND</span><span>Bank was in their equity syndicate.</span></div>
+      <div class="hr"><span class="am">ADJACENT</span><span>Debt or lending only. Cross-sell.</span></div>
+      <div class="hr"><span>WHITESPACE</span><span>No public history. Pitch (or a data gap).</span></div>
+
+      <div class="hh">OTHER TABS</div>
+      <div class="hr"><span>2) Coverage</span><span>Bank × issuer map from SEC filings, syndicates, backfill, lending sweep. Lead 5 · joint 4 · agent 3 · co-mgr 2 · lender 1; equity ×1.5.</span></div>
+      <div class="hr"><span>3) Calendar</span><span>Only dates before banks are picked: lock-up ends, ATM / shelf expiry, maturities, closings, votes, projected sell-downs.</span></div>
+      <div class="hr"><span>4) Deals</span><span>Verified deal tape + league table.</span></div>
+      <div class="hr"><span>5) Newswire</span><span>Every Canadian deal headline, hourly, with auto syndicates.</span></div>
+      <div class="hr"><span>6) Backtest</span><span>Would it have called past deals, and how early.</span></div>
+      <div class="hr dm"><span></span><span>Not affiliated with any financial institution. Not investment advice.</span></div>
     </div>
   </section>
   <div class="sugg"><div>Suggested Functions</div><div><b>LENS</b>Re-rank prospects for one bank</div><div><b>NEWS</b>Newswire feed + auto syndicates, hourly</div></div>
-  <footer class="legend">ECMR · <span class="am">site v2026-12-13 19:45</span> · Built by Omer Akpinar · Font: Bergoom (SIL OFL) · Sources linked on every entry · C$ unless noted · Sizes include over-allotment where exercised · <span id="upd"></span></footer>
+  <footer class="legend">ECMR · <span class="am">site v2026-12-13 20:00</span> · Built by Omer Akpinar · Font: Bergoom (SIL OFL) · Sources linked on every entry · C$ unless noted · Sizes include over-allotment where exercised · <span id="upd"></span></footer>
 </div>
 <script>
 const $=s=>document.querySelector(s);
@@ -167,9 +223,13 @@ const host=u=>{try{return new URL(u).hostname.replace(/^www\./,"").toUpperCase()
 async function j(p){try{const r=await fetch(p+"?v="+Date.now());if(!r.ok)return null;return await r.json()}catch(e){return null}}
 function tick(){$("#clk").textContent=new Date().toLocaleString("en-CA",{timeZone:"America/Toronto",hour:"2-digit",minute:"2-digit",second:"2-digit",hour12:false})+" TOR"}
 tick();setInterval(tick,1000);
+(()=>{const el=$("#intro");if(!el)return;let seen=false;try{seen=sessionStorage.getItem("ecmr_intro")==="1"}catch(e){}
+  if(seen){el.remove();return}
+  const close=()=>{el.classList.add("out");try{sessionStorage.setItem("ecmr_intro","1")}catch(e){}setTimeout(()=>el.remove(),700)};
+  el.addEventListener("click",close);addEventListener("keydown",function k(){close();removeEventListener("keydown",k)})})();
 
 const T={prospects:["ECMR CA Prospects","Origination Call List"],coverage:["ECMR CA Coverage","Relationship Map"],calendar:["ECMR CA Calendar","Catalysts & Sell-down Windows"],backtest:["ECMR CA Backtest","Would It Have Called It?"],deals:["ECMR CA Deals","Canadian Equity Offerings"],live:["ECMR CA Newswire","Newswire Feed (raw)"],about:["ECMR CA Help","Help"]};
-const keys={1:"prospects",2:"coverage",3:"calendar",4:"deals",5:"live",6:"backtest",9:"about"};
+const keys={1:"prospects",2:"coverage",3:"calendar",4:"deals",5:"live",6:"backtest",7:"about",9:"about"};
 function go(t){document.querySelectorAll(".fk button").forEach(x=>x.classList.toggle("on",x.dataset.t===t));
   document.querySelectorAll("section").forEach(s=>s.classList.toggle("hidden",s.id!==t));
   $("#tbox").textContent=T[t][0];$("#rt").textContent=T[t][1]}
