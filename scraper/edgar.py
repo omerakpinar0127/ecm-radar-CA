@@ -95,7 +95,8 @@ def main():
         hits = {}
         for q in QUERIES:
             url = ("https://efts.sec.gov/LATEST/search-index?" + urllib.parse.urlencode(
-                {"q": q, "ciks": cik, "forms": FORMS, "dateRange": "custom", "startdt": START, "enddt": date.today().isoformat()}))
+                {"q": q, "ciks": cik, "dateRange": "custom", "startdt": START, "enddt": date.today().isoformat()},
+                quote_via=urllib.parse.quote))
             try:
                 res = json.loads(get(url))
             except Exception as e:
@@ -105,6 +106,8 @@ def main():
             if not res.get("hits", {}).get("hits"):
                 log.append(f"{co['name']}: 0 hits for {q}; total={tot}; url={url}; resp={json.dumps(res)[:200]}")
             for h in res.get("hits", {}).get("hits", []):
+                if h.get("_source", {}).get("form", "") not in FORMS.split(","):
+                    continue
                 src = h.get("_source", {})
                 hits[h["_id"]] = (src.get("file_date", ""), src.get("root_forms", [src.get("form", "")])[0] if src.get("root_forms") else src.get("form", ""), h["_id"])
         docs = sorted(hits.values(), reverse=True)[:MAX_DOCS]
