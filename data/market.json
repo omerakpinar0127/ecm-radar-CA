@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13 19:50 UTC",
+ "updated": "2026-12-13 19:52 UTC",
  "source": "Yahoo Finance chart data (unofficial); derived metrics only",
  "rule": "Open: within 10% of 52w high and 3m return >= 0. Closed: >25% below high or 3m return < -15%. Else Neutral.",
  "companies": {
@@ -483,6 +483,16 @@
    "ret_3m": 4.2,
    "window": "Neutral"
   },
+  "Elevate Service Group": {
+   "symbol": "SERV.V",
+   "currency": "CAD",
+   "as_of": "2026-12-11",
+   "pct_off_52w_high": 21.7,
+   "pct_above_52w_low": 91.4,
+   "ret_1m": -14.0,
+   "ret_3m": -2.0,
+   "window": "Neutral"
+  },
   "Strathcona Resources": {
    "symbol": "SCR.TO",
    "currency": "CAD",
@@ -494,7 +504,5 @@
    "window": "Closed"
   }
  },
- "log": [
-  "Elevate Service Group (SERV.TO): HTTP Error 404: Not Found"
- ]
+ "log": []
 }
