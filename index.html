@@ -179,7 +179,8 @@ const ROLEW={"Lead-left bookrunner":5,"Joint bookrunner":4,"Sales agent":3,"Admi
 const EQ=/IPO|Equity|Secondary|ATM|Convertible|Preferred/i;
 const decay=d=>{const y=+(d||"2023").slice(0,4);return y>=2026?1:y==2025?.75:y==2024?.55:.4};
 let REL={};
-function addRel(co,bank,role,event,date,src,note){const b=normBank(bank);if(!b)return;
+const normCo=c=>String(c||"").replace(/\s*\(.*?\)/g,"").replace(/,?\s+(Corporation|Corp\.?|Inc\.?|Ltd\.?|Limited|Holdings|plc)$/i,"").replace(/,?\s+(Corporation|Corp\.?|Inc\.?|Ltd\.?|Limited)$/i,"").trim();
+function addRel(co,bank,role,event,date,src,note){co=normCo(co);const b=normBank(bank);if(!b||!co)return;
   const w=(ROLEW[role]||1)*(EQ.test(event||"")?1.5:1)*decay(date);
   (REL[co]=REL[co]||{});const x=(REL[co][b]=REL[co][b]||{score:0,eq:0,ll:0,jb:0,cm:0,items:[]});x.score+=w;
   if(EQ.test(event||"")){x.eq+=w;if(role==="Lead-left bookrunner")x.ll++;else if(role==="Joint bookrunner")x.jb++;else x.cm++}REL[co][b].items.push({role,event,date,src,note})}
