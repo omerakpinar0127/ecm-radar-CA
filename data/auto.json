@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14 18:33 UTC",
+ "updated": "2026-12-14 19:29 UTC",
  "items": [
   {
    "date": "2026-12-14",
@@ -28,6 +28,21 @@
    "banks": [],
    "summary": "Barrick Mining stock files IPO amendment for American Barrick, per ad-hoc-news.de.",
    "kind": "ipo",
+   "method": "llm",
+   "verified": false
+  },
+  {
+   "date": "2026-12-13",
+   "title": "Argo Graphene Solutions Announces C$850,000 Private Placement to Advance Chicago-Area Graphene Refinery",
+   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNaUlTczhpZDBIY3ZGT0RYVnZiT08zX1AtVjJFRkVtR1luc1RjMEZNc0tZUHhQb0xsc0pENFpPU3AwRnBRS0xvWXVEUTE2dVVpV0FnNmdobjZFWlBvZ0JJVjktU1ozTER5U05QR3RFdnpHRjM0OWlnbU5yTlZGWHJ5NFJjSTNlUE90bjNYaTV0NldNLUVwR0VWV2JKYzNzcXhkQThhUlhad2hDcHZQb1VIcTJZQmxjTVVFRFdLOGtBTExsUUdDRU1hQm84cXJGZkJwWHNROVdHMFYtd0hvckF2SFF3?oc=5",
+   "publisher": "Kalkine Media",
+   "issuer": "Argo Graphene Solutions",
+   "type": "Private placement",
+   "size_cad_m": 0.85,
+   "upsized": false,
+   "banks": [],
+   "summary": "Announces C$850,000 private placement to advance Chicago-area graphene refinery.",
+   "kind": "deal",
    "method": "llm",
    "verified": false
   },
