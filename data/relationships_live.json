@@ -151,6 +151,38 @@
    "method": "auto",
    "verified": false,
    "added": "2026-12-13"
+  },
+  {
+   "issuer": "Chartwell Retirement Residences",
+   "date": "2026-12-10",
+   "event": "Equity offering",
+   "size": "approximately $750 million of gross proceeds",
+   "upsized": false,
+   "source": "https://www.globenewswire.com/news-release/2026/12/10/3419641/0/en/chartwell-retirement-residences-to-acquire-portfolio-of-27-retirement-residences-for-2-55-billion-from-psp-investments-and-announces-750-million-bought-deal-offering-of-trust-units.html",
+   "closing_date": "2026-12-17",
+   "lockup_days": null,
+   "banks": [
+    {
+     "bank": "CIBC",
+     "role": "Lead-left bookrunner"
+    },
+    {
+     "bank": "TD",
+     "role": "Joint bookrunner"
+    },
+    {
+     "bank": "RBC",
+     "role": "Joint bookrunner"
+    },
+    {
+     "bank": "Scotiabank",
+     "role": "Joint bookrunner"
+    }
+   ],
+   "headline": "Chartwell Retirement Residences (TSX:CSH.UN) agrees to $2.55 billion Revera portfolio deal, $750M unit offering",
+   "method": "auto",
+   "verified": false,
+   "added": "2026-12-14"
   }
  ],
  "processed": [
@@ -158,8 +190,9 @@
   "APOTEX HEALTH CORP. ANNOUNCES CLOSING OF BOUGHT DEAL SECONDARY OFFERING AND CONCURRENT BLOCK TRADE AND EXERCISE OF OVER-ALLOTMENT OPTION IN FULL",
   "Aquitaine Metals launches C$100 million IPO on TSX Venture Exchange",
   "Barrick Mining Updates on American Barrick Gold’s Proposed IPO | B SEC Filing - Form 6-K",
-  "Q-Gold Resources Closes C$5 Million Bought Deal Financing"
+  "Q-Gold Resources Closes C$5 Million Bought Deal Financing",
+  "Chartwell Retirement Residences (TSX:CSH.UN) agrees to $2.55 billion Revera portfolio deal, $750M unit offering"
  ],
- "updated": "2026-12-14 02:50 UTC",
+ "updated": "2026-12-14 03:45 UTC",
  "errors": []
 }

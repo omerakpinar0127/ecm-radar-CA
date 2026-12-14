@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14 02:50 UTC",
+ "updated": "2026-12-14 03:45 UTC",
  "items": [
   {
    "date": "2026-12-12",
@@ -13,6 +13,21 @@
    "banks": [],
    "summary": "Aquitaine Metals launches IPO to fund poly-metallic project in France.",
    "kind": "ipo",
+   "method": "llm",
+   "verified": false
+  },
+  {
+   "date": "2026-12-11",
+   "title": "Chartwell Retirement Residences (TSX:CSH.UN) agrees to $2.55 billion Revera portfolio deal, $750M unit offering",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOOVR5VUFZNTJEWDJJbUd0N0FNU1lSR3NhLWozOFA3V0RhNkxGajh0T2RlNEhsUGJ6RTdob2Zoejd2X1BCRUluQVJXODJRbXVfdWtydHJnRDE4SHpIWG5oMldYdzBQcWk2WFhrOEZnajhYWGthZG9USUczN1RTQ0szSm1ReW1lMjkwbThBVF93aWFfc3B1elBkMkpodUVWQ1FQXzlHTlpWSTRPMnd4MVVpLXdRLTNRUXlaUExodUNPN0xabGw3dlZFU2J6Ylg4YWRLSlpnRg?oc=5",
+   "publisher": "kalkine.ca",
+   "issuer": "Chartwell Retirement Residences",
+   "type": "Marketed offering",
+   "size_cad_m": 750,
+   "upsized": false,
+   "banks": [],
+   "summary": "Agrees to $2.55 billion Revera portfolio deal alongside $750 million unit offering.",
+   "kind": "deal",
    "method": "llm",
    "verified": false
   },
