@@ -1,7 +1,17 @@
 {
- "updated": "2026-12-14 14:46 UTC",
+ "updated": "2026-12-14 15:05 UTC",
  "rule": "Pre-mandate dates only. Finished deals appear as their lock-up expiry, never as the deal itself.",
  "events": [
+  {
+   "date": "2026-11-19",
+   "issuer": "Tamarack Valley Energy",
+   "kind": "M&A closing",
+   "text": "Headwater all-stock arrangement closed; 2027 budget approved at closing (Q3 2026)",
+   "est": false,
+   "reported": true,
+   "source": "https://cdn.prod.website-files.com/6934f67b28cd02ac45442a67/6ae16004abda31945c91987e_Q3%202026%20-%20TVE%20Results%20release%20-%20FINAL2.pdf",
+   "auto": true
+  },
   {
    "date": "2026-11-28",
    "issuer": "Topaz Energy",
@@ -12,6 +22,36 @@
    "source": "https://boereport.com/2026/10/08/tourmaline-and-topaz-announces-the-closing-of-330-6-million-bought-deal-secondary-offering-of-topaz-common-shares/",
    "auto": true,
    "hot": true
+  },
+  {
+   "date": "2026-12-01",
+   "issuer": "Athabasca Oil",
+   "kind": "M&A closing",
+   "text": "Cenovus acquisition of Athabasca expected to close in December 2026 (Q3 2026)",
+   "est": true,
+   "reported": false,
+   "source": "https://boereport.com/2026/10/28/athabasca-oil-reports-2026-third-quarter-results/",
+   "auto": true
+  },
+  {
+   "date": "2026-12-01",
+   "issuer": "Brookfield Corporation",
+   "kind": "M&A closing",
+   "text": "Expected completion of corporate simplification transaction with Brookfield Wealth Solutions (Q3 2026)",
+   "est": false,
+   "reported": true,
+   "source": "https://www.sec.gov/Archives/edgar/data/0001001085/000100108526000030/a2026-q3bninterimreport.htm",
+   "auto": true
+  },
+  {
+   "date": "2026-12-01",
+   "issuer": "Rogers Communications",
+   "kind": "Debt maturity",
+   "text": "Subordinated notes due 2081 first at-par redemption date (Q3 2026)",
+   "est": true,
+   "reported": false,
+   "source": "https://www.sec.gov/Archives/edgar/data/733099/000073309926000019/rci-09302026x6k.htm",
+   "auto": true
   },
   {
    "date": "2026-12-15",
@@ -25,6 +65,36 @@
    "hot": false
   },
   {
+   "date": "2026-12-31",
+   "issuer": "Brookfield Renewable Corp",
+   "kind": "M&A closing",
+   "text": "Colombia 358 MW utility-scale solar acquisition expected to close (34% economic interest) (Q3 2026)",
+   "est": true,
+   "reported": false,
+   "source": "https://www.sec.gov/Archives/edgar/data/1791863/000179186326000016/bepcq32026-ex991.htm",
+   "auto": true
+  },
+  {
+   "date": "2026-12-31",
+   "issuer": "Canadian National Railway",
+   "kind": "Debt maturity",
+   "text": "2026 debt obligations of $1,234M; exact dates not stated (Q3 2026)",
+   "est": true,
+   "reported": false,
+   "source": "https://www.sec.gov/Archives/edgar/data/16868/000001686826000041/0000016868-26-000041-index-headers.html",
+   "auto": true
+  },
+  {
+   "date": "2026-12-31",
+   "issuer": "Magna International",
+   "kind": "M&A closing",
+   "text": "Expect to complete remaining divestitures in fourth quarter 2026 (Q3 2026)",
+   "est": true,
+   "reported": false,
+   "source": "https://www.sec.gov/Archives/edgar/data/749098/000110465926120638/tm2628312d2_ex99-1.htm",
+   "auto": true
+  },
+  {
    "date": "2027-02-25",
    "issuer": "Bird Construction",
    "kind": "Lock-up expiry",
@@ -34,6 +104,16 @@
    "source": "https://www.newswire.ca/news-releases/bird-announces-closing-of-253-million-bought-deal-public-offering-of-common-shares-and-the-exercise-in-full-of-over-allotment-option-897611270.html",
    "auto": true,
    "hot": false
+  },
+  {
+   "date": "2027-03-01",
+   "issuer": "Rogers Communications",
+   "kind": "Debt maturity",
+   "text": "Senior notes due March 2027 maturity (Q3 2026)",
+   "est": true,
+   "reported": false,
+   "source": "https://www.sec.gov/Archives/edgar/data/733099/000073309926000019/rci-09302026x6k.htm",
+   "auto": true
   },
   {
    "date": "2027-03-17",
@@ -47,6 +127,36 @@
    "hot": false
   },
   {
+   "date": "2027-03-31",
+   "issuer": "Energy Fuels",
+   "kind": "M&A closing",
+   "text": "Expected acquisition of VAC, as soon as Q1 2027, subject to successful completion. (Q3 2026)",
+   "est": true,
+   "reported": false,
+   "source": "https://www.sec.gov/Archives/edgar/data/1385849/000138584926000037/efr-20260930.htm",
+   "auto": true
+  },
+  {
+   "date": "2027-04-30",
+   "issuer": "Brookfield Wealth Solutions",
+   "kind": "Debt maturity",
+   "text": "Secured loan due April 2027, $1,000M principal outstanding (Q3 2026)",
+   "est": true,
+   "reported": false,
+   "source": "https://www.sec.gov/Archives/edgar/data/1837429/000183742926000023/bws-09302026x6kexhibit991.htm",
+   "auto": true
+  },
+  {
+   "date": "2027-06-01",
+   "issuer": "Canadian Natural Resources",
+   "kind": "Debt maturity",
+   "text": "$500M revolving credit facility matures (Q3 2026)",
+   "est": true,
+   "reported": false,
+   "source": "https://www.sec.gov/Archives/edgar/data/1017413/000101741326000049/a093020266-kcover.htm",
+   "auto": true
+  },
+  {
    "date": "2027-06-15",
    "issuer": "Aquitaine Metals",
    "kind": "Lock-up expiry",
@@ -56,6 +166,46 @@
    "source": "https://www.bnnbloomberg.ca/press-releases/2026/12/10/aquitaine-metals-launches-initial-public-offering/",
    "auto": true,
    "hot": true
+  },
+  {
+   "date": "2027-06-30",
+   "issuer": "Brookfield Wealth Solutions",
+   "kind": "Debt maturity",
+   "text": "Brookfield Credit Agreement facility matures June 2027, up to $400M (Q3 2026)",
+   "est": true,
+   "reported": false,
+   "source": "https://www.sec.gov/Archives/edgar/data/1837429/000183742926000023/bws-09302026x6kexhibit991.htm",
+   "auto": true
+  },
+  {
+   "date": "2027-10-24",
+   "issuer": "First Majestic Silver",
+   "kind": "Shelf expiry",
+   "text": "25-month base shelf period running from September 24, 2025 receipt date. (Q3 2026)",
+   "est": true,
+   "reported": false,
+   "source": "https://www.sec.gov/Archives/edgar/data/1308648/000162828026070594/ag-2026q3ceoxex993.htm",
+   "auto": true
+  },
+  {
+   "date": "2027-12-01",
+   "issuer": "Canadian Natural Resources",
+   "kind": "Debt maturity",
+   "text": "$4,000M fully drawn non-revolving term credit facility matures (Q3 2026)",
+   "est": true,
+   "reported": false,
+   "source": "https://www.sec.gov/Archives/edgar/data/1017413/000101741326000049/a093020266-kcover.htm",
+   "auto": true
+  },
+  {
+   "date": "2028-05-30",
+   "issuer": "Colliers International",
+   "kind": "Debt maturity",
+   "text": "Senior Notes due 2028 (€210,000) maturity date (Q3 2026)",
+   "est": false,
+   "reported": true,
+   "source": "https://www.sec.gov/Archives/edgar/data/913353/000117184326007335/exh_991.htm",
+   "auto": true
   }
  ]
 }
