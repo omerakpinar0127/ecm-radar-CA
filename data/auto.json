@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14 21:28 UTC",
+ "updated": "2026-12-14 22:21 UTC",
  "items": [
   {
    "date": "2026-12-14",
@@ -28,6 +28,21 @@
    "banks": [],
    "summary": "Barrick Mining stock files IPO amendment for American Barrick, per ad-hoc-news.de.",
    "kind": "ipo",
+   "method": "llm",
+   "verified": false
+  },
+  {
+   "date": "2026-12-13",
+   "title": "Southern Cross Gold to Undertake a US$150 Million Equity Raising as Part of an Anticipated US$300 Million Funding Package",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPdzJJRV9HOHpwZUxWX3lneVhTU2kxN2JBQU95bFcyQlhVY0xPQ1hTLTBldEpGQ3VFN2xtTnhBeHRCcTQ5TlBfaDZUQXJFOFZBMW42RWI1RTk5RFVfbV9TLS04ZUpqV2oycWRsNzB2aHNpQ0hndW1sRTJ6cEpKTUZqLWRjRXM0bVhr?oc=5",
+   "publisher": "Yahoo! Finance Canada",
+   "issuer": "Southern Cross Gold",
+   "type": "Other",
+   "size_cad_m": null,
+   "upsized": false,
+   "banks": [],
+   "summary": "Southern Cross Gold plans a US$150 million equity raising as part of an anticipated US$300 million funding package.",
+   "kind": "deal",
    "method": "llm",
    "verified": false
   },
