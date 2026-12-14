@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14 13:50 UTC",
+ "updated": "2026-12-14 14:46 UTC",
  "items": [
   {
    "date": "2026-12-14",
@@ -58,6 +58,21 @@
    "banks": [],
    "summary": "Aquitaine Metals launches IPO to fund poly-metallic project in France.",
    "kind": "ipo",
+   "method": "llm",
+   "verified": false
+  },
+  {
+   "date": "2026-12-11",
+   "title": "Arxis Announces Full Exercise of Underwriters' Option to Purchase Additional Shares",
+   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPV2dKbkx2WVJHQ3RGd3E3T3hzTWQ1cXZvY1QxWk11Qkt5ZGtkX2YxcVRMRnpPb0VPNGtKT3VqQnZzaVYwUEZ2X1dDekNVc0Q4YXF0aXF3aU5OLTBrMG1QUjExZmgtTEFMcU1CRll2bzRwQ2pSUktCYWtKSWwzTjBqanpkLVZfRndadzFpTE96RFZMR3NsaGxIQUo4SzROWTZWeF9DVEVob3REUWRCWE9TS3NoWjJoX3hIWV9KZWFSdF92NjVHNGFibTYxaU41cnhlcHAyeFpGaXVYUTA?oc=5",
+   "publisher": "TradingView",
+   "issuer": "Arxis",
+   "type": "Other",
+   "size_cad_m": null,
+   "upsized": false,
+   "banks": [],
+   "summary": "Arxis announces full exercise of underwriters' option to purchase additional shares.",
+   "kind": "deal",
    "method": "llm",
    "verified": false
   },
