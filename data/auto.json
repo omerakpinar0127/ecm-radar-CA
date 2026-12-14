@@ -1,6 +1,36 @@
 {
- "updated": "2026-12-14 11:58 UTC",
+ "updated": "2026-12-14 12:54 UTC",
  "items": [
+  {
+   "date": "2026-12-14",
+   "title": "Q-Gold Resources Ltd. (TSXV:QGR) Closes C$5 Million Bought Deal to Fund Quartz Mountain Work",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPeFBfYmJuYUZRTXk3MUR3QkVtVHZmVVFXUEZTUVRkbGREc1FkeUdMRUh2YmQ1NUw5Y2tmWi1WSDVkMy1sOWk1X3B2LW1OLTJsUGFlXzBzdDBwd1lFSjVRa29DMWdTOGRvWS1FdEpxc0cyUG9VVXZKaEoxaHpmdnRHMXZEcEhsSzdJWmZpRERvV19EYlBzTkpCZXNINXluNDVVZ2FBa1NBaGptWV82bzZ3QXg3dUVvYlJzc1E?oc=5",
+   "publisher": "kalkine.ca",
+   "issuer": "Q-Gold Resources Ltd.",
+   "type": "Bought deal",
+   "size_cad_m": 5,
+   "upsized": false,
+   "banks": [],
+   "summary": "Q-Gold Resources closes C$5 million bought deal to fund Quartz Mountain work.",
+   "kind": "deal",
+   "method": "llm",
+   "verified": false
+  },
+  {
+   "date": "2026-12-14",
+   "title": "Barrick Mining stock files IPO amendment for American Barrick",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOMVZNZGFSSS00S0JiSDZaSUlFdllLZVpVTDVqVUNPLWJlZFdnTGY0MkFqcUZKRm1zc0NiNVItYXVJUE11TUtzYnRiMjJxaWp2OWVXbnppaFE0OGZtNmt3OFdDbi1Selp1dXA0WENHazM3bWZuZHprWl9vdk9zVy1feHN3QlVXQkNrTERwLVBEOEhKMHdqcVpwcEpOYXVrZGlVbXlFNTV0blVlb3FuVEJsdVMwbFE1M3F2N1N2X1B2ZFJ5dw?oc=5",
+   "publisher": "ad-hoc-news.de",
+   "issuer": "Barrick Mining",
+   "type": "IPO filing",
+   "size_cad_m": null,
+   "upsized": false,
+   "banks": [],
+   "summary": "Barrick Mining stock files IPO amendment for American Barrick, per ad-hoc-news.de.",
+   "kind": "ipo",
+   "method": "llm",
+   "verified": false
+  },
   {
    "date": "2026-12-13",
    "title": "Lotus Creek Exploration Inc. (TSXV:LTC) Closes an Equity Financing for Wilson Creek Expansion",
