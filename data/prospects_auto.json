@@ -1559,6 +1559,36 @@
    "verified": false,
    "first_seen": "2026-12-13",
    "last_seen": "2026-12-13"
+  },
+  {
+   "name": "Perpetua Resources",
+   "tsx": "PPTA",
+   "sector": "Mining / Gold & antimony",
+   "owner": "",
+   "status": "Auto",
+   "trigger_type": "Capex funding need",
+   "trigger": "Filing shows a large unfunded project capex need and project financing (EXIM loan, possible equity) not yet fully secured, so an equity raise is plausible within 12 months. Not quantified in the excerpts, so the gap is uncertain.",
+   "product": "Primary follow-on",
+   "size_cad_m": null,
+   "timing": "Before FID targeted Q1 2027",
+   "angle": "Project capex of about $2.6B exceeds cash on hand; filing cites possible additional equity alongside project debt and EXIM financing.",
+   "confidence": "medium",
+   "sources": [
+    "https://www.sec.gov/Archives/edgar/data/1526243/000110465926127248/ppta-20260930x10q.htm"
+   ],
+   "evidence": [
+    {
+     "date": "2026-11-13",
+     "text": "Q3 2026 results / MD&A: Filing shows a large unfunded project capex need and project financing (EXIM loan, possible equity) not yet fully secured, so an equity raise is plausible within 12 months. Not quantified in the excerpts, so the gap is uncertain.",
+     "link": "https://www.sec.gov/Archives/edgar/data/1526243/000110465926127248/ppta-20260930x10q.htm"
+    }
+   ],
+   "relationships": [],
+   "auto": true,
+   "verified": false,
+   "first_seen": "2026-12-14",
+   "last_seen": "2026-12-14",
+   "origin": "earnings"
   }
  ],
  "seen": {
