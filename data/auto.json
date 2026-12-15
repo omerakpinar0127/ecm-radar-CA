@@ -1,6 +1,21 @@
 {
- "updated": "2026-12-15 19:26 UTC",
+ "updated": "2026-12-15 20:21 UTC",
  "items": [
+  {
+   "date": "2026-12-15",
+   "title": "BG Gold Closes $4.0 Million Brokered Flow-Through Private Placement",
+   "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQdUNKOEpiX3l3R01vV0lVcDIyTndJMl9UVWxhSWg1VDJnNFlWblZlMzZJZHAySGNhRWl3dEswek5LTk9qaVJpR2o0SXZTZEpSeEYza0VPTXppdDJyWFdSVGhuZFJLWXBpWVdNSzB4Vml2R3ZWMUR4X00wR01LYU5yU0YtM3BwTlNPQjdMdDFqSzhSTnh1d3lsWTVGZW9OUkZBSjZKUUJ4Z1NfcWJyTjMtSFhYOHBlSEtvSVM4NDh3NWhuQnQzSE11YXhFb1RLMFhmSU5WZndRcERPT3NWbkY4SXloRkp4QVRrMGpBRVlpMGN4WTlVR1p4SXh2RUFXUHBzNmc?oc=5",
+   "publisher": "Junior Mining Network",
+   "issuer": "BG Gold",
+   "type": "Private placement",
+   "size_cad_m": 4.0,
+   "upsized": false,
+   "banks": [],
+   "summary": "Closes $4.0 million brokered flow-through private placement.",
+   "kind": "ipo",
+   "method": "llm",
+   "verified": false
+  },
   {
    "date": "2026-12-15",
    "title": "BMM: Blue Moon Metals plans $30M private placement at $3.00 a share",
