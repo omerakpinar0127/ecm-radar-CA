@@ -1,6 +1,21 @@
 {
- "updated": "2026-12-15 17:44 UTC",
+ "updated": "2026-12-15 18:30 UTC",
  "items": [
+  {
+   "date": "2026-12-15",
+   "title": "BMM: Blue Moon Metals plans $30M private placement at $3.00 a share",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxORFZoSmhfVjJ5VDJhT2VRVGo1a2JNN1QzYlRmUy1CZXRkcUcyUTBqYXRLM0RUbGJ1N0djZmQtZlRsZGlUTi04UnA5MGhZREttY3RZMFAwVFlqT2I3RGhzUXFjTDhRQnpkYXFISHRBczk5MEZmZWQ3alYya3FDRm80cVNnTFZQUklL?oc=5",
+   "publisher": "Quantisnow",
+   "issuer": "Blue Moon Metals",
+   "type": "Private placement",
+   "size_cad_m": 30,
+   "upsized": false,
+   "banks": [],
+   "summary": "Blue Moon Metals plans $30M private placement at $3.00 a share.",
+   "kind": "deal",
+   "method": "llm",
+   "verified": false
+  },
   {
    "date": "2026-12-15",
    "title": "Blue Moon Metals Expands Bought Deal Private Placement to C$55 Million Fueled by Robust Investor Interest",
