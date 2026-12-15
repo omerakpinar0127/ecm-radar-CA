@@ -183,6 +183,26 @@
    "method": "auto",
    "verified": false,
    "added": "2026-12-14"
+  },
+  {
+   "issuer": "Blue Moon Metals Inc.",
+   "date": "2026-12-15",
+   "event": "Equity offering",
+   "size": "$30 million",
+   "upsized": false,
+   "source": "https://www.newswire.ca/news-releases/blue-moon-metals-announces-30-million-bought-deal-private-placement-of-common-shares-813350745.html",
+   "closing_date": "2026-12-22",
+   "lockup_days": null,
+   "banks": [
+    {
+     "bank": "ATB Cormark",
+     "role": "Lead-left bookrunner"
+    }
+   ],
+   "headline": "BLUE MOON METALS ANNOUNCES $30 MILLION BOUGHT DEAL PRIVATE PLACEMENT OF COMMON SHARES",
+   "method": "auto",
+   "verified": false,
+   "added": "2026-12-15"
   }
  ],
  "processed": [
@@ -193,8 +213,9 @@
   "Q-Gold Resources Closes C$5 Million Bought Deal Financing",
   "Chartwell Retirement Residences (TSX:CSH.UN) agrees to $2.55 billion Revera portfolio deal, $750M unit offering",
   "Q-Gold Resources Ltd. (TSXV:QGR) Closes C$5 Million Bought Deal to Fund Quartz Mountain Work",
-  "Barrick Mining stock files IPO amendment for American Barrick"
+  "Barrick Mining stock files IPO amendment for American Barrick",
+  "BLUE MOON METALS ANNOUNCES $30 MILLION BOUGHT DEAL PRIVATE PLACEMENT OF COMMON SHARES"
  ],
- "updated": "2026-12-15 12:43 UTC",
+ "updated": "2026-12-15 13:38 UTC",
  "errors": []
 }

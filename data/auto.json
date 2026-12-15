@@ -1,6 +1,21 @@
 {
- "updated": "2026-12-15 12:43 UTC",
+ "updated": "2026-12-15 13:38 UTC",
  "items": [
+  {
+   "date": "2026-12-15",
+   "title": "BLUE MOON METALS ANNOUNCES $30 MILLION BOUGHT DEAL PRIVATE PLACEMENT OF COMMON SHARES",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOWTkzT0MyOXEtUTJ4QzNuc21tLVN4WU00SURrTTg3dzViaFJqYktVdmxsU0U3VlNWb0JJNDBBZ0RraGcxOFUwdUNPQ1BsakFJRnJ2VGJ3dXZFU3B4X19seFhhTUJ0TzB3OTZtQmJ5SGVwMTdjd3J6ZUljaC1PVG5FaWNsN1VRd0JtQUYwS0x3T0R4cGdKQVdGU2NCSEdkV2pWZTFjbm9xWGdNdw?oc=5",
+   "publisher": "Quantisnow",
+   "issuer": "Blue Moon Metals",
+   "type": "Bought deal",
+   "size_cad_m": 30,
+   "upsized": false,
+   "banks": [],
+   "summary": "Announces $30 million bought deal private placement of common shares.",
+   "kind": "deal",
+   "method": "llm",
+   "verified": false
+  },
   {
    "date": "2026-12-15",
    "title": "Nicola Mining (NASDAQ: NICM) completes US$6.9M ADS and warrant raise",
