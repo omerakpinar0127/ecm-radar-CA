@@ -1,6 +1,21 @@
 {
- "updated": "2026-12-15 20:21 UTC",
+ "updated": "2026-12-15 20:31 UTC",
  "items": [
+  {
+   "date": "2026-12-15",
+   "title": "Blue Moon Metals upsizes bought deal private placement to C$55M",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPUF9IMmpxRnBmb3pFSDczTEZ3b1h4Mzd5MllDTmxHcEpuSFpMMmJEX1RpUDc5MlJoX3F2R3NZQmF3dTdyTlpvWXgzWUs5eDBCVUdfNzB5N1Q1bTFIREs4OFd6dkdPVnFYVjZJMU1vMUdrYmpJel9BcHpTODBsdkUzeHMtOG1TbW5HR0UxTEZCRXZfS0ZNbGJXNWxyR2VlcVdOLWtaOW1wVmVza1lhcEF0T2JB?oc=5",
+   "publisher": "TipRanks",
+   "issuer": "Blue Moon Metals",
+   "type": "Private placement",
+   "size_cad_m": 55,
+   "upsized": true,
+   "banks": [],
+   "summary": "Blue Moon Metals upsized its bought deal private placement to C$55 million.",
+   "kind": "deal",
+   "method": "llm",
+   "verified": false
+  },
   {
    "date": "2026-12-15",
    "title": "BG Gold Closes $4.0 Million Brokered Flow-Through Private Placement",
