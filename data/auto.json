@@ -1,6 +1,21 @@
 {
- "updated": "2026-12-15 22:28 UTC",
+ "updated": "2026-12-15 23:23 UTC",
  "items": [
+  {
+   "date": "2026-12-15",
+   "title": "Blue Moon Metals Announces $30 Million Bought Deal Private Placement",
+   "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPdmxJaWNvT184Qzg5Tk5EQmhJMkdjeFVSVktpR1lLSHlJbUQ3STFNTjdORlVKOG9wTXZYTV9LbXBmMXp0bjBQMUFjZURrMU5DQXJLRzc4M2EwV0h6N3dpeGlyREw4Sm1yOTNkdkVoYlFvZnpaUUVtWXctYXBGNl9pZFd6M05KWF9HaWdYTzBKclN2QS13T0Fmc29QX3JGRnQ3RVJJVF9NR3dxQk8tSTdGekVtaGVZMTRScTk1X01XdHR5N3ZrajY4Y3VMTXI5cDM0QndQUExKbDBOZlJpYklqWEllLTdSZ0V0MHZHVmJWYjhFVWFSZ04yQg?oc=5",
+   "publisher": "TipRanks",
+   "issuer": "Blue Moon Metals",
+   "type": "Bought deal",
+   "size_cad_m": 30,
+   "upsized": false,
+   "banks": [],
+   "summary": "Announces $30 million bought deal private placement.",
+   "kind": "deal",
+   "method": "llm",
+   "verified": false
+  },
   {
    "date": "2026-12-15",
    "title": "Blue Moon Metals upsizes bought deal private placement to C$55M",
