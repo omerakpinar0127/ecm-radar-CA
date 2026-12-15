@@ -203,6 +203,34 @@
    "method": "auto",
    "verified": false,
    "added": "2026-12-15"
+  },
+  {
+   "issuer": "Elevate Service Group Inc.",
+   "date": "2026-12-15",
+   "event": "Equity offering",
+   "size": "$18,000,000",
+   "upsized": true,
+   "source": "https://finance.yahoo.com/markets/stocks/articles/elevate-group-announces-closing-18-134400650.html",
+   "closing_date": "2026-12-15",
+   "lockup_days": null,
+   "banks": [
+    {
+     "bank": "Beacon",
+     "role": "Lead-left bookrunner"
+    },
+    {
+     "bank": "Raymond James",
+     "role": "Co-manager"
+    },
+    {
+     "bank": "Canaccord",
+     "role": "Co-manager"
+    }
+   ],
+   "headline": "Elevate Service Group Announces Closing of $18 Million Bought Deal LIFE Offering",
+   "method": "auto",
+   "verified": false,
+   "added": "2026-12-15"
   }
  ],
  "processed": [
@@ -214,8 +242,10 @@
   "Chartwell Retirement Residences (TSX:CSH.UN) agrees to $2.55 billion Revera portfolio deal, $750M unit offering",
   "Q-Gold Resources Ltd. (TSXV:QGR) Closes C$5 Million Bought Deal to Fund Quartz Mountain Work",
   "Barrick Mining stock files IPO amendment for American Barrick",
-  "BLUE MOON METALS ANNOUNCES $30 MILLION BOUGHT DEAL PRIVATE PLACEMENT OF COMMON SHARES"
+  "BLUE MOON METALS ANNOUNCES $30 MILLION BOUGHT DEAL PRIVATE PLACEMENT OF COMMON SHARES",
+  "Elevate Service Group Announces Closing of $18 Million Bought Deal LIFE Offering",
+  "Blue Moon Metals Announces $30 Million Bought Deal Financing to Propel Four Key Projects"
  ],
- "updated": "2026-12-15 13:38 UTC",
+ "updated": "2026-12-15 14:33 UTC",
  "errors": []
 }
