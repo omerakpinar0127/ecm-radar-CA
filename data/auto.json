@@ -1,6 +1,36 @@
 {
- "updated": "2026-12-15 23:23 UTC",
+ "updated": "2026-12-16 00:19 UTC",
  "items": [
+  {
+   "date": "2026-12-15",
+   "title": "Aquitaine Metals Announces Pricing of Initial Public Offering",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNbHFqUHFWMkc4dnVOSnFJNzVvN3liQXVHdUZ5OXBmN0I1NEc5LUlaSEZ5VzZKZ2J2MmJiNE5tVFYzdXZFNVhzQXRzY3ZmTzZDSWtPeEwxR3gyQ05MblNvMjhRWE1ocTd6YllnY2dpWDBDeTNzUkJxSGZsZDYyZ3J1TnRPcGZVamgza0JMdmhVWHhfRzRnRXlYZlFRQUdnS3VGV0xDWmRUSmdWOE5oR0MtSkdSUUtrWHdEcUNnY0tXYjFRY3R5SnZGR0RfYmVHcDRX0gHWAUFVX3lxTE9Qby1oczJobTlUWTdIQXdwVWg5alJyQzYxakVBSkY0b1FKQXd6bmdVbGQ2T0UyM2F4MlNVM1pWeE54c2ZPd2lRTlZROGZyMmlwM1NjTDBSUVZtOTV3WjU2R0VSMDJOTk9xN214cTVXYnF0dm1wcm9NYUEyRzFoSGc5empEOXk0QzBrS3JuN1ZrQXVqZXB6VnE3T1k0V21PU1ZJUU1DLUNnbTB0V3hMOE1mb19PY2cwOFNnRG80SVpWU01PQmNwQWtYX0JLYmZKVU9aTFdycGc?oc=5",
+   "publisher": "The Manila Times",
+   "issuer": "Aquitaine Metals",
+   "type": "IPO",
+   "size_cad_m": null,
+   "upsized": false,
+   "banks": [],
+   "summary": "Aquitaine Metals announced pricing of its initial public offering.",
+   "kind": "deal",
+   "method": "llm",
+   "verified": false
+  },
+  {
+   "date": "2026-12-15",
+   "title": "Bunker Hill Announces Overnight Marketed Public Offering of Units",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOSFFGVjhuQjZGUVdSWTZncFFiY2NQRGZ6ZkxfVHFOUjFwUUpZMDROakc3OWdLSG5tQnlOY1B5YXdlZUFaRFQwNlNfNTdUWlRoanl5R0Z2WDRoazRtaW1TdEFUWWp6VmVVZHRYWGFZU1pIMkF4RmUwWVp6UzJFaHdRelBmZzRXTV9hUXR2d01FUl81SDZ2Zy1MbjlrTG5mbmg3OGRwa19wbGZ4QTB5TlJLV3Rwejc2aUlIYkc4MUczakxLLWpJTjV5YjNtblZBZlQ4VEM1QmxR0gHbAUFVX3lxTE00WFVBcHlMdzE0N2w0Z3FTak9oTjFnZzBncm1tMG9JVGNlXzFwYTZwY3RMa2RVT2J5S20xWWo4YUxqOEF3Y0JpVWxILU41SUgtcmVvNWt1WTVuQzdSNW1GTkxkaHFVbDhiUmNxVmdCSHB1UTVYV1hfMlJ0U1JWemhvTHpoR2N4VjFZeVoxdlF5ZnpSQjRPWjY3OW5odU9ZYzJia2M3UWlla1E1Yjg3SEFaMG5UZ0FvazFZZDV1ZExEWVdrc0xMVUl6SVJPYWttUUN1cERIUTB5bk9SMA?oc=5",
+   "publisher": "The Manila Times",
+   "issuer": "Bunker Hill Mining",
+   "type": "Marketed offering",
+   "size_cad_m": null,
+   "upsized": false,
+   "banks": [],
+   "summary": "Bunker Hill announced an overnight marketed public offering of units.",
+   "kind": "deal",
+   "method": "llm",
+   "verified": false
+  },
   {
    "date": "2026-12-15",
    "title": "Blue Moon Metals Announces $30 Million Bought Deal Private Placement",

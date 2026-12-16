@@ -231,6 +231,58 @@
    "method": "auto",
    "verified": false,
    "added": "2026-12-15"
+  },
+  {
+   "issuer": "Aquitaine Metals Corp.",
+   "date": "2026-12-15",
+   "event": "IPO",
+   "size": "approximately C$100 million",
+   "upsized": false,
+   "source": "https://www.globenewswire.com/news-release/2026/12/15/3422153/0/en/aquitaine-metals-announces-pricing-of-initial-public-offering.html",
+   "closing_date": "2026-12-22",
+   "lockup_days": null,
+   "banks": [
+    {
+     "bank": "BMO",
+     "role": "Lead-left bookrunner"
+    },
+    {
+     "bank": "Canaccord",
+     "role": "Joint bookrunner"
+    }
+   ],
+   "headline": "Aquitaine Metals Announces Pricing of Initial Public Offering",
+   "method": "auto",
+   "verified": false,
+   "added": "2026-12-16"
+  },
+  {
+   "issuer": "Bunker Hill Silver Corp.",
+   "date": "2026-12-15",
+   "event": "Equity offering",
+   "size": null,
+   "upsized": false,
+   "source": "https://www.globenewswire.com/news-release/2026/12/15/3422229/0/en/bunker-hill-announces-overnight-marketed-public-offering-of-units.html",
+   "closing_date": "2026-12-23",
+   "lockup_days": null,
+   "banks": [
+    {
+     "bank": "Haywood",
+     "role": "Lead-left bookrunner"
+    },
+    {
+     "bank": "Roth Capital",
+     "role": "Joint bookrunner"
+    },
+    {
+     "bank": "Research Capital",
+     "role": "Joint bookrunner"
+    }
+   ],
+   "headline": "Bunker Hill Announces Overnight Marketed Public Offering of Units",
+   "method": "auto",
+   "verified": false,
+   "added": "2026-12-16"
   }
  ],
  "processed": [
@@ -247,8 +299,10 @@
   "Blue Moon Metals Announces $30 Million Bought Deal Financing to Propel Four Key Projects",
   "Blue Moon Metals Expands Bought Deal Private Placement to C$55 Million Fueled by Robust Investor Interest",
   "BLUE MOON METALS ANNOUNCES UPSIZE OF BOUGHT DEAL PRIVATE PLACEMENT TO $55 MILLION",
-  "Blue Moon Metals Announces $30 Million Bought Deal Private Placement"
+  "Blue Moon Metals Announces $30 Million Bought Deal Private Placement",
+  "Aquitaine Metals Announces Pricing of Initial Public Offering",
+  "Bunker Hill Announces Overnight Marketed Public Offering of Units"
  ],
- "updated": "2026-12-15 23:23 UTC",
+ "updated": "2026-12-16 00:19 UTC",
  "errors": []
 }

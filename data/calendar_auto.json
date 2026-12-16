@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15 23:23 UTC",
+ "updated": "2026-12-16 00:19 UTC",
  "rule": "Pre-mandate dates only. Finished deals appear as their lock-up expiry, never as the deal itself.",
  "events": [
   {
@@ -157,13 +157,13 @@
    "auto": true
   },
   {
-   "date": "2027-06-15",
+   "date": "2027-06-20",
    "issuer": "Aquitaine Metals",
    "kind": "Lock-up expiry",
-   "text": "180-day lock-up on the pre-IPO holders from the 2026-12-10 ipo (newswire release) ends; next raise or holder sale possible",
+   "text": "180-day lock-up on the pre-IPO holders from the 2026-12-15 ipo (newswire release) ends; next raise or holder sale possible",
    "est": true,
    "reported": false,
-   "source": "https://www.bnnbloomberg.ca/press-releases/2026/12/10/aquitaine-metals-launches-initial-public-offering/",
+   "source": "https://www.globenewswire.com/news-release/2026/12/15/3422153/0/en/aquitaine-metals-announces-pricing-of-initial-public-offering.html",
    "auto": true,
    "hot": true
   },
