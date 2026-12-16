@@ -1,6 +1,21 @@
 {
- "updated": "2026-12-16 05:51 UTC",
+ "updated": "2026-12-16 06:46 UTC",
  "items": [
+  {
+   "date": "2026-12-16",
+   "title": "1911 GOLD PROVIDES UPDATE ON BROKERED LIFE OFFERING",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNOFAxajc3Und4QVE2TnVWNTdTM3hSeF9kcFVKUS1OX1M5dGxYVFEzelZpc3c3elRjN1RoTkZETUg2MnFZWnVzbV9SdmU4aUVhUktlSV9LSlQtck5zYUc4RFdXMmxERHV4WDROZnh2cUJldE4zaGtiaXVjeFhlZzJhNTdQZEI?oc=5",
+   "publisher": "Yahoo Finance",
+   "issuer": "1911 Gold",
+   "type": "Marketed offering",
+   "size_cad_m": null,
+   "upsized": false,
+   "banks": [],
+   "summary": "1911 Gold provides an update on its brokered LIFE offering.",
+   "kind": "deal",
+   "method": "llm",
+   "verified": false
+  },
   {
    "date": "2026-12-15",
    "title": "Aquitaine Metals Announces Pricing of Initial Public Offering",
