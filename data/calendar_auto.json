@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16 11:54 UTC",
+ "updated": "2026-12-16 12:50 UTC",
  "rule": "Pre-mandate dates only. Finished deals appear as their lock-up expiry, never as the deal itself.",
  "events": [
   {
@@ -92,6 +92,16 @@
    "est": true,
    "reported": false,
    "source": "https://www.sec.gov/Archives/edgar/data/749098/000110465926120638/tm2628312d2_ex99-1.htm",
+   "auto": true
+  },
+  {
+   "date": "2027-02-15",
+   "issuer": "Canadian Natural Resources",
+   "kind": "M&A closing",
+   "text": "Advantage acquisition closing targeted for first quarter 2027 (trigger engine)",
+   "est": true,
+   "reported": false,
+   "source": "https://boereport.com/2026/11/16/canadian-natural-resources-limited-enters-into-agreement-to-acquire-advantage-energy-ltd/",
    "auto": true
   },
   {
