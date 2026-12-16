@@ -1,6 +1,21 @@
 {
- "updated": "2026-12-16 16:46 UTC",
+ "updated": "2026-12-16 16:51 UTC",
  "items": [
+  {
+   "date": "2026-12-16",
+   "title": "Prospectiva Announces Closing of Brokered Private Placement for Gross Proceeds of C$3.7 Million",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOSEJ2ODJncFBBNzdwblRZSkczSVgwUS16aUJ0RjdEcXp4MkhJT3p2WlFMT3hFTC1QRzZEOWw4T2ZVeXQ5amtsWVE3ekpIemZTZ1NUNFZmQWFXM1h2QkRoOFVKMXhJbXptRkxtZHd4eUtNTlRLRjZpZ05Lc3lGdGI2b2I5am5POWFvbjBpVmNfZVRFNFBsdEdjQjRyMA?oc=5",
+   "publisher": "Yahoo! Finance Canada",
+   "issuer": "Prospectiva",
+   "type": "Private placement",
+   "size_cad_m": 3.7,
+   "upsized": false,
+   "banks": [],
+   "summary": "Announces closing of brokered private placement for gross proceeds of C$3.7 million.",
+   "kind": "deal",
+   "method": "llm",
+   "verified": false
+  },
   {
    "date": "2026-12-16",
    "title": "Closing of Secondary Offering and Block Trade Leaves Apotex Health Corp. (TSX:APTX) Without Proceeds as Existing Shareholders Realize About $730 Million",
