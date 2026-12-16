@@ -10,13 +10,14 @@
    "trigger": "Agreed to buy Greenfire (Nov 8) for C$2.7–2.9B incl. ~C$550M net debt: 43–60M new Strathcona shares plus up to ~C$740M cash. WEF (57% of SCR, 72% of GFR) takes stock. Closing early 2027.",
    "product": "Equity (acquisition funding)",
    "size_cad_m": null,
-   "timing": "Around closing, early 2027",
+   "timing": "Greenfire shareholder meeting Jan 12, 2027; closing expected January 2027",
    "angle": "Cash needed for non-WEF holders who elect cash, plus a controlled float (WEF ~57%) that could expand via secondary later. Advisers: Jefferies (special committee) and J.P. Morgan for Strathcona; CIBC and RBC on the Greenfire side.",
    "sources": [
     "https://boereport.com/?p=606847",
     "https://www.worldoil.com/news/2026/11/9/strathcona-to-acquire-greenfire-in-2-1-billion-oil-sands-deal/",
     "https://www.oilandgas360.com/strathcona-to-acquire-greenfire-in-2-1-billion-deal-expanding-canadian-oil-sands-production/",
-    "https://ng.investing.com/news/stock-market-news/strathcona-to-acquire-greenfire-in-2729-billion-deal-93CH-2792397"
+    "https://ng.investing.com/news/stock-market-news/strathcona-to-acquire-greenfire-in-2729-billion-deal-93CH-2792397",
+    "https://www.prnewswire.com/news-releases/strathcona-resources-ltd-announces-agreement-to-acquire-greenfire-resources-ltd-302932925.html"
    ],
    "relationships": [
     {
@@ -54,7 +55,18 @@
     }
    ],
    "first_seen": "2026-12-13",
-   "last_seen": "2026-12-13"
+   "last_seen": "2026-12-13",
+   "check": {
+    "verdict": "partly",
+    "trigger_ok": false,
+    "note": "Facts check out: Nov 8 deal, C$2.7–2.9B, ~C$550M net debt, 43–60M shares, up to C$740M cash, WEF 57%/72%. But shares go to sellers as consideration, and no equity raise was found. Closing is likely January 2027.",
+    "source": "https://www.prnewswire.com/news-releases/strathcona-resources-ltd-announces-agreement-to-acquire-greenfire-resources-ltd-302932925.html",
+    "date": "2026-12-16",
+    "model": "claude-sonnet-5-5"
+   },
+   "original": {
+    "timing": "Around closing, early 2027"
+   }
   },
   {
    "name": "American Barrick Gold",
@@ -65,15 +77,19 @@
    "trigger_type": "IPO filed",
    "trigger": "Filed an S-1 with the SEC (Nov 10) to IPO Barrick's North American gold business; NYSE: ABGC. Renaissance Capital estimates it could raise up to US$6B. Proceeds go to Barrick.",
    "product": "IPO",
-   "size_cad_m": null,
-   "timing": "Targeted end of 2026 / early 2027",
+   "size_cad_m": [
+    8000,
+    8400
+   ],
+   "timing": "Amendment No.1 filed Dec 11, 2026; not yet effective, pricing range not set; likely early 2027, subject to SEC review and markets",
    "angle": "Canadian champion's carve-out with no indication of a TSX listing in the latest filing. Fight for the Canadian tranche / secondary TSX listing.",
    "sources": [
     "https://www.renaissancecapital.com/IPO-Center/News/122666/gold-mining-carve-out-american-barrick-gold-files-for-an-estimated-6",
     "https://www.ctvnews.ca/business/article/barrick-mining-files-ipo-for-a-new-company-to-hold-its-north-american-gold-assets/",
     "https://www.bloomberg.com/news/articles/2026-02-05/barrick-to-spin-off-north-american-gold-assets-through-ipo",
     "https://investingnews.com/barrick-names-gold-spinoff/",
-    "https://www.nasdaq.com/articles/barrick-mining-corporation-announces-amendment-no-1-form-s-1-registration-statement"
+    "https://www.nasdaq.com/articles/barrick-mining-corporation-announces-amendment-no-1-form-s-1-registration-statement",
+    "https://www.sec.gov/Archives/edgar/data/0002162540/000119312526455481/d338869ds1.htm"
    ],
    "relationships": [
     {
@@ -127,7 +143,19 @@
     }
    ],
    "first_seen": "2026-12-13",
-   "last_seen": "2026-12-13"
+   "last_seen": "2026-12-13",
+   "check": {
+    "verdict": "partly",
+    "trigger_ok": true,
+    "note": "Confirmed: S-1 filed Nov 10, NYSE ABGC, proceeds go to Barrick (debt note repayment or dividend), Amendment No.1 filed Dec 11. Not confirmed: US$6B is only a Renaissance estimate, and the S-1 leaves size and price range blank. The claim gives no C$ size and the timing is unsourced.",
+    "source": "https://www.sec.gov/Archives/edgar/data/0002162540/000119312526455481/d338869ds1.htm",
+    "date": "2026-12-16",
+    "model": "claude-sonnet-5-5"
+   },
+   "original": {
+    "size_cad_m": null,
+    "timing": "Targeted end of 2026 / early 2027"
+   }
   },
   {
    "name": "Cadillac Mines",
@@ -142,7 +170,7 @@
     100,
     250
    ],
-   "timing": "After ~Feb 1, 2027 (180-day lock-up from the Aug 5 close); window currently closed (stock well off its high)",
+   "timing": "Not before ~Feb 1, 2027 (180 days from Aug 5 close); speculative, no sell-down announced",
    "angle": "Two levers: remaining selling shareholders after lock-up, and primary equity for development.",
    "sources": [
     "https://www.cadillacmines.com/news/cadillac-mines-corporation-announces-closing-of-upsized-initial-public-offering-and-exercise-of-over-allotment-option-in-full/",
@@ -162,7 +190,18 @@
     }
    ],
    "first_seen": "2026-12-13",
-   "last_seen": "2026-12-13"
+   "last_seen": "2026-12-13",
+   "check": {
+    "verdict": "partly",
+    "trigger_ok": false,
+    "note": "Close on Aug 5, 2026 and the C$250.03M secondary (incl. over-allotment) are confirmed, as is Lassonde's 13.18% stake. The C$385M was the base size; total closed was ~C$440M. Only Agnico's 180-day lock-up is sourced. The C$100-250M size is speculative.",
+    "source": "https://www.cadillacmines.com/news/cadillac-mines-corporation-announces-closing-of-upsized-initial-public-offering-and-exercise-of-over-allotment-option-in-full/",
+    "date": "2026-12-16",
+    "model": "claude-sonnet-5-5"
+   },
+   "original": {
+    "timing": "After ~Feb 1, 2027 (180-day lock-up from the Aug 5 close); window currently closed (stock well off its high)"
+   }
   },
   {
    "name": "Topaz Energy",
@@ -177,11 +216,12 @@
     200,
     250
    ],
-   "timing": "2027",
+   "timing": "No timetable disclosed; the remaining 8.4M shares (~C$240M at ~C$29) would be the entire stake",
    "angle": "Last ~8.4M shares is one clean final block; same Peters & Co. / Scotiabank-led syndicate both times.",
    "sources": [
     "https://boereport.com/2026/10/08/tourmaline-and-topaz-announces-the-closing-of-330-6-million-bought-deal-secondary-offering-of-topaz-common-shares/amp/",
-    "https://www.torys.com/work/2025/10/a41fff27-1195-4f69-90cf-f74a2c89752f"
+    "https://www.torys.com/work/2025/10/a41fff27-1195-4f69-90cf-f74a2c89752f",
+    "https://www.newswire.ca/news-releases/tourmaline-and-topaz-announce-the-closing-of-330-6-million-bought-deal-secondary-offering-of-topaz-common-shares-821576147.html"
    ],
    "relationships": [
     {
@@ -214,7 +254,18 @@
     }
    ],
    "first_seen": "2026-12-13",
-   "last_seen": "2026-12-13"
+   "last_seen": "2026-12-13",
+   "check": {
+    "verdict": "partly",
+    "trigger_ok": false,
+    "note": "Both deals verified (C$230M Oct 2025; C$330.6M Oct 2026, 5.4% left, 'long-term plan'). But Tourmaline says it will hold the rest for investment. No 2027 timing or size is disclosed, so the next sale is speculative.",
+    "source": "https://www.newswire.ca/news-releases/tourmaline-and-topaz-announce-the-closing-of-330-6-million-bought-deal-secondary-offering-of-topaz-common-shares-821576147.html",
+    "date": "2026-12-16",
+    "model": "claude-sonnet-5-5"
+   },
+   "original": {
+    "timing": "2027"
+   }
   },
   {
    "name": "Vale Base Metals",
@@ -1091,7 +1142,8 @@
    "angle": "Pitch a dual-track takeout of the roughly €6.8 billion drawn acquisition facility, with a bond or equity-linked option, to lock in term funding and protect the leverage profile after the Żabka close.",
    "confidence": "medium",
    "sources": [
-    "https://wkzo.com/2026/12/04/exclusive-couche-tard-in-exclusive-talks-to-buy-cumberland-farms/"
+    "https://wkzo.com/2026/12/04/exclusive-couche-tard-in-exclusive-talks-to-buy-cumberland-farms/",
+    "https://finance.yahoo.com/markets/stocks/articles/alimentation-couche-tard-completes-acquisition-155500385.html"
    ],
    "evidence": [
     {
@@ -1114,7 +1166,15 @@
    "auto": true,
    "verified": false,
    "first_seen": "2026-12-13",
-   "last_seen": "2026-12-16"
+   "last_seen": "2026-12-16",
+   "check": {
+    "verdict": "partly",
+    "trigger_ok": false,
+    "note": "Close date (Dec 10), Circle K Polska, 95.58%, PLN 32.00 and ~€6.8B facility drawing all match the release. But no source announces equity. Takeout is likely debt or cash flow, and there is no CAD size.",
+    "source": "https://finance.yahoo.com/markets/stocks/articles/alimentation-couche-tard-completes-acquisition-155500385.html",
+    "date": "2026-12-16",
+    "model": "claude-sonnet-5-5"
+   }
   },
   {
    "name": "OceanaGold",
@@ -1585,11 +1645,12 @@
    "trigger": "Filing shows a large unfunded project capex need and project financing (EXIM loan, possible equity) not yet fully secured, so an equity raise is plausible within 12 months. Not quantified in the excerpts, so the gap is uncertain.",
    "product": "Primary follow-on",
    "size_cad_m": null,
-   "timing": "Before FID targeted Q1 2027",
+   "timing": "Not a defined equity trigger. Watch EXIM loan close, expected Q1 2027, and any cost-overrun or equity-contribution requirement.",
    "angle": "Project capex of about $2.6B exceeds cash on hand; filing cites possible additional equity alongside project debt and EXIM financing.",
    "confidence": "medium",
    "sources": [
-    "https://www.sec.gov/Archives/edgar/data/1526243/000110465926127248/ppta-20260930x10q.htm"
+    "https://www.sec.gov/Archives/edgar/data/1526243/000110465926127248/ppta-20260930x10q.htm",
+    "https://perpetuaresources.com/perpetua-resources-announces-third-quarter-2026-financial-results-and-provides-project-update/"
    ],
    "evidence": [
     {
@@ -1603,7 +1664,18 @@
    "verified": false,
    "first_seen": "2026-12-14",
    "last_seen": "2026-12-14",
-   "origin": "earnings"
+   "origin": "earnings",
+   "check": {
+    "verdict": "partly",
+    "trigger_ok": false,
+    "note": "EXIM $2.9B approved May 21, 2026, closing expected Q1 2027, not yet closed (confirmed). But no equity gap is quantified. Cash $443M plus the $2.9B loan roughly covers ~$3.4B capex. Equity raise is speculative.",
+    "source": "https://perpetuaresources.com/perpetua-resources-announces-third-quarter-2026-financial-results-and-provides-project-update/",
+    "date": "2026-12-16",
+    "model": "claude-sonnet-5-5"
+   },
+   "original": {
+    "timing": "Before FID targeted Q1 2027"
+   }
   },
   {
    "name": "MDA Space",
@@ -1652,7 +1724,8 @@
    "angle": "Cash on hand covers the stated price, so an equity deal only becomes relevant if the bid turns hostile and the purchase price or Vanda's assumed debt and cash needs push funding beyond the roughly $2 billion balance, which makes this a contingent pitch rather than a live mandate.",
    "confidence": "low",
    "sources": [
-    "https://www.ir.bauschhealth.com/news-releases/2026/12-10-2026-130319477"
+    "https://www.ir.bauschhealth.com/news-releases/2026/12-10-2026-130319477",
+    "https://www.prnewswire.com/news-releases/bausch-health-announces-proposal-to-acquire-vanda-pharmaceuticals-for-7-00-per-share-in-an-all-cash-transaction-302962703.html"
    ],
    "evidence": [
     {
@@ -1666,7 +1739,15 @@
    "verified": false,
    "first_seen": "2026-12-16",
    "last_seen": "2026-12-16",
-   "key_dates": []
+   "key_dates": [],
+   "check": {
+    "verdict": "partly",
+    "trigger_ok": false,
+    "note": "Event checks out: $7.00 cash, 66% premium, Nov 30 close, ~$2B cash, no financing condition, Vanda rejection and rights plan. The 'no additional financing' wording isn't in the sources. It's cash-funded, so not an equity trigger.",
+    "source": "https://www.prnewswire.com/news-releases/bausch-health-announces-proposal-to-acquire-vanda-pharmaceuticals-for-7-00-per-share-in-an-all-cash-transaction-302962703.html",
+    "date": "2026-12-16",
+    "model": "claude-sonnet-5-5"
+   }
   },
   {
    "name": "Canadian Natural Resources",
@@ -1685,7 +1766,8 @@
    "angle": "Pitch only as a contingent option: if post-close leverage rises above target or the 100% free-cash-flow buyback policy is revisited, a convertible or primary follow-on could be discussed, since the deal itself is funded without equity.",
    "confidence": "low",
    "sources": [
-    "https://boereport.com/2026/11/16/canadian-natural-resources-limited-enters-into-agreement-to-acquire-advantage-energy-ltd/"
+    "https://boereport.com/2026/11/16/canadian-natural-resources-limited-enters-into-agreement-to-acquire-advantage-energy-ltd/",
+    "https://www.cnrl.com/wp-content/uploads/2026/11/1116-Advantage-Energy-Ltd.-Acquisition.pdf"
    ],
    "evidence": [
     {
@@ -1706,7 +1788,15 @@
      "text": "Advantage acquisition closing targeted for first quarter 2027",
      "est": true
     }
-   ]
+   ],
+   "check": {
+    "verdict": "supported",
+    "trigger_ok": false,
+    "note": "Date, counterparty, C$13.55/share, C$2.255B equity, C$2.53B TEV and Q1 2027 close all match the press release. Funded from cash (C$4.5B at Q3) and bank lines, so no equity need. Not an ECM trigger.",
+    "source": "https://www.cnrl.com/wp-content/uploads/2026/11/1116-Advantage-Energy-Ltd.-Acquisition.pdf",
+    "date": "2026-12-16",
+    "model": "claude-sonnet-5-5"
+   }
   },
   {
    "name": "GFL Environmental",
@@ -7686,19 +7776,17 @@
   }
  },
  "verify_run": {
-  "date": "2026-12-13",
+  "date": "2026-12-16",
   "log": [
-   "TC Energy (Capex funding need): partly - The Nov 16, 2026 release confirms the ~370 km, 48-inch, ~1 Bcf/d, ~$1.2B sanctioned and January 2027 offerings, and no cost is disclosed. But the evidence headline's 12 Dec date, the 'open season' wording and any equity trigger are not supported. This is routine regulated-utility growth, so it is a weak ECM trigger.",
-   "AltaGas (Capex funding need): partly - The 8 Dec 2026 FID, Vopak, 65,000 bbl/d, ~$500M gross ($250M net), early-2030 in-service, $1.9B capital and ~$700M Midstream all check out. But the release funds the program from internal cash flow and EBITDA-backed capacity, so it is not an equity trigger, and C$?M is unsized.",
-   "Cameco (IPO filed): partly - Confidential S-1 on July 31, 2026 is confirmed. Bloomberg's US$50B+ target and 49%/51% split check out; US$24.5B is arithmetic. Analysts at US$30B is unverified (Fool gives a US$30–50B range). Offering size/terms not set. Desjardins 2029 claim not found. It is a US-listed IPO of an affiliate, not a Cameco equity raise.",
-   "Enbridge (Capex funding need): partly - All numbers and dates match the 8-K: $11B growth capital, $12B debt with $9B refinancing, hybrid/recycling/partnerships, 4.5-5.0x, FTC close timing. But it is routine guidance. No equity or convertible is named, and no size is given.",
-   "South Bow (Capex funding need): partly - The South Bow–Bridger Guernsey-to-Cushing project is real, but it was announced June 30, 2026, not Dec 10. The 4.3x leverage is confirmed. The 500k bpd, US$2B, 2027 FID and CFO equity quote are unverified. Equity trigger is speculative, since pre-FID spend is only about $130M.",
-   "Cenovus Energy (Leverage above target): partly - Closing on Dec 3, C$4.3B cash, 31.7M shares, short-term-borrowing funding, C$5.0–5.5B pro forma net debt, C$4B target and C$3.0B Q3 net debt all verified. Equity trigger unsupported: leverage is under 0.5x AFF, buybacks are ongoing, and a base shelf exists but no equity need is stated.",
-   "Emera (Spin-off / carve-out): partly - Event, date, C$14.3B, all-share structure, New ATCO and Sentgraf voting shares are confirmed. Closing by end-2027 wasn't seen in the sources I checked. A spin-out is not a secondary offering, and no size is sourced.",
-   "Hudbay Minerals (Capex funding need): partly - Event and all numbers match Oct 21 release (US$2.07B, $600M, $230M, ~$650M, ~$500M from 2028, $423M Mitsubishi, H2 2029). But funding is already planned, leverage is low, and no equity raise is signalled; routine, not a trigger.",
-   "Rockpoint Gas Storage (Acquisition funding): partly - The proposed decision, unopposed status, 60/40 split, post-Oct 15, 2026 exchange right and next-meeting expectation all check out. No price or size is disclosed. The equity trigger and 12-month timing are speculation, since Rockpoint can settle in shares or cash.",
-   "Keyera (Leverage above target): partly - Q3 release (Nov 10, 2026) confirms deleveraging and a return to target in 2028. The CFO says leverage peaks at year-end 2026. The June 2026 bought deal is real: C$604M including over-allotment, after C$525M announced. The 3.6x leverage and the C$2B liquidity figures were not found. Having no new equity plan makes this routine deleveraging, not an ECM trigger. No size is supported."
+   "Alimentation Couche-Tard (Acquisition funding): partly - Close date (Dec 10), Circle K Polska, 95.58%, PLN 32.00 and ~€6.8B facility drawing all match the release. But no source announces equity. Takeout is likely debt or cash flow, and there is no CAD size.",
+   "Bausch Health (Acquisition funding): partly - Event checks out: $7.00 cash, 66% premium, Nov 30 close, ~$2B cash, no financing condition, Vanda rejection and rights plan. The 'no additional financing' wording isn't in the sources. It's cash-funded, so not an equity trigger.",
+   "Canadian Natural Resources (Acquisition funding): supported - Date, counterparty, C$13.55/share, C$2.255B equity, C$2.53B TEV and Q1 2027 close all match the press release. Funded from cash (C$4.5B at Q3) and bank lines, so no equity need. Not an ECM trigger.",
+   "Perpetua Resources (Capex funding need): partly - EXIM $2.9B approved May 21, 2026, closing expected Q1 2027, not yet closed (confirmed). But no equity gap is quantified. Cash $443M plus the $2.9B loan roughly covers ~$3.4B capex. Equity raise is speculative.",
+   "Strathcona Resources (Acquisition funding): partly - Facts check out: Nov 8 deal, C$2.7–2.9B, ~C$550M net debt, 43–60M shares, up to C$740M cash, WEF 57%/72%. But shares go to sellers as consideration, and no equity raise was found. Closing is likely January 2027.",
+   "American Barrick Gold (IPO filed): partly - Confirmed: S-1 filed Nov 10, NYSE ABGC, proceeds go to Barrick (debt note repayment or dividend), Amendment No.1 filed Dec 11. Not confirmed: US$6B is only a Renaissance estimate, and the S-1 leaves size and price range blank. The claim gives no C$ size and the timing is unsourced.",
+   "Cadillac Mines (Post-IPO supply): partly - Close on Aug 5, 2026 and the C$250.03M secondary (incl. over-allotment) are confirmed, as is Lassonde's 13.18% stake. The C$385M was the base size; total closed was ~C$440M. Only Agnico's 180-day lock-up is sourced. The C$100-250M size is speculative.",
+   "Topaz Energy (Strategic holder sell-down): partly - Both deals verified (C$230M Oct 2025; C$330.6M Oct 2026, 5.4% left, 'long-term plan'). But Tourmaline says it will hold the rest for investment. No 2027 timing or size is disclosed, so the next sale is speculative."
   ],
-  "pending": 3
+  "pending": 18
  }
 }
