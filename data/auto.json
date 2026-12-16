@@ -1,6 +1,36 @@
 {
- "updated": "2026-12-16 18:54 UTC",
+ "updated": "2026-12-16 19:48 UTC",
  "items": [
+  {
+   "date": "2026-12-16",
+   "title": "Bunker Hill Announces Pricing of Overnight Marketed Public Offering of Units",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPQkFtQnZ0ZDJKQUJNZnlseFhkbVJLQ3d0cV82bnBMQTl0SnpMV0FNMW9ib0F0eFJSZHVUa3lCcWtmNWhUNGxLMHEwNXcyZ1R3YURqUkxZcTBjRXpYZGRMbmVRRHlmamVrUm4zSTg5NnRLeHk3VE42MmZDcU5jTWo4ZkZUVURSZUZCSGdQdGdfOWY0VFpvM0NLT2l4Si1HWFhmeWs1NDRJbw?oc=5",
+   "publisher": "Yahoo Finance",
+   "issuer": "Bunker Hill Mining",
+   "type": "Marketed offering",
+   "size_cad_m": null,
+   "upsized": false,
+   "banks": [],
+   "summary": "Bunker Hill announces pricing of an overnight marketed public offering of units.",
+   "kind": "deal",
+   "method": "llm",
+   "verified": false
+  },
+  {
+   "date": "2026-12-16",
+   "title": "Bunker Hill Silver prices public offering at C$1.24 per unit",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNQUVFRi1POWZ5dUxQZjR1d1UzZWkxQjVuX0tua2lGYW9kZDdUSEd4a2xTREtpbGZ1cTZpbnRFdlNEem1BNHZZM1VDWlZsUlFyOFNkVGFaTEZhaVhYeXFsMDh1SlVPVG1WaVNacWZic2VldU9ncG85R0NUSENxb096WloxLUtVMkpWUjltS2hqb3J0MDE4cmpzSXhGdnJEblFxTi05dEhwcnNwZFNVenRETmZHSEIxbnVob1U3RnNNLS0?oc=5",
+   "publisher": "StreetInsider",
+   "issuer": "Bunker Hill Silver",
+   "type": "Marketed offering",
+   "size_cad_m": null,
+   "upsized": false,
+   "banks": [],
+   "summary": "Bunker Hill Silver prices public offering of units at C$1.24 per unit.",
+   "kind": "deal",
+   "method": "llm",
+   "verified": false
+  },
   {
    "date": "2026-12-16",
    "title": "Prospectiva Announces Closing of Brokered Private Placement for Gross Proceeds of C$3.7 Million",

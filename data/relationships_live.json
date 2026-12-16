@@ -311,6 +311,34 @@
    "method": "auto",
    "verified": false,
    "added": "2026-12-16"
+  },
+  {
+   "issuer": "Bunker Hill Silver Corp.",
+   "date": "2026-12-16",
+   "event": "Equity offering",
+   "size": "C$14,100,040",
+   "upsized": false,
+   "source": "https://www.financialcontent.com/article/gnwcq-2026-12-16-bunker-hill-announces-pricing-of-overnight-marketed-public-offering-of-units",
+   "closing_date": "2026-12-23",
+   "lockup_days": null,
+   "banks": [
+    {
+     "bank": "Haywood",
+     "role": "Lead-left bookrunner"
+    },
+    {
+     "bank": "Research Capital",
+     "role": "Joint bookrunner"
+    },
+    {
+     "bank": "Roth",
+     "role": "Joint bookrunner"
+    }
+   ],
+   "headline": "Bunker Hill Announces Pricing of Overnight Marketed Public Offering of Units",
+   "method": "auto",
+   "verified": false,
+   "added": "2026-12-16"
   }
  ],
  "processed": [
@@ -333,8 +361,10 @@
   "1911 GOLD PROVIDES UPDATE ON BROKERED LIFE OFFERING",
   "Bunker Hill Silver to Launch Overnight Marketed Offering of Units",
   "Groupe LSL Pharma Inc. (TSXV:LSL) Launches Brokered LIFE Unit Offering of Up to $6 Million",
-  "Closing of Secondary Offering and Block Trade Leaves Apotex Health Corp. (TSX:APTX) Without Proceeds as Existing Shareholders Realize About $730 Million"
+  "Closing of Secondary Offering and Block Trade Leaves Apotex Health Corp. (TSX:APTX) Without Proceeds as Existing Shareholders Realize About $730 Million",
+  "Bunker Hill Announces Pricing of Overnight Marketed Public Offering of Units",
+  "Bunker Hill Silver prices public offering at C$1.24 per unit"
  ],
- "updated": "2026-12-16 18:54 UTC",
+ "updated": "2026-12-16 19:48 UTC",
  "errors": []
 }
