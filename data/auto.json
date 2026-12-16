@@ -1,6 +1,36 @@
 {
- "updated": "2026-12-16 14:58 UTC",
+ "updated": "2026-12-16 15:50 UTC",
  "items": [
+  {
+   "date": "2026-12-16",
+   "title": "Closing of Secondary Offering and Block Trade Leaves Apotex Health Corp. (TSX:APTX) Without Proceeds as Existing Shareholders Realize About $730 Million",
+   "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxNNC0wcU02Z2lZNk1UZmlQdVVnNk5iM0tlMThsOVF0NzRZVUx5WWtMeEM0MEw3Q1k4anI3cHNNT2pTd0xSanYtbU5TT0hiUF9qb1dtOERDZ1dIWWhjcVhsa1UzVXdRZ1lVTjR6bkRKamNRSWE2Rm1QX0ZaaEtyNzMydERrVDJSWG9YdHd6dkVwemtoY1I2cjlLdEhOa19SVDdhekZna1hEVTdwb0FrUFFPYUhNTjFpeEFVQXlieXdzVjF1LVdaTmZEUUk0VTZoenNMbWxhYXdxaFJkeGhQc1hCTFBZd29ZQTdHaGk4UURyZjhreDdObnJkNFRVa29wR0c3UXo3bnVVVFp0TlBjMGhn?oc=5",
+   "publisher": "kalkine.ca",
+   "issuer": "Apotex Health Corp.",
+   "type": "Secondary",
+   "size_cad_m": 730,
+   "upsized": false,
+   "banks": [],
+   "summary": "Secondary offering and block trade closed; existing shareholders realize about $730 million; company receives no proceeds.",
+   "kind": "deal",
+   "method": "llm",
+   "verified": false
+  },
+  {
+   "date": "2026-12-16",
+   "title": "Chartwell Retirement Residences (TSX:CSH.UN) Strikes Roughly $2.55 Billion Agreement for Revera Portfolio, Backed by $750 Million Unit Offering",
+   "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNRkFPZGNudG93RC1xVGdMVUxBd1c2bmxZUl90cWFwcnN2Z0JnenNxcFJBYzRmSzBlUk9vVUk3ekY5Vk5iT2cxei1TeEJWTXNyc0Ixb29oYTlMZmx5NDVpdWFZV3RnT1AwZjB0TEhscjdDVUdaQXgzaE93bXdHM0pEcV9pR3B4R1dwZUdBSERtbDhRTk5iaUVkOWVDMkVBNXVpbEQxZzhsSWk4dmRXWHFhT2ZwVzNXUkhrU192SDJlSFJGUkFIOU5sbk4zbEZEaUJMV2dqYWFrdXNxZXdiT2N2bVY4WUtmZEgxckhjZmdCNjNRQmpDRi1qaEdCSXZRTzVJ?oc=5",
+   "publisher": "kalkine.ca",
+   "issuer": "Chartwell Retirement Residences",
+   "type": "Other",
+   "size_cad_m": 750,
+   "upsized": false,
+   "banks": [],
+   "summary": "Chartwell agrees to roughly $2.55 billion Revera portfolio deal, backed by $750 million unit offering.",
+   "kind": "deal",
+   "method": "llm",
+   "verified": false
+  },
   {
    "date": "2026-12-16",
    "title": "Groupe LSL Pharma Inc. (TSXV:LSL) Launches Brokered LIFE Unit Offering of Up to $6 Million",
