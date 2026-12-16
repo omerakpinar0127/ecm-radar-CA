@@ -283,6 +283,34 @@
    "method": "auto",
    "verified": false,
    "added": "2026-12-16"
+  },
+  {
+   "issuer": "LSL Pharma Group Inc.",
+   "date": "2026-12-09",
+   "event": "Equity offering",
+   "size": "up to $6,000,000 gross proceeds (before any Agents' Option)",
+   "upsized": false,
+   "source": "https://www.newsfilecorp.com/release/328021/LSL-Pharma-Group-Announces-Brokered-LIFE-Offering-of-Units-for-Gross-Proceeds-of-up-to-6-Million",
+   "closing_date": "2026-12-18",
+   "lockup_days": null,
+   "banks": [
+    {
+     "bank": "Research Capital",
+     "role": "Lead-left bookrunner"
+    },
+    {
+     "bank": "Ventum",
+     "role": "Co-manager"
+    },
+    {
+     "bank": "Canaccord",
+     "role": "Co-manager"
+    }
+   ],
+   "headline": "Groupe LSL Pharma Inc. (TSXV:LSL) Launches Brokered LIFE Unit Offering of Up to $6 Million",
+   "method": "auto",
+   "verified": false,
+   "added": "2026-12-16"
   }
  ],
  "processed": [
@@ -303,8 +331,9 @@
   "Aquitaine Metals Announces Pricing of Initial Public Offering",
   "Bunker Hill Announces Overnight Marketed Public Offering of Units",
   "1911 GOLD PROVIDES UPDATE ON BROKERED LIFE OFFERING",
-  "Bunker Hill Silver to Launch Overnight Marketed Offering of Units"
+  "Bunker Hill Silver to Launch Overnight Marketed Offering of Units",
+  "Groupe LSL Pharma Inc. (TSXV:LSL) Launches Brokered LIFE Unit Offering of Up to $6 Million"
  ],
- "updated": "2026-12-16 14:05 UTC",
+ "updated": "2026-12-16 14:58 UTC",
  "errors": []
 }
