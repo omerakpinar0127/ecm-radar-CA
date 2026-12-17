@@ -1,6 +1,21 @@
 {
- "updated": "2026-12-17 20:50 UTC",
+ "updated": "2026-12-17 21:45 UTC",
  "items": [
+  {
+   "date": "2026-12-17",
+   "title": "LIS Technologies Announces Closing of its Initial Public Offering",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOczdGNXk4MnRnOW4xVFdycG52ZkFYcTI3YjA3MFQ1YkVLRXZ1TzIxMWdPNzVuc2F0UkhjQUdiZ0VFcWxvbEhKdmgtblBsekFfcUtkWExDdWZPOXJQaFZ0RjJXTzhNQW1QS2JvbU5ZdFlha2tBT3NSUU1RUXNtUnB4dEpNeGJ3TG9JTWZfRWNlTmk1SmNrZVpCU3ZkOHVjN0o1ZF8wZGNpTUJ5c0txOGc?oc=5",
+   "publisher": "TMX Newsfile",
+   "issuer": "LIS Technologies",
+   "type": "IPO",
+   "size_cad_m": null,
+   "upsized": false,
+   "banks": [],
+   "summary": "Announces closing of its initial public offering, per TMX Newsfile release.",
+   "kind": "ipo",
+   "method": "llm",
+   "verified": false
+  },
   {
    "date": "2026-12-17",
    "title": "Apotex Health Corp. (TSX:APTX) Close Secondary And Block Trade",

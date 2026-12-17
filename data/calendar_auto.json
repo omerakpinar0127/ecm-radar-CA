@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17 20:50 UTC",
+ "updated": "2026-12-17 21:45 UTC",
  "rule": "Pre-mandate dates only. Finished deals appear as their lock-up expiry, never as the deal itself.",
  "events": [
   {
@@ -175,6 +175,17 @@
    "reported": false,
    "source": "https://www.sec.gov/Archives/edgar/data/1017413/000101741326000049/a093020266-kcover.htm",
    "auto": true
+  },
+  {
+   "date": "2027-06-15",
+   "issuer": "LIS Technologies",
+   "kind": "Lock-up expiry",
+   "text": "180-day lock-up on the pre-IPO holders from the 2026-12-17 ipo (newswire release) ends; next raise or holder sale possible",
+   "est": true,
+   "reported": false,
+   "source": "https://www.globenewswire.com/news-release/2026/12/17/3424037/0/en/lis-technologies-announces-closing-of-its-initial-public-offering.html",
+   "auto": true,
+   "hot": true
   },
   {
    "date": "2027-06-20",

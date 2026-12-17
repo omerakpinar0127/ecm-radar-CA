@@ -375,6 +375,30 @@
    "method": "auto",
    "verified": false,
    "added": "2026-12-17"
+  },
+  {
+   "issuer": "LIS Technologies Inc.",
+   "date": "2026-12-17",
+   "event": "IPO",
+   "size": "total gross proceeds to the Company of $18.6 million",
+   "upsized": false,
+   "source": "https://www.globenewswire.com/news-release/2026/12/17/3424037/0/en/lis-technologies-announces-closing-of-its-initial-public-offering.html",
+   "closing_date": "2026-12-17",
+   "lockup_days": null,
+   "banks": [
+    {
+     "bank": "Titan Partners",
+     "role": "Lead-left bookrunner"
+    },
+    {
+     "bank": "Northland Capital Markets",
+     "role": "Co-manager"
+    }
+   ],
+   "headline": "LIS Technologies Announces Closing of its Initial Public Offering",
+   "method": "auto",
+   "verified": false,
+   "added": "2026-12-17"
   }
  ],
  "processed": [
@@ -403,8 +427,9 @@
   "Apotex Health Corp. (TSX:APTX) Sees SK Capital and Sherfam Trim Stakes as Bought Transaction and Block Trade Close",
   "Bunker Hill Silver Corp. (TSX:BNKR) Taps Owners Overnight to Carry Its Idaho Mine Toward Commercial Output",
   "Blue Moon Metals (BMM) Expands Bought Deal Placement to C$55 Million",
-  "Apotex Health Corp. (TSX:APTX) Close Secondary And Block Trade"
+  "Apotex Health Corp. (TSX:APTX) Close Secondary And Block Trade",
+  "LIS Technologies Announces Closing of its Initial Public Offering"
  ],
- "updated": "2026-12-17 20:50 UTC",
+ "updated": "2026-12-17 21:45 UTC",
  "errors": []
 }
