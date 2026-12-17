@@ -1,6 +1,21 @@
 {
- "updated": "2026-12-17 14:05 UTC",
+ "updated": "2026-12-17 14:56 UTC",
  "items": [
+  {
+   "date": "2026-12-17",
+   "title": "CHARTWELL ANNOUNCES CLOSING OF $862.5 MILLION TRUST UNIT OFFERING",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQUXR6NGdZVHVibFBjWnZ2OTlfaGZBb05oamRRa2RLZEk3RWg4M2d2cXRVMHlYX0ZBWkk0WXNkNXJfaWc2bzNCVXNNdzU5RGJjYVVtOEllbjRZWEFQWERjLTNJLWttLXp5b2ZYa0NGcllROTR5LXNSRzBqWXB2cmF5X3l3NFFTX0VUMG5qQ0NlYjdwR2NXOEE?oc=5",
+   "publisher": "Financial Times",
+   "issuer": "Chartwell Retirement Residences",
+   "type": "Other",
+   "size_cad_m": 862.5,
+   "upsized": false,
+   "banks": [],
+   "summary": "Chartwell announces closing of $862.5 million trust unit offering.",
+   "kind": "deal",
+   "method": "llm",
+   "verified": false
+  },
   {
    "date": "2026-12-17",
    "title": "CSE Moves To Establish SPAC Program",
