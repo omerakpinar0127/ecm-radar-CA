@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17 08:59 UTC",
+ "updated": "2026-12-17 09:55 UTC",
  "items": [
   {
    "date": "2026-12-17",
@@ -162,6 +162,21 @@
    "upsized": false,
    "banks": [],
    "summary": "1911 Gold provides an update on its brokered LIFE offering.",
+   "kind": "deal",
+   "method": "llm",
+   "verified": false
+  },
+  {
+   "date": "2026-12-15",
+   "title": "BLUE MOON METALS、買取型私募増資の規模を5,500万米ドルに拡大することを発表",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOUlVzV3dzOTA4ejhES0lydHFHQTJjcWl6T2Nrb0VVb2ZSYUhUaHgtTS12NUxkZzQ3bDRDM0VSam5Wd1ZMYUVWOFFYZkE5c2VuZFZ3eWJ4Yk1xU0dRbXJ4Yzg4M1h5b3Btb1RFY1hUZ1B5d3lLT2RiSFBXMC1HOEE4Y2VJWlE4X1BjeWhxeUlRWWZpSjYzVWotcTVhRlM4eG0wM3NRTnV0V2lualgxb0xxRzNZOA?oc=5",
+   "publisher": "Moomoo",
+   "issuer": "Blue Moon Metals",
+   "type": "Private placement",
+   "size_cad_m": null,
+   "upsized": true,
+   "banks": [],
+   "summary": "Blue Moon Metals upsizes its private placement to US$55 million.",
    "kind": "deal",
    "method": "llm",
    "verified": false
