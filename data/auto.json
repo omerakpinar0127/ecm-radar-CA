@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17 09:55 UTC",
+ "updated": "2026-12-17 09:56 UTC",
  "items": [
   {
    "date": "2026-12-17",
@@ -162,6 +162,21 @@
    "upsized": false,
    "banks": [],
    "summary": "1911 Gold provides an update on its brokered LIFE offering.",
+   "kind": "deal",
+   "method": "llm",
+   "verified": false
+  },
+  {
+   "date": "2026-12-15",
+   "title": "Blue Moon Metals (BMM) Expands Bought Deal Placement to C$55 Million",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNWENXaHJlMktmc1pMYnpGM3c2Q3pfMzZVa1ZnLTNHN1E3dTZGay1QLVdOeXZLSVVRYV9sSzE3Tjh4ZkhNZXpVNmg1VFg1X1MwRUxLMlhubk1VZGdIdWhKZGJ3NkRCNV9jbVk5RTN3NmdxcUZoMmRpZ0NtN0dvN1hzcHlWMHpuSldKRUxpYUMwRXhyU0NXWEVRXzNmTlNVcjBGcFNJR3JnQQ?oc=5",
+   "publisher": "GuruFocus",
+   "issuer": "Blue Moon Metals",
+   "type": "Bought deal",
+   "size_cad_m": 55,
+   "upsized": true,
+   "banks": [],
+   "summary": "Blue Moon Metals expands its bought deal placement to C$55 million.",
    "kind": "deal",
    "method": "llm",
    "verified": false
