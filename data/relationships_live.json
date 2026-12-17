@@ -339,6 +339,42 @@
    "method": "auto",
    "verified": false,
    "added": "2026-12-16"
+  },
+  {
+   "issuer": "Apotex Health Corp.",
+   "date": "2026-12-07",
+   "event": "Secondary",
+   "size": "approximately $653 million",
+   "upsized": false,
+   "source": "https://stockhouse.com/news/press-releases/2026/12/07/apotex-health-corp-announces-approximately-653-million-bought-deal-secondary",
+   "closing_date": "2026-12-11",
+   "lockup_days": null,
+   "banks": [
+    {
+     "bank": "RBC",
+     "role": "Lead-left bookrunner"
+    },
+    {
+     "bank": "TD",
+     "role": "Joint bookrunner"
+    },
+    {
+     "bank": "Scotiabank",
+     "role": "Joint bookrunner"
+    },
+    {
+     "bank": "BMO",
+     "role": "Joint bookrunner"
+    },
+    {
+     "bank": "Jefferies",
+     "role": "Joint bookrunner"
+    }
+   ],
+   "headline": "Apotex Health Corp. (TSX:APTX) Close Secondary And Block Trade",
+   "method": "auto",
+   "verified": false,
+   "added": "2026-12-17"
   }
  ],
  "processed": [
@@ -366,8 +402,9 @@
   "Bunker Hill Silver prices public offering at C$1.24 per unit",
   "Apotex Health Corp. (TSX:APTX) Sees SK Capital and Sherfam Trim Stakes as Bought Transaction and Block Trade Close",
   "Bunker Hill Silver Corp. (TSX:BNKR) Taps Owners Overnight to Carry Its Idaho Mine Toward Commercial Output",
-  "Blue Moon Metals (BMM) Expands Bought Deal Placement to C$55 Million"
+  "Blue Moon Metals (BMM) Expands Bought Deal Placement to C$55 Million",
+  "Apotex Health Corp. (TSX:APTX) Close Secondary And Block Trade"
  ],
- "updated": "2026-12-17 19:47 UTC",
+ "updated": "2026-12-17 20:42 UTC",
  "errors": []
 }
