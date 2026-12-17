@@ -1,6 +1,21 @@
 {
- "updated": "2026-12-17 13:56 UTC",
+ "updated": "2026-12-17 14:05 UTC",
  "items": [
+  {
+   "date": "2026-12-17",
+   "title": "CSE Moves To Establish SPAC Program",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNYm1DVFRwSVRYY3Y3TENjMnQxUldlTFFxajkzaVdGN3hrQmM4NzN6cDVLSXpVcC1OQXZtbU5wc1N2SWR6TlNPUmV3U2VlZmVYS2I1N0VwR1c4Uzh2OG1rTF8xU2xHNkJ2N2JJekxNSl9FaDFLSlFwbkxpWXZMQncyUE0wUXBHYldpN3g2ZzZQamhTX0xoekN2el90T3RNbC1CSXFVUDd1MTc?oc=5",
+   "publisher": "Legal 500",
+   "issuer": "Canadian Securities Exchange",
+   "type": "IPO signal",
+   "size_cad_m": null,
+   "upsized": false,
+   "banks": [],
+   "summary": "CSE moves to establish a SPAC program on the exchange.",
+   "kind": "ipo",
+   "method": "llm",
+   "verified": false
+  },
   {
    "date": "2026-12-17",
    "title": "Aquitaine Metals Commences Trading on the TSX Venture Exchange and Announces Private Placement with Kinross Gold",
