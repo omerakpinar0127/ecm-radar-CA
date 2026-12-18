@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18 21:42 UTC",
+ "updated": "2026-12-18 21:45 UTC",
  "items": [
   {
    "date": "2026-12-18",
@@ -27,6 +27,21 @@
    "upsized": false,
    "banks": [],
    "summary": "Chartwell closed its $862.5 million unit offering as TSX:CSH.UN rose on the S&P/TSX Composite.",
+   "kind": "deal",
+   "method": "llm",
+   "verified": false
+  },
+  {
+   "date": "2026-12-17",
+   "title": "Chartwell closes $597M unit sale to fund Revera deal",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQUjBaNVlIYV80SlRUbG5WWGFnc1NkbFpfUVRlMUV5MF8wMDUyRlZTaDAzSkRUVjNSa1c5U3RVaHk3QTcwclp0eUM2cEFWOG1nWHVpWWZjMVA2Vzg4QndveGE0UDVWRXAwWWxaOFZHRk9DbG1IU1o1ZWllWlVxZk5scFphYmI0blRhVHRBM2ZR?oc=5",
+   "publisher": "Dealroom",
+   "issuer": "Chartwell Retirement Residences",
+   "type": "Other",
+   "size_cad_m": 597,
+   "upsized": false,
+   "banks": [],
+   "summary": "Chartwell closes $597 million unit sale to fund Revera acquisition.",
    "kind": "deal",
    "method": "llm",
    "verified": false
