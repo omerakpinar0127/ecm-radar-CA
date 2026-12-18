@@ -399,6 +399,26 @@
    "method": "auto",
    "verified": false,
    "added": "2026-12-17"
+  },
+  {
+   "issuer": "Westgate Energy Inc.",
+   "date": "2026-09-29",
+   "event": "Equity offering",
+   "size": "$6,885,000 aggregate gross proceeds (headlined as $6.9 Million)",
+   "upsized": true,
+   "source": "https://www.westgateenergy.ca/news-media/announces-closing-eaktp",
+   "closing_date": "2026-09-29",
+   "lockup_days": null,
+   "banks": [
+    {
+     "bank": "Haywood",
+     "role": "Lead-left bookrunner"
+    }
+   ],
+   "headline": "Westgate Energy Inc. Announces Closing of $6.9 Million Bought Deal LIFE Offering",
+   "method": "auto",
+   "verified": false,
+   "added": "2026-12-18"
   }
  ],
  "processed": [
@@ -428,8 +448,9 @@
   "Bunker Hill Silver Corp. (TSX:BNKR) Taps Owners Overnight to Carry Its Idaho Mine Toward Commercial Output",
   "Blue Moon Metals (BMM) Expands Bought Deal Placement to C$55 Million",
   "Apotex Health Corp. (TSX:APTX) Close Secondary And Block Trade",
-  "LIS Technologies Announces Closing of its Initial Public Offering"
+  "LIS Technologies Announces Closing of its Initial Public Offering",
+  "Westgate Energy Inc. Announces Closing of $6.9 Million Bought Deal LIFE Offering"
  ],
- "updated": "2026-12-18 13:02 UTC",
+ "updated": "2026-12-18 13:58 UTC",
  "errors": []
 }

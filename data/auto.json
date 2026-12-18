@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18 13:02 UTC",
+ "updated": "2026-12-18 13:57 UTC",
  "items": [
   {
    "date": "2026-12-18",
@@ -252,6 +252,21 @@
    "upsized": false,
    "banks": [],
    "summary": "1911 Gold provides an update on its brokered LIFE offering.",
+   "kind": "deal",
+   "method": "llm",
+   "verified": false
+  },
+  {
+   "date": "2026-12-15",
+   "title": "Westgate Energy Inc. Announces Closing of $6.9 Million Bought Deal LIFE Offering",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQaEo0LUhqUDVoaUxOVm1meV95dThySGdwZ0ZRMG9nLXpldjZTeFRqMXAzbWwySktybHRXVWxoNExLU1hhV1RQcUVNTjRNSkZpSmRNeGVFaldwQ2Y1eFNUbloyNS1EREZ3NURTQ0FBX0puTlM2dVAtdktSZ2VCczdKX0phNmx6dGhBSFRUVGZaOGVfQTFlUEpwTVR6aE1zNWdLMGRTUUVGUGFEdEJUd0ZJaUlEWldVRV9kWUE?oc=5",
+   "publisher": "EnergyNow",
+   "issuer": "Westgate Energy Inc.",
+   "type": "Bought deal",
+   "size_cad_m": 6.9,
+   "upsized": false,
+   "banks": [],
+   "summary": "Announces closing of $6.9 million bought deal LIFE offering.",
    "kind": "deal",
    "method": "llm",
    "verified": false
