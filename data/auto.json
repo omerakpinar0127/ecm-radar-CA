@@ -1,6 +1,21 @@
 {
- "updated": "2026-12-18 08:14 UTC",
+ "updated": "2026-12-18 09:00 UTC",
  "items": [
+  {
+   "date": "2026-12-18",
+   "title": "Why TSX:CSH.UN rose on the S&P/TSX Composite as Chartwell closed its $862.5 million unit offering",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOTXF0V244dlFkdXhtU2hRSGRFRWduemZZUkVPQ09LXzFqeFFDQkhLN0JVSm9lQzdnbUpUS1ZXZzVBSnVMVG9kanVMbC1ubU9IY1N3ZkVEZV9oQktUdXk2V3BkNWh5N0pPSWpxaTdOUWZiZ2JBUlpvbklXWnpOUHpqUEh1S1hFQ01ZTTZLUVVlNFl5MGQ3cU9SLTNSN1E2RlBzLTd2U0FNZzdBMThPb2lhT1dnRUVUekJMWjR2UG9oejZBSGE0d3c?oc=5",
+   "publisher": "kalkine.ca",
+   "issuer": "Chartwell Retirement Residences",
+   "type": "Other",
+   "size_cad_m": 862.5,
+   "upsized": false,
+   "banks": [],
+   "summary": "Chartwell closed its $862.5 million unit offering as TSX:CSH.UN rose on the S&P/TSX Composite.",
+   "kind": "deal",
+   "method": "llm",
+   "verified": false
+  },
   {
    "date": "2026-12-17",
    "title": "LIS Technologies Announces Closing of its Initial Public Offering",
