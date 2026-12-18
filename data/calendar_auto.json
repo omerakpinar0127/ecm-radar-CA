@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18 18:57 UTC",
+ "updated": "2026-12-18 19:52 UTC",
  "rule": "Pre-mandate dates only. Finished deals appear as their lock-up expiry, never as the deal itself.",
  "events": [
   {
@@ -165,6 +165,17 @@
    "reported": false,
    "source": "https://www.sec.gov/Archives/edgar/data/1837429/000183742926000023/bws-09302026x6kexhibit991.htm",
    "auto": true
+  },
+  {
+   "date": "2027-06-01",
+   "issuer": "BG Gold",
+   "kind": "Lock-up expiry",
+   "text": "180-day lock-up on the pre-IPO holders from the 2026-12-03 ipo (newswire release) ends; next raise or holder sale possible",
+   "est": true,
+   "reported": false,
+   "source": "https://bggold.ca/bg-gold-corporation-closes-52-4-million-initial-public-offering-and-begins-trading-on-the-toronto-stock-exchange-under-the-symbol-bgg/",
+   "auto": true,
+   "hot": true
   },
   {
    "date": "2027-06-01",

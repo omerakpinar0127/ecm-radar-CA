@@ -1,6 +1,21 @@
 {
- "updated": "2026-12-18 18:57 UTC",
+ "updated": "2026-12-18 19:52 UTC",
  "items": [
+  {
+   "date": "2026-12-18",
+   "title": "BG Gold trades on TSX after completing $52.4 million IPO",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxORTVJcTVUNVpJZmpCRVRWWEdsYXlOTExIWWQtZmJtS2NJZWNSc2dQbEhvampVTVN2S3hkQXB2SHdUQWwxR1M5TEZ0Tk5MUmJteklxLTJhWGVBVGtjaVNabFpvVjE4akZfTTJWdVZva01MZjEzMmhvY3c2TTVucm50Q29Nc2pPTXA3Nnc?oc=5",
+   "publisher": "Resource World Magazine",
+   "issuer": "BG Gold",
+   "type": "IPO",
+   "size_cad_m": 52.4,
+   "upsized": false,
+   "banks": [],
+   "summary": "BG Gold begins trading on TSX after completing its $52.4 million IPO.",
+   "kind": "ipo",
+   "method": "llm",
+   "verified": false
+  },
   {
    "date": "2026-12-18",
    "title": "Why TSX:CSH.UN rose on the S&P/TSX Composite as Chartwell closed its $862.5 million unit offering",

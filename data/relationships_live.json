@@ -419,6 +419,38 @@
    "method": "auto",
    "verified": false,
    "added": "2026-12-18"
+  },
+  {
+   "issuer": "BG Gold Corporation",
+   "date": "2026-12-03",
+   "event": "IPO",
+   "size": "$52.4 million",
+   "upsized": false,
+   "source": "https://bggold.ca/bg-gold-corporation-closes-52-4-million-initial-public-offering-and-begins-trading-on-the-toronto-stock-exchange-under-the-symbol-bgg/",
+   "closing_date": "2026-12-03",
+   "lockup_days": null,
+   "banks": [
+    {
+     "bank": "Scotiabank",
+     "role": "Lead-left bookrunner"
+    },
+    {
+     "bank": "National Bank",
+     "role": "Joint bookrunner"
+    },
+    {
+     "bank": "Canaccord",
+     "role": "Co-manager"
+    },
+    {
+     "bank": "TD",
+     "role": "Co-manager"
+    }
+   ],
+   "headline": "BG Gold trades on TSX after completing $52.4 million IPO",
+   "method": "auto",
+   "verified": false,
+   "added": "2026-12-18"
   }
  ],
  "processed": [
@@ -449,8 +481,9 @@
   "Blue Moon Metals (BMM) Expands Bought Deal Placement to C$55 Million",
   "Apotex Health Corp. (TSX:APTX) Close Secondary And Block Trade",
   "LIS Technologies Announces Closing of its Initial Public Offering",
-  "Westgate Energy Inc. Announces Closing of $6.9 Million Bought Deal LIFE Offering"
+  "Westgate Energy Inc. Announces Closing of $6.9 Million Bought Deal LIFE Offering",
+  "BG Gold trades on TSX after completing $52.4 million IPO"
  ],
- "updated": "2026-12-18 18:57 UTC",
+ "updated": "2026-12-18 19:52 UTC",
  "errors": []
 }
