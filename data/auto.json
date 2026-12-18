@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18 18:39 UTC",
+ "updated": "2026-12-18 18:57 UTC",
  "items": [
   {
    "date": "2026-12-18",
@@ -102,6 +102,21 @@
    "upsized": false,
    "banks": [],
    "summary": "Diversified Royalty announces partial exercise of an option; headline is truncated, details unspecified.",
+   "kind": "deal",
+   "method": "llm",
+   "verified": false
+  },
+  {
+   "date": "2026-12-16",
+   "title": "Blue Moon Metals agrees to $30 million private placement for project development",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPNW55dXpqQlVFenY3MExpOWFzSXRWTlg0RzFNeXFEY0N1T1R0alBQS3JoenRmVlEwLXF5QmotcEdOSTY0MlF5WkpmM0pqQWp4S0h5OHRMYy1FV0d2RWJIbDFjYmZoYXJXMzY4aUZUbGxreUtjQ2dQVm96MVo2UjVLMGk2S19PQlNRQTZyYVNGVXptTXgxM0QyR2xBNXJQVzFfZWFJenJUYlNycTQtLTAzb0syY3F1aEJpUnc?oc=5",
+   "publisher": "JournalArta",
+   "issuer": "Blue Moon Metals",
+   "type": "Private placement",
+   "size_cad_m": 30,
+   "upsized": false,
+   "banks": [],
+   "summary": "Blue Moon Metals agrees to $30 million private placement for project development.",
    "kind": "deal",
    "method": "llm",
    "verified": false
