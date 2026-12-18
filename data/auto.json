@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18 16:46 UTC",
+ "updated": "2026-12-18 17:42 UTC",
  "items": [
   {
    "date": "2026-12-18",
@@ -252,6 +252,21 @@
    "upsized": false,
    "banks": [],
    "summary": "1911 Gold provides an update on its brokered LIFE offering.",
+   "kind": "deal",
+   "method": "llm",
+   "verified": false
+  },
+  {
+   "date": "2026-12-15",
+   "title": "Blue Moon Metals Agrees to $30M Private Placement | BMM SEC Filing - Form 6-K",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQRl9SYk1vb2szNlZORVlYUDI3Nm5TcWotdlNZTElvLVJWTDcta0txdGNaRTh3U1hQTWFwalUwejRjOVRFangwMzRWSlJIQ085enQzVUFhRlIwRzY4NWFOOGdMT1Q5dHdWODJsaEIyQmVxLVJGYWpEWldkYTJGbUN0RTc2akRfV1Z4NTFGWVRFb1RRNmRFX2ctM2pJT3MzS2Zfa2FCSDkxSjdlci1uTE5BNnlUQmlsQQ?oc=5",
+   "publisher": "StockTitan",
+   "issuer": "Blue Moon Metals",
+   "type": "Private placement",
+   "size_cad_m": 30,
+   "upsized": false,
+   "banks": [],
+   "summary": "Blue Moon Metals agrees to a $30M private placement, per SEC Form 6-K filing.",
    "kind": "deal",
    "method": "llm",
    "verified": false
