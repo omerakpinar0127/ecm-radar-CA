@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19 11:42 UTC",
+ "updated": "2026-12-19 12:37 UTC",
  "rule": "Pre-mandate dates only. Finished deals appear as their lock-up expiry, never as the deal itself.",
  "events": [
   {
@@ -115,6 +115,26 @@
    "auto": true
   },
   {
+   "date": "2027-02-15",
+   "issuer": "South Bow",
+   "kind": "M&A closing",
+   "text": "Expected closing of Grand Rapids acquisition, first quarter 2027. (trigger engine)",
+   "est": true,
+   "reported": false,
+   "source": "https://www.sec.gov/Archives/edgar/data/0002019061/000117184326008146/exh_991.htm",
+   "auto": true
+  },
+  {
+   "date": "2027-02-15",
+   "issuer": "Chorus Aviation",
+   "kind": "M&A closing",
+   "text": "Expected closing of Air Tindi and DMS acquisition, first quarter 2027 (trigger engine)",
+   "est": true,
+   "reported": false,
+   "source": "https://www.newswire.ca/news-releases/chorus-aviation-announces-agreement-to-acquire-air-tindi-and-discovery-mining-services-for-149-million-862307236.html",
+   "auto": true
+  },
+  {
    "date": "2027-02-25",
    "issuer": "Bird Construction",
    "kind": "Lock-up expiry",
@@ -133,6 +153,16 @@
    "est": true,
    "reported": false,
    "source": "https://www.sec.gov/Archives/edgar/data/733099/000073309926000019/rci-09302026x6k.htm",
+   "auto": true
+  },
+  {
+   "date": "2027-03-15",
+   "issuer": "Enbridge",
+   "kind": "M&A closing",
+   "text": "Tallgrass crude acquisition closing expected late Q1 or early Q2 2027 (trigger engine)",
+   "est": true,
+   "reported": false,
+   "source": "https://www.thefilingfool.com/filing/0001104659-26-133818",
    "auto": true
   },
   {
@@ -164,6 +194,16 @@
    "est": true,
    "reported": false,
    "source": "https://www.sec.gov/Archives/edgar/data/1837429/000183742926000023/bws-09302026x6kexhibit991.htm",
+   "auto": true
+  },
+  {
+   "date": "2027-05-15",
+   "issuer": "CGI",
+   "kind": "M&A closing",
+   "text": "Expected completion of Aubay tender offer, subject to regulatory approvals (trigger engine)",
+   "est": true,
+   "reported": false,
+   "source": "https://www.stocktitan.net/news/GIB/aubay-and-cgi-announce-a-proposal-to-combine-aubay-operations-with-5eojxlyvmdlm.html",
    "auto": true
   },
   {
