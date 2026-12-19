@@ -1600,6 +1600,24 @@
    "tier": "auto",
    "auto_added": "2026-12-16",
    "why": "Private placement C$55M on 2026-12-15"
+  },
+  {
+   "name": "BG Gold",
+   "tsx": null,
+   "us_ticker": null,
+   "sector": "",
+   "tier": "auto",
+   "auto_added": "2026-12-19",
+   "why": "IPO C$52M on 2026-12-18"
+  },
+  {
+   "name": "Apotex Health Corp.",
+   "tsx": null,
+   "us_ticker": null,
+   "sector": "",
+   "tier": "auto",
+   "auto_added": "2026-12-19",
+   "why": "Secondary C$730M on 2026-12-16"
   }
  ]
 }
