@@ -1,17 +1,7 @@
 {
- "updated": "2026-12-19 23:39 UTC",
+ "updated": "2026-12-20 00:34 UTC",
  "rule": "Pre-mandate dates only. Finished deals appear as their lock-up expiry, never as the deal itself.",
  "events": [
-  {
-   "date": "2026-11-19",
-   "issuer": "Tamarack Valley Energy",
-   "kind": "M&A closing",
-   "text": "Headwater all-stock arrangement closed; 2027 budget approved at closing (Q3 2026)",
-   "est": false,
-   "reported": true,
-   "source": "https://cdn.prod.website-files.com/6934f67b28cd02ac45442a67/6ae16004abda31945c91987e_Q3%202026%20-%20TVE%20Results%20release%20-%20FINAL2.pdf",
-   "auto": true
-  },
   {
    "date": "2026-11-28",
    "issuer": "Topaz Energy",
