@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21 22:46 UTC",
+ "updated": "2026-12-21 22:50 UTC",
  "items": [
   {
    "date": "2026-12-21",
@@ -88,6 +88,21 @@
    "banks": [],
    "summary": "Trust unit offering closed at $862.5 million.",
    "kind": "deal",
+   "method": "llm",
+   "verified": false
+  },
+  {
+   "date": "2026-12-19",
+   "title": "Diagonal Therapeutics Files for IPO",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQcjNhbXhhWldHN0xZcWZRNWxLMkRZSWVkQkx4UlR4RnJmd1AzQkQwcnFkN0dHN2hobDJjZjVKWHJNSkd0LWVoTWxKWWdCQjVlWkRRM1BQaFZKZnNUaDNrTHdkc3BkUmVOT0pNTXJ5U0ZWVHZmWkRtTTRQX051Q2dEN1loQVhFMldQQS1xellTUXk1V1RDZGpEQzk2UGpvSWM?oc=5",
+   "publisher": "TradingView",
+   "issuer": "Diagonal Therapeutics",
+   "type": "IPO filing",
+   "size_cad_m": null,
+   "upsized": false,
+   "banks": [],
+   "summary": "Diagonal Therapeutics files for an IPO; terms and size not stated in headline.",
+   "kind": "ipo",
    "method": "llm",
    "verified": false
   },
