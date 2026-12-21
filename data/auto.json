@@ -1,6 +1,36 @@
 {
- "updated": "2026-12-21 12:50 UTC",
+ "updated": "2026-12-21 13:12 UTC",
  "items": [
+  {
+   "date": "2026-12-21",
+   "title": "Blue Moon Metals Inc. (TSXV:MOON) Nearly Doubles Bought Deal Placement to About C$55 Million Hours After Launch",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQSldNejNYamZkaGZKYjhuaWcyekhNcFg3bjhKS3R1Q096d24tSml6ZUZxbnNnQ0NJXzJfSlNic3pWT1pQMklhdDVpazB1QTN6UDhLOGhLMTVXc3Uwam8xOXpDWFpfTjJoLW5KakU5RFBmQXUtVUN3TnRVZ2d3X0hDR2dVUjdPcTJpb3VxRXdjd09xeVo3Ry1RM2JzWnFaVnh5aGduZ2U5X3FRNGJFLTk5ejRjMVdmal9GSDhOeENHWkZhYncxUWJ5OHBrTDNjbDVTUDZn?oc=5",
+   "publisher": "kalkine.ca",
+   "issuer": "Blue Moon Metals Inc.",
+   "type": "Bought deal",
+   "size_cad_m": 55,
+   "upsized": true,
+   "banks": [],
+   "summary": "TSXV-listed Blue Moon Metals nearly doubled its bought deal placement to about C$55 million hours after launch.",
+   "kind": "deal",
+   "method": "llm",
+   "verified": false
+  },
+  {
+   "date": "2026-12-21",
+   "title": "Chartwell Retirement Residences (TSX:CSH.UN) Closes Upsized $862.5 Million Unit Offering Tied to Revera Portfolio Purchase",
+   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOQnYzdExxYXB4aEF3dENjZEpDQmxZay1CQkdEcjQ1eUtsREQyYjJhb2tuY3NBTDhxSmRrTFRxYUNFRmhLdkplMmc0a1JEV21uRzFpWHNVdzhkVkZlTmFVSjhodWpvcmFHdkdhOF9oNmZobzRrdkFGM2c3S3JrdlVsaG1DODRoWHRyNWtZcDFfQ1poVkZEU2ZwcldBanNOTnBSVFJYN2swSERTaXZobl8yZXplQVVwbFhjQzN6R0gta0o1TkRaNFRRWWNFRVlNbUxES0h5ZnhKbEVmcjlNOVBZbXpuT3pDRXM?oc=5",
+   "publisher": "kalkine.ca",
+   "issuer": "Chartwell Retirement Residences",
+   "type": "Marketed offering",
+   "size_cad_m": 862.5,
+   "upsized": true,
+   "banks": [],
+   "summary": "Chartwell closes upsized C$862.5 million unit offering tied to Revera portfolio purchase.",
+   "kind": "deal",
+   "method": "llm",
+   "verified": false
+  },
   {
    "date": "2026-12-21",
    "title": "Chartwell Retirement Residences (TSX:CSH.UN) Closes $862.5 Million Bought-Deal Trust Unit Offering to Fund 27-Residence Acquisition",

@@ -451,6 +451,38 @@
    "method": "auto",
    "verified": false,
    "added": "2026-12-18"
+  },
+  {
+   "issuer": "Chartwell Retirement Residences",
+   "date": "2026-12-17",
+   "event": "Equity offering",
+   "size": "approximately $862.5 million",
+   "upsized": true,
+   "source": "https://www.newswire.ca/news-releases/chartwell-announces-closing-of-862-5-million-trust-unit-offering-801087365.html",
+   "closing_date": "2026-12-17",
+   "lockup_days": null,
+   "banks": [
+    {
+     "bank": "CIBC Capital Markets",
+     "role": "Lead-left bookrunner"
+    },
+    {
+     "bank": "TD Securities",
+     "role": "Joint bookrunner"
+    },
+    {
+     "bank": "RBC Capital Markets",
+     "role": "Joint bookrunner"
+    },
+    {
+     "bank": "Scotiabank",
+     "role": "Joint bookrunner"
+    }
+   ],
+   "headline": "Chartwell Retirement Residences (TSX:CSH.UN) Closes Upsized $862.5 Million Unit Offering Tied to Revera Portfolio Purchase",
+   "method": "auto",
+   "verified": false,
+   "added": "2026-12-21"
   }
  ],
  "processed": [
@@ -483,8 +515,10 @@
   "LIS Technologies Announces Closing of its Initial Public Offering",
   "Westgate Energy Inc. Announces Closing of $6.9 Million Bought Deal LIFE Offering",
   "BG Gold trades on TSX after completing $52.4 million IPO",
-  "Chartwell Retirement Residences (TSX:CSH.UN) Closes $862.5 Million Bought-Deal Trust Unit Offering to Fund 27-Residence Acquisition"
+  "Chartwell Retirement Residences (TSX:CSH.UN) Closes $862.5 Million Bought-Deal Trust Unit Offering to Fund 27-Residence Acquisition",
+  "Blue Moon Metals Inc. (TSXV:MOON) Nearly Doubles Bought Deal Placement to About C$55 Million Hours After Launch",
+  "Chartwell Retirement Residences (TSX:CSH.UN) Closes Upsized $862.5 Million Unit Offering Tied to Revera Portfolio Purchase"
  ],
- "updated": "2026-12-21 12:50 UTC",
+ "updated": "2026-12-21 13:13 UTC",
  "errors": []
 }
