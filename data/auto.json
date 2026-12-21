@@ -1,6 +1,21 @@
 {
- "updated": "2026-12-21 07:34 UTC",
+ "updated": "2026-12-21 08:29 UTC",
  "items": [
+  {
+   "date": "2026-12-21",
+   "title": "Chartwell stock: Trust unit offering closes at $862.5 million",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPNGprRWxEQUFFLUZIRndFczVCd3lPU08yR3M3emNXeWpPS08tWklBWl8wUlREejRxQ09zQ1lQcHI5VTNRZnZDREZmQ0p3Q3RlWElKU2JxM0RfVUJPLXBGTDJvdUJibmo3VUsxemtieFEzd3hWSVVqakZianlFOVRKOGJxV2xMYXVvU3RxeU5pWWtBMmw0WDJ2ZnNJMUN1WFk4TGJjbEtPcWlCMzF4VENTd1Nrb1pCOHpKV0E?oc=5",
+   "publisher": "AD HOC NEWS",
+   "issuer": "Chartwell Retirement Residences",
+   "type": "Other",
+   "size_cad_m": 862.5,
+   "upsized": false,
+   "banks": [],
+   "summary": "Trust unit offering closed at $862.5 million.",
+   "kind": "deal",
+   "method": "llm",
+   "verified": false
+  },
   {
    "date": "2026-12-18",
    "title": "BG Gold trades on TSX after completing $52.4 million IPO",
