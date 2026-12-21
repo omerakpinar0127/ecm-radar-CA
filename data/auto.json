@@ -1,6 +1,21 @@
 {
- "updated": "2026-12-21 14:13 UTC",
+ "updated": "2026-12-21 15:01 UTC",
  "items": [
+  {
+   "date": "2026-12-21",
+   "title": "1911 GOLD CLOSES C$16.0M \"BEST EFFORTS\" LIFE OFFERING",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBUUnlZYng3dVhWejV0WVdsUUhWOGN3ZTBWNE9lTmhVUFBXWHFoYW0yZFdVNF9LQXRiMzlGdFRiQzBIUVBiQ3pLcERqbjhMV1JzMG9ObjZlZUdxNTJlRWdLNzlPME9TQVIwTGRtelgxMF93NTIzMEE?oc=5",
+   "publisher": "Yahoo Finance",
+   "issuer": "1911 Gold",
+   "type": "Marketed offering",
+   "size_cad_m": 16.0,
+   "upsized": false,
+   "banks": [],
+   "summary": "Closes C$16.0 million best efforts LIFE offering.",
+   "kind": "deal",
+   "method": "llm",
+   "verified": false
+  },
   {
    "date": "2026-12-21",
    "title": "Bunker Hill Silver Prices C$14.1M Unit Offering; 48-Month C$1.55 Warrants",

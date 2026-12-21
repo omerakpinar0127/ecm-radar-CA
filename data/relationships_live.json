@@ -483,6 +483,30 @@
    "method": "auto",
    "verified": false,
    "added": "2026-12-21"
+  },
+  {
+   "issuer": "1911 Gold Corporation",
+   "date": "2026-12-21",
+   "event": "Equity offering",
+   "size": "C$16,014,999.57",
+   "upsized": true,
+   "source": "https://www.newswire.ca/news-releases/1911-gold-closes-c-16-0m-best-efforts-life-offering-887942572.html",
+   "closing_date": "2026-12-21",
+   "lockup_days": null,
+   "banks": [
+    {
+     "bank": "Haywood",
+     "role": "Lead-left bookrunner"
+    },
+    {
+     "bank": "Ventum",
+     "role": "Joint bookrunner"
+    }
+   ],
+   "headline": "1911 GOLD CLOSES C$16.0M \"BEST EFFORTS\" LIFE OFFERING",
+   "method": "auto",
+   "verified": false,
+   "added": "2026-12-21"
   }
  ],
  "processed": [
@@ -518,8 +542,9 @@
   "Chartwell Retirement Residences (TSX:CSH.UN) Closes $862.5 Million Bought-Deal Trust Unit Offering to Fund 27-Residence Acquisition",
   "Blue Moon Metals Inc. (TSXV:MOON) Nearly Doubles Bought Deal Placement to About C$55 Million Hours After Launch",
   "Chartwell Retirement Residences (TSX:CSH.UN) Closes Upsized $862.5 Million Unit Offering Tied to Revera Portfolio Purchase",
-  "Bunker Hill Silver Prices C$14.1M Unit Offering; 48-Month C$1.55 Warrants"
+  "Bunker Hill Silver Prices C$14.1M Unit Offering; 48-Month C$1.55 Warrants",
+  "1911 GOLD CLOSES C$16.0M \"BEST EFFORTS\" LIFE OFFERING"
  ],
- "updated": "2026-12-21 14:13 UTC",
+ "updated": "2026-12-21 15:01 UTC",
  "errors": []
 }
