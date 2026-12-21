@@ -1,6 +1,21 @@
 {
- "updated": "2026-12-21 13:12 UTC",
+ "updated": "2026-12-21 14:08 UTC",
  "items": [
+  {
+   "date": "2026-12-21",
+   "title": "Bunker Hill Silver Prices C$14.1M Unit Offering; 48-Month C$1.55 Warrants",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNcGRMTFlYV0FvNVA1aTRBQ3RvUUdyckkzTVRnUnhSbzkzVGRkTF9zZmdBLXlXVHhwTTg1WTFHY0lHcHh4WndZMVFqMGZuaXNEVFdadDk4SllGUnRxcXQ4VVBOSWFQUUVjcnZNbXdiUWVmS3R3UmpXZWQ5SUhqYkhFc1otaDJwM1Axdkd0alNKT2JHdzJxME8wWjc5SHFHdkc0czhhRzhsaHlZX3NGNTk0bA?oc=5",
+   "publisher": "Minichart",
+   "issuer": "Bunker Hill Silver",
+   "type": "Marketed offering",
+   "size_cad_m": 14.1,
+   "upsized": false,
+   "banks": [],
+   "summary": "Prices C$14.1M unit offering with 48-month C$1.55 warrants.",
+   "kind": "deal",
+   "method": "llm",
+   "verified": false
+  },
   {
    "date": "2026-12-21",
    "title": "Blue Moon Metals Inc. (TSXV:MOON) Nearly Doubles Bought Deal Placement to About C$55 Million Hours After Launch",

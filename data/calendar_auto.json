@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21 13:13 UTC",
+ "updated": "2026-12-21 14:08 UTC",
  "rule": "Pre-mandate dates only. Finished deals appear as their lock-up expiry, never as the deal itself.",
  "events": [
   {
@@ -92,6 +92,16 @@
    "est": true,
    "reported": false,
    "source": "https://capstonecopper.com/news/capstone-copper-reports-third-quarter-2026-results/",
+   "auto": true
+  },
+  {
+   "date": "2027-01-30",
+   "issuer": "Empire Company",
+   "kind": "M&A closing",
+   "text": "Vince's Market acquisition expected to close in Q3 fiscal 2027. (Q2 FY2027)",
+   "est": true,
+   "reported": false,
+   "source": "https://www.newswire.ca/news-releases/empire-reports-fiscal-2027-second-quarter-results-845184473.html",
    "auto": true
   },
   {
@@ -227,6 +237,16 @@
    "source": "https://www.globenewswire.com/news-release/2026/12/17/3424037/0/en/lis-technologies-announces-closing-of-its-initial-public-offering.html",
    "auto": true,
    "hot": true
+  },
+  {
+   "date": "2027-06-16",
+   "issuer": "North West Company",
+   "kind": "Debt maturity",
+   "text": "US$35.0M senior notes maturity, 2.88% fixed rate (Q3 2026)",
+   "est": false,
+   "reported": true,
+   "source": "https://www.globenewswire.com/news-release/2026/12/08/3417836/0/en/the-north-west-company-inc-announces-third-quarter-earnings-and-a-quarterly-dividend.html",
+   "auto": true
   },
   {
    "date": "2027-06-20",
