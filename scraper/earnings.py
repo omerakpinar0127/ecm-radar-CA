@@ -74,7 +74,9 @@ SCHEMA = """Output ONLY one JSON object:
 Metric meanings: """ + "; ".join(f"{k} = {v}" for k, v in F.METRICS.items()) + """.
 facts: only numbers printed in the text; never compute, convert or round; skip a metric you cannot quote. Look for every
 metric (balance sheet, cash flow statement, MD&A liquidity and capital sections); prefer trailing-12-month or annual figures
-when both are printed; record a quarter or year-to-date figure with its true period_months, never as a 12-month figure. Table rows are
+when both are printed; record a quarter or year-to-date figure with its true period_months, never as a 12-month figure.
+capex = TOTAL capital expenditures (growth + maintenance) EXCLUDING acquisitions; capex_next12 = guidance for the NEXT fiscal
+year when given (e.g. 2027 guidance in a Q3 2026 report), else the current year's. Table rows are
 separated by " ¶ " and cells by " | ": quote the row as it appears. Keep every other string under 30 words. Output the JSON object last, after any searching, with no markdown fences.
 Only set "trigger" when the documents show a concrete gap (e.g. leverage above target, capex raised with funding not covered by cash flow and debt, explicit equity/ATM/DRIP plans). Never invent numbers; use null."""
 
@@ -105,7 +107,7 @@ RESULTS = re.compile(r"three (and (six|nine) )?months ended|quarter ended|year e
 
 
 def doc_score(t):
-    head = t[:15000]
+    head = t[:90000]  # inline-XBRL 10-Qs start with tens of thousands of characters of hidden tags
     return max([w for rx, w in DOC_RANK if rx.search(head)] or [0])
 
 
@@ -119,6 +121,8 @@ def edgar_docs(cik):
         adsh, date = r["accessionNumber"][i], r["filingDate"][i]
         if fallback and (datetime.fromisoformat(fallback[1]) - datetime.fromisoformat(date)).days > 5:
             return fallback  # never fall back to an older quarter's MD&A
+        if (datetime.now() - datetime.fromisoformat(date)).days > 200:
+            return fallback  # nothing current: better no card than an old one
         base = f"https://www.sec.gov/Archives/edgar/data/{int(cik)}/{adsh.replace('-', '')}/"
         try:
             idx = json.loads(get(base + "index.json", sec=True))
@@ -129,7 +133,7 @@ def edgar_docs(cik):
         docs = []
         for fn in files[:10]:
             try:
-                t = text_of(get(base + fn, sec=True))
+                t = text_of(get(base + fn, sec=True, timeout=120))
             except Exception:
                 continue
             sc = doc_score(t)

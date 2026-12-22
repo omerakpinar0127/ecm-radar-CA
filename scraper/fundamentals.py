@@ -91,7 +91,7 @@ METRICS = {  # metric -> what it is (sent to Claude; amounts are in the filing's
     "ffo_ttm": "funds from operations, trailing 12 months or latest year",
     "dividends_ttm": "cash dividends / distributions paid to common holders, trailing 12 months or latest year",
     "capex_next12": "capital expenditure guidance for the next 12 months or the coming fiscal year (not a multi-year plan total)",
-    "capex_ttm": "capital expenditures, trailing 12 months or latest year",
+    "capex_ttm": "total capital expenditures (growth + maintenance, excluding acquisitions), trailing 12 months or latest year",
     "undrawn_facilities": "undrawn / available committed credit facilities",
     "maturities_24m": "debt maturing within roughly the next 24 months",
 }
@@ -246,9 +246,19 @@ def compute(facts):
     m["liquidity_to_maturities_x"] = round(liq / mat, 2) if liq is not None and mat else None
 
     cfo = g("cfo_ttm") if "cfo_ttm" in by else ffo
-    capex = g("capex_next12") if "capex_next12" in by else g("capex_ttm")
+    # funding gap only on guidance or a full 12-month capex figure: annualizing a partial year of capex
+    # (lumpy, and often mixed with acquisitions) gives nonsense gaps
+    if "capex_next12" in by:
+        capex = g("capex_next12")
+    elif "capex_ttm" in by and _months(by["capex_ttm"]) == 12:
+        capex = g("capex_ttm")
+    else:
+        capex = None
+    if capex is not None and cfo and capex > 4 * cfo:
+        m["warning"] = "capex is over 4x operating cash flow: it may include an acquisition; gap not computed"
+        capex = None
     divs = g("dividends_ttm") or 0.0
-    m["basis"]["capex"] = "guidance" if "capex_next12" in by else ("trailing" if capex is not None else None)
+    m["basis"]["capex"] = None if capex is None else ("guidance" if "capex_next12" in by else "trailing 12m")
     if cfo is not None and capex is not None:
         pre = capex + divs - cfo                     # cash short before any new financing
         m["funding_need_12m_m"] = round(pre, 1)
