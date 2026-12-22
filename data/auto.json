@@ -1,6 +1,51 @@
 {
- "updated": "2026-12-22 13:08 UTC",
+ "updated": "2026-12-22 14:03 UTC",
  "items": [
+  {
+   "date": "2026-12-22",
+   "title": "Nuvau Announces Strategic Investment by IAMGOLD",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOZUphS0VwRW1EZTJ6dWNhczVyenJQREp1X2ZFaUhSUzFtYTlqWk5xN3FwTUhVSDduOXR3TDN3bnZRdTM3S0ZGRkFrM3N1WVUyQnItQTBJRmRBUlZWSVFtN3dxVk9QN2o4NXF6cm1jd0o4c1BlbnA4eWV2XzhDbU1ndmlyaFRqUkFZT3EtNFJPc2dYd2FEQ2ViUA?oc=5",
+   "publisher": "Yahoo! Finance Canada",
+   "issuer": "Nuvau",
+   "type": "Private placement",
+   "size_cad_m": null,
+   "upsized": false,
+   "banks": [],
+   "summary": "Nuvau announces strategic investment by IAMGOLD; amount and terms not stated in headline.",
+   "kind": "deal",
+   "method": "llm",
+   "verified": false
+  },
+  {
+   "date": "2026-12-22",
+   "title": "Aquitaine Metals Closes C$100 Million IPO and C$18 Million Private Placement with Kinross",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOYkF4dGpldk5kdk94VGFFd19SNndkUVUxc3ZYczFEQmhtelVRdWFtUXA0d3cyOXpzb19TUGlvYWhOYnlfZkZhd1oxVXVPSjgzbFIxUm5sSkMxbGZLdHJmNDZYTm9ENTBGV3F1UWlXNzdPSzJYMWJUNmxLX2huRmw2UlVJcnVLNGxlSU9mRGt2MXpZVVZHTWQ0bk1LZWc3emtCYUF1NHBnOWZSQ2hUc3lQalNySmJscmdfei1UMHJzQ0JoNmlZWlNPQ0R5VQ?oc=5",
+   "publisher": "TMX Newsfile",
+   "issuer": "Aquitaine Metals",
+   "type": "IPO",
+   "size_cad_m": 100,
+   "upsized": false,
+   "banks": [],
+   "summary": "Aquitaine Metals closes C$100 million IPO and C$18 million private placement with Kinross.",
+   "kind": "deal",
+   "method": "llm",
+   "verified": false
+  },
+  {
+   "date": "2026-12-22",
+   "title": "Aquitaine Metals Closes C$100 Million IPO and C$18 Million Kinross Private Placement to Fund France's Limousin Gold Project",
+   "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOeHl5RkhvZlZuaUZtbFp1WmNEamJldDlEck1VaUpEUXF6bE9EOFNhSVJOYWhPcGQ1cVVpU2JGNEdVQWU4Vzg5YXRmZXl4cFFqRWdmX0dKRV84eTZ1WWtNdF85dEJIUF9qdktwV19xWHVlOFFIQWJIUUFoZjQzcm9IbnNLZnNleVkzT3JzbkppemZhLXVnOGVxYkREcjZtNWdtMG4yQ0VCUU5Cc2FnT2lzN0Y3bUo5Z0NfaVRpSUVla3ZJeDNGZDh1Ri01THNvbUQwNDlMbVo2UmFzUGkyT201dDc0SlFaaXJoSlFxY25aWQ?oc=5",
+   "publisher": "kalkine.ca",
+   "issuer": "Aquitaine Metals",
+   "type": "IPO",
+   "size_cad_m": 100,
+   "upsized": false,
+   "banks": [],
+   "summary": "Aquitaine Metals closes C$100 million IPO and C$18 million Kinross private placement for Limousin Gold Project.",
+   "kind": "deal",
+   "method": "llm",
+   "verified": false
+  },
   {
    "date": "2026-12-22",
    "title": "Silicon Metals Corp. Closes Initial Tranche of Unit Offering for Aggregate Gross Proceeds of $276,170",

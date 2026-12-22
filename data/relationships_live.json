@@ -507,6 +507,30 @@
    "method": "auto",
    "verified": false,
    "added": "2026-12-21"
+  },
+  {
+   "issuer": "Aquitaine Metals Corp.",
+   "date": "2026-12-22",
+   "event": "IPO",
+   "size": "C$100 Million",
+   "upsized": false,
+   "source": "https://finance.yahoo.com/markets/stocks/articles/aquitaine-metals-closes-c-100-133400408.html",
+   "closing_date": null,
+   "lockup_days": null,
+   "banks": [
+    {
+     "bank": "BMO",
+     "role": "Lead-left bookrunner"
+    },
+    {
+     "bank": "Canaccord",
+     "role": "Joint bookrunner"
+    }
+   ],
+   "headline": "Aquitaine Metals Closes C$100 Million IPO and C$18 Million Private Placement with Kinross",
+   "method": "auto",
+   "verified": false,
+   "added": "2026-12-22"
   }
  ],
  "processed": [
@@ -544,8 +568,11 @@
   "Chartwell Retirement Residences (TSX:CSH.UN) Closes Upsized $862.5 Million Unit Offering Tied to Revera Portfolio Purchase",
   "Bunker Hill Silver Prices C$14.1M Unit Offering; 48-Month C$1.55 Warrants",
   "1911 GOLD CLOSES C$16.0M \"BEST EFFORTS\" LIFE OFFERING",
-  "Diagonal Therapeutics Files for IPO"
+  "Diagonal Therapeutics Files for IPO",
+  "Aquitaine Metals Closes C$100 Million IPO and C$18 Million Private Placement with Kinross"
  ],
- "updated": "2026-12-22 13:08 UTC",
- "errors": []
+ "updated": "2026-12-22 14:03 UTC",
+ "errors": [
+  "Aquitaine Metals Closes C$100 Million IPO and C$18 Million Kinross Private Place: Expecting ',' delimiter: line 1 column 335 (char 334) b''"
+ ]
 }
