@@ -90,7 +90,7 @@ METRICS = {  # metric -> what it is (sent to Claude; amounts are in the filing's
     "cfo_ttm": "cash flow from operating activities, trailing 12 months or latest year",
     "ffo_ttm": "funds from operations, trailing 12 months or latest year",
     "dividends_ttm": "cash dividends / distributions paid to common holders, trailing 12 months or latest year",
-    "capex_next12": "capital expenditure guidance for the next 12 months or the coming fiscal year",
+    "capex_next12": "capital expenditure guidance for the next 12 months or the coming fiscal year (not a multi-year plan total)",
     "capex_ttm": "capital expenditures, trailing 12 months or latest year",
     "undrawn_facilities": "undrawn / available committed credit facilities",
     "maturities_24m": "debt maturing within roughly the next 24 months",
@@ -161,11 +161,50 @@ def _amt(f):
     return v if mult is None else v * mult
 
 
+FLOWS = {"ebitda_ttm", "interest_expense_ttm", "cfo_ttm", "ffo_ttm", "dividends_ttm", "capex_ttm"}
+
+
+def _months(f):
+    """Months a flow figure covers: Claude's period_months, else read from the period label."""
+    pm = f.get("period_months")
+    try:
+        pm = int(pm)
+    except Exception:
+        pm = None
+    if pm in (3, 6, 9, 12):
+        return pm
+    lab = str(f.get("period") or "").lower() + " " + str(f.get("quote") or "").lower()
+    if re.search(r"\bttm\b|trailing|twelve months|last 12|fy\s?\d|fiscal|year ended|annual", lab):
+        return 12
+    for words, n in (("nine months", 9), ("six months", 6), ("three months", 3), ("ytd", None)):
+        if words in lab:
+            return n
+    if re.search(r"\bq[1-4]\b|quarter", lab):
+        return 3
+    return None
+
+
 def compute(facts):
     by = {}
     for f in facts:
-        by.setdefault(f["metric"], f)  # first verified occurrence wins
-    g = lambda k: _amt(by[k]) if k in by else None
+        k = f["metric"]
+        # prefer the 12-month figure when the same flow is quoted for several periods
+        if k not in by or (k in FLOWS and _months(f) == 12 and _months(by[k]) != 12):
+            by[k] = f
+    annualized = []
+
+    def g(k):
+        if k not in by:
+            return None
+        v = _amt(by[k])
+        if k in FLOWS:
+            n = _months(by[k])
+            if n is None:
+                return None  # unknown period: unsafe to mix with annual numbers
+            if n != 12:
+                annualized.append(f"{k} ({n}m x {12 / n:g})")
+                v = v * 12 / n
+        return v
     cur = {by[k].get("currency") for k in by if str(by[k].get("unit")).lower() != "x" and by[k].get("currency")}
     m = {"currency": cur.pop() if len(cur) == 1 else ("mixed" if cur else None), "basis": {}}
 
@@ -218,4 +257,6 @@ def compute(facts):
         if liq is not None:
             m["gap_after_liquidity_m"] = round(pre + (mat / 2 if mat else 0) - liq, 1)
     m["facts_used"] = sorted(by)
+    if annualized:
+        m["annualized"] = sorted(set(annualized))
     return m

@@ -53,7 +53,8 @@ SCHEMA = """Output ONLY one JSON object:
 {"period": "e.g. Q3 2026", "filed": "YYYY-MM-DD", "source": "URL",
  "facts": [up to 16 of {"metric": one of [""" + ", ".join('"%s"' % k for k in F.METRICS) + """],
            "value": number exactly as printed (no unit words), "unit": "thousands|millions|billions|x",
-           "currency": "CAD|USD|other or null for ratios", "period": "e.g. TTM Q3 2026, FY2025, as at 2026-09-30, 2027 guidance",
+           "currency": "CAD|USD|other or null for ratios", "period": "e.g. TTM Q3 2026, nine months 2026, FY2025, as at 2026-09-30, 2027 guidance",
+           "period_months": 3|6|9|12 for flow figures (cash flow, capex, interest, dividends, EBITDA), null for balances and ratios,
            "quote": "the exact words or table row from the text that contain this number, copied character for character, max 40 words"}],
  "net_debt_to_ebitda": "as the company reports it, with its own definition, or null",
  "leverage_target": "the company's stated target or range, or null",
@@ -70,7 +71,9 @@ SCHEMA = """Output ONLY one JSON object:
    "product": one of ["Primary follow-on","ATM program","Equity (acquisition funding)","Secondary","Convertible"],
    "size_cad_m": [low, high] or null, "timing": "short", "angle": "1 sentence", "confidence": "high|medium|low"}}
 Metric meanings: """ + "; ".join(f"{k} = {v}" for k, v in F.METRICS.items()) + """.
-facts: only numbers printed in the text; never compute, convert or round; skip a metric you cannot quote. Table rows are
+facts: only numbers printed in the text; never compute, convert or round; skip a metric you cannot quote. Look for every
+metric (balance sheet, cash flow statement, MD&A liquidity and capital sections); prefer trailing-12-month or annual figures
+when both are printed; record a quarter or year-to-date figure with its true period_months, never as a 12-month figure. Table rows are
 separated by " ¶ " and cells by " | ": quote the row as it appears. Keep every other string under 30 words. Output the JSON object last, after any searching, with no markdown fences.
 Only set "trigger" when the documents show a concrete gap (e.g. leverage above target, capex raised with funding not covered by cash flow and debt, explicit equity/ATM/DRIP plans). Never invent numbers; use null."""
 
@@ -143,7 +146,13 @@ def fetch_text(url):
     except Exception:
         return None
     if raw[:4] == b"%PDF":
-        return None  # PDFs are not parsed; facts from them stay unverified
+        try:
+            import io
+            from pypdf import PdfReader
+            pages = PdfReader(io.BytesIO(raw)).pages[:60]
+            return re.sub(r"\s+", " ", " ".join((p.extract_text() or "") for p in pages))
+        except Exception:
+            return None  # no PDF library / unreadable PDF: facts stay unverified
     return text_of(raw)
 
 
