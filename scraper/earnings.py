@@ -96,31 +96,54 @@ def claude(prompt, search=False):
     return json.loads(text[start:end + 1])
 
 
+DOC_RANK = [  # what to read first in a filing package: the MD&A and statements carry the leverage numbers
+    (re.compile(r"management.s discussion and analysis", re.I), 3),
+    (re.compile(r"consolidated (balance sheets?|statements? of financial position|statements? of cash flows)", re.I), 2),
+    (re.compile(r"capital expenditure|net debt|liquidity", re.I), 1),
+]
+RESULTS = re.compile(r"three (and (six|nine) )?months ended|quarter ended|year ended|six months ended|nine months ended", re.I)
+
+
+def doc_score(t):
+    head = t[:15000]
+    return max([w for rx, w in DOC_RANK if rx.search(head)] or [0])
+
+
 def edgar_docs(cik):
     sub = json.loads(get(f"https://data.sec.gov/submissions/CIK{cik}.json", sec=True))
     r = sub["filings"]["recent"]
+    fallback = None  # a results press release, used if no MD&A package is filed within a few days of it
     for i, form in enumerate(r["form"]):
         if form not in FORMS:
             continue
         adsh, date = r["accessionNumber"][i], r["filingDate"][i]
+        if fallback and (datetime.fromisoformat(fallback[1]) - datetime.fromisoformat(date)).days > 5:
+            return fallback  # never fall back to an older quarter's MD&A
         base = f"https://www.sec.gov/Archives/edgar/data/{int(cik)}/{adsh.replace('-', '')}/"
         try:
             idx = json.loads(get(base + "index.json", sec=True))
         except Exception:
             continue
-        files = [f["name"] for f in idx["directory"]["item"] if f["name"].lower().endswith((".htm", ".html"))]
-        texts, urls = [], []
-        for fn in files[:8]:
+        files = [f["name"] for f in idx["directory"]["item"] if f["name"].lower().endswith((".htm", ".html"))
+                 and not re.search(r"index|R\d+\.htm", f["name"])]
+        docs = []
+        for fn in files[:10]:
             try:
                 t = text_of(get(base + fn, sec=True))
             except Exception:
                 continue
-            if re.search(r"management.s discussion|MD&A|capital expenditure|net debt", t, re.I):
-                texts.append(t)
-                urls.append(base + fn)
-        if texts and (form != "6-K" or any(re.search(r"three (and nine )?months ended|quarter ended|year ended", t, re.I) for t in texts)):
-            return form, date, urls[0], " ".join(texts)
-    return None
+            sc = doc_score(t)
+            if sc and RESULTS.search(t):
+                docs.append((sc, len(t), base + fn, t))
+        if not docs:
+            continue  # e.g. a 6-K that is a press release about something else: try the next filing
+        docs.sort(key=lambda d: (-d[0], -d[1]))  # MD&A first, then statements, then the release
+        pkg = (form, date, docs[0][2], " ".join(d[3] for d in docs))
+        if form == "6-K" and docs[0][0] < 2:
+            fallback = fallback or pkg  # only a results release: look for the MD&A package filed alongside
+            continue
+        return pkg
+    return fallback
 
 
 def merge_trigger(name, co, card, today):
@@ -142,6 +165,28 @@ def merge_trigger(name, co, card, today):
 
 
 FETCH_ERR = {}
+
+
+def find_doc(name, tsx):
+    """Cheap search call: URLs of the latest MD&A (preferred) and results release, nothing else."""
+    try:
+        body = {"model": MODEL, "max_tokens": 800,
+                "tools": [{"type": "web_search_20250305", "name": "web_search", "max_uses": 2}],
+                "messages": [{"role": "user", "content":
+                    f"Find the URLs of the most recent quarterly MD&A (management's discussion and analysis) and the most "
+                    f"recent quarterly results news release of {name} (TSX: {tsx}). Prefer the company's own investor-relations "
+                    f"site, SEDAR-mirrored PDFs on the company site, or a newswire (globenewswire, newswire.ca, businesswire). "
+                    f'Output ONLY JSON: {{"mdna": "URL or null", "release": "URL or null", "period": "e.g. Q3 2026"}}'}]}
+        raw = get("https://api.anthropic.com/v1/messages", data=json.dumps(body).encode(), timeout=180, headers={
+            "x-api-key": KEY, "anthropic-version": "2023-06-01", "content-type": "application/json"})
+        resp = json.loads(raw)
+        budget.record("earnings", MODEL, resp)
+        text = "".join(b.get("text", "") for b in resp.get("content", []) if b.get("type") == "text")
+        m = re.search(r"\{[^{}]*\}", text)
+        j = json.loads(m.group(0)) if m else {}
+        return [u for u in (j.get("mdna"), j.get("release")) if u and u.startswith("http")]
+    except Exception:
+        return []
 
 
 def fetch_text(url):
@@ -223,11 +268,26 @@ def main():
                 if web_calls >= WEB_MAX or not budget.ok("earnings"):
                     continue
                 web_calls += 1
-                card = claude(f"Find the most recent quarterly results release and MD&A of {name} (TSX: {co.get('tsx')}), "
-                              f"ideally on the company's investor-relations site or a newswire. Read the financing sections "
-                              f"(leverage, capital plan, liquidity, maturities, funding). Quote numbers exactly as the page prints them. Then:\n{SCHEMA}", search=True)
-                card["method"] = "web"
-                score(card, fetch_text(card["source"]) if card.get("source") else None)
+                # 1) Claude only finds the document; 2) we fetch it ourselves; 3) Claude reads OUR text, so
+                # every quote can be checked against exactly what it saw. Falls back to search-and-read.
+                found = find_doc(name, co.get("tsx"))
+                text = None
+                for u in found:
+                    text = fetch_text(u)
+                    if text and len(text) > 3000 and RESULTS.search(text):
+                        url = u
+                        break
+                    text = None
+                if text:
+                    card = claude(f"Company: {name}. Text of its latest quarterly MD&A / results document ({url}):\n\n{windows(text)}\n\n{SCHEMA}")
+                    card.setdefault("source", url); card["method"] = "web-fetched"
+                    score(card, text)
+                else:
+                    card = claude(f"Find the most recent quarterly results release and MD&A of {name} (TSX: {co.get('tsx')}), "
+                                  f"ideally on the company's investor-relations site or a newswire. Read the financing sections "
+                                  f"(leverage, capital plan, liquidity, maturities, funding). Quote numbers exactly as the page prints them. Then:\n{SCHEMA}", search=True)
+                    card["method"] = "web"
+                    score(card, fetch_text(card["source"]) if card.get("source") else None)
             card["read"] = today
             out["companies"][name] = card
             t = card.get("trigger") or {}
