@@ -1,6 +1,21 @@
 {
- "updated": "2026-12-22 20:54 UTC",
+ "updated": "2026-12-22 21:47 UTC",
  "items": [
+  {
+   "date": "2026-12-22",
+   "title": "Gold Runner Exploration Upsizes Non-Brokered Private Placement With Additional $476,000 in Flow-Through Units for Golden Triangle Drilling",
+   "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOTEZlek15WlVtUVRIR2Q4ckF2VERPVWtIN0w4dlA2XzZ5X2wtbV9LenhzcmJ3WnNJdHJnSmhIb0xlU0N5VU1WRU5kRzdCcm95UVJyWm1YeXYwNWU2ZnlydldiYzBKY0RtQWlkMEd4WkxYZ2lVa0pzaVNEa3B5dXY4Rmo3OUpDSWZXWHlVY1JPT0RoUFotNjJ1TDI2QnZsTFg3ZEU4WkZjVDlLNTFLWWRUYzZFWjdaR3VLdEFYc29iemEzcDJHTFM3SUZEVTNwZjNwRWFJUW1nekRxQ3dBcXpsZmpvMmpZVXFkUGJFOExvMXNzR2t4THFYX25HcDNDRnVleHo1ZA?oc=5",
+   "publisher": "kalkine.ca",
+   "issuer": "Gold Runner Exploration",
+   "type": "Private placement",
+   "size_cad_m": 0.476,
+   "upsized": true,
+   "banks": [],
+   "summary": "Non-brokered private placement upsized with additional $476,000 in flow-through units for Golden Triangle drilling.",
+   "kind": "deal",
+   "method": "llm",
+   "verified": false
+  },
   {
    "date": "2026-12-22",
    "title": "Blue Moon Metals Announces Closing of Upsized C$65 Million \"Bought Deal\" Private Placement, Including Exercise of Underwriters’ Option",
