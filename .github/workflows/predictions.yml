@@ -1,0 +1,30 @@
+name: Prediction log
+on:
+  workflow_run:
+    workflows: ["Trigger engine", "Earnings reader", "Second-check verifier"]
+    types: [completed]
+  schedule:
+    - cron: "17 22 * * *"   # daily, after the hourly feed has picked up the day's deals
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: data-writers
+  cancel-in-progress: false
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python scraper/predictions.py
+      - name: Commit
+        run: |
+          git config user.name "ecm-radar-bot"; git config user.email "actions@users.noreply.github.com"
+          git add data/predictions.json
+          git diff --cached --quiet || (git commit -m "Prediction log update" && git pull --rebase -X theirs && git push)

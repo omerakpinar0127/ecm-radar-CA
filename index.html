@@ -160,7 +160,8 @@ select.in{border:0;font-family:var(--mono);font-size:12.5px;cursor:pointer}
       <button data-t="deals"><b>4)</b> Deals</button>
       <button data-t="live"><b>5)</b> Newswire</button>
       <button data-t="backtest"><b>6)</b> Backtest</button>
-      <button data-t="about"><b>7)</b> Help</button>
+      <button data-t="log"><b>7)</b> Log</button>
+      <button data-t="about"><b>8)</b> Help</button>
     </div>
     <div class="rtitle"><span>Page 1</span><span id="rt" style="color:#fff;font-size:14px;margin:0">Origination Call List</span></div>
   </div>
@@ -171,6 +172,7 @@ select.in{border:0;font-family:var(--mono);font-size:12.5px;cursor:pointer}
   <section id="deals" class="hidden"></section>
   <section id="live" class="hidden"></section>
   <section id="backtest" class="hidden"></section>
+  <section id="log" class="hidden"></section>
   <section id="about" class="hidden">
     <div class="hlp">
       <div class="hh">WHAT THIS IS</div>
@@ -212,6 +214,7 @@ select.in{border:0;font-family:var(--mono);font-size:12.5px;cursor:pointer}
       <div class="hr"><span>4) Deals</span><span>Verified deal tape + league table.</span></div>
       <div class="hr"><span>5) Newswire</span><span>Every Canadian deal headline, hourly, with auto syndicates.</span></div>
       <div class="hr"><span>6) Backtest</span><span>Would it have called past deals, and how early.</span></div>
+      <div class="hr"><span>7) Log</span><span>Live record: every call dated the day it first appeared, scored against deals that launch after. Git history is the timestamp proof.</span></div>
       <div class="hr dm"><span></span><span>Not affiliated with any financial institution. Not investment advice.</span></div>
     </div>
   </section>
@@ -233,8 +236,8 @@ tick();setInterval(tick,1000);
   const close=()=>{el.classList.add("out");try{sessionStorage.setItem("ecmr_intro","1")}catch(e){}setTimeout(()=>el.remove(),700)};
   el.addEventListener("click",close);addEventListener("keydown",function k(){close();removeEventListener("keydown",k)})})();
 
-const T={prospects:["ECMR CA Prospects","Origination Call List"],coverage:["ECMR CA Coverage","Relationship Map"],calendar:["ECMR CA Calendar","Catalysts & Sell-down Windows"],backtest:["ECMR CA Backtest","Would It Have Called It?"],deals:["ECMR CA Deals","Canadian Equity Offerings"],live:["ECMR CA Newswire","Newswire Feed (raw)"],about:["ECMR CA Help","Help"]};
-const keys={1:"prospects",2:"coverage",3:"calendar",4:"deals",5:"live",6:"backtest",7:"about",9:"about"};
+const T={prospects:["ECMR CA Prospects","Origination Call List"],coverage:["ECMR CA Coverage","Relationship Map"],calendar:["ECMR CA Calendar","Catalysts & Sell-down Windows"],backtest:["ECMR CA Backtest","Would It Have Called It?"],log:["ECMR CA Log","Prediction Log (Live Record)"],deals:["ECMR CA Deals","Canadian Equity Offerings"],live:["ECMR CA Newswire","Newswire Feed (raw)"],about:["ECMR CA Help","Help"]};
+const keys={1:"prospects",2:"coverage",3:"calendar",4:"deals",5:"live",6:"backtest",7:"log",8:"about",9:"about"};
 function go(t){document.querySelectorAll(".fk button").forEach(x=>x.classList.toggle("on",x.dataset.t===t));
   document.querySelectorAll("section").forEach(s=>s.classList.toggle("hidden",s.id!==t));
   $("#tbox").textContent=T[t][0];$("#rt").textContent=T[t][1]}
@@ -432,6 +435,22 @@ function renderBacktest(B){if(!B)return;
   `</div><div class="legend">${esc(B.note)} Small sample; first-signal dates come from public reporting and are the earliest found, not necessarily the earliest that existed.</div>`;
 }
 
+/* ---------- prediction log ---------- */
+function renderLog(PL){if(!PL)return;const S=PL.stats||{};const today=new Date().toISOString().slice(0,10);
+  const cls={hit:"g",concurrent:"y",late:"dm",expired:"rd",open:"am"};
+  const lab={hit:"Hit",concurrent:"Same day",late:"Late (not scored)",expired:"Expired",open:"Open"};
+  const rows=[...PL.entries].sort((a,b)=>({hit:0,concurrent:1,open:2,expired:3,late:4}[a.status]-{hit:0,concurrent:1,open:2,expired:3,late:4}[b.status])||b.flagged_on.localeCompare(a.flagged_on)||a.company.localeCompare(b.company));
+  const age=e=>Math.round((new Date(today)-new Date(e.flagged_on))/864e5);
+  const proof=e=>e.logged_commit?`<a class="lnk" style="margin:0" href="${esc(PL.repo)}/commit/${esc(e.logged_commit)}" target="_blank" rel="noopener">COMMIT ${esc(e.logged_commit.slice(0,7))}</a>`:`<a class="lnk" style="margin:0" href="${esc(PL.repo)}/commits/main/data/predictions.json" target="_blank" rel="noopener">GIT LOG</a>`;
+  $("#log").innerHTML=`<div class="hl"><span>Calls logged<b>${S.logged??0}</b></span><span>Open<b class="am">${S.open??0}</b></span><span>Hits<b class="g">${S.hits??0}</b></span><span>Median lead<b class="g">${S.median_lead_days==null?"—":S.median_lead_days+" days"}</b></span><span>Expired<b class="rd">${S.expired??0}</b></span><span>Late<b class="dm">${S.late??0}</b></span></div>
+  <div class="tbl" style="margin-top:6px"><div class="txt"><p><b>Why this exists.</b> The backtest asks whether the rules <i>would have</i> called past deals. This log is the live version: each call is written down the first day the radar shows it, before anyone knows the outcome, and the file is committed to the public repo, so every date can be checked against git history. A <b class="g">hit</b> needs an equity deal by the same issuer to launch after the flag date; closing notices don't count. Cards written while a deal was already in market are marked <b class="dm">late</b> and not scored. No deal within 365 days = <b class="rd">expired</b>.</p></div></div>
+  <div class="tbl" style="margin-top:8px"><div class="colh" style="grid-template-columns:78px 1fr 110px"><span>Flagged</span><span>Call</span><span>Status</span></div>`+
+  rows.map(e=>`<div style="display:grid;grid-template-columns:78px 1fr 110px;gap:8px;padding:3px 6px;border-bottom:1px solid #141414">
+   <span class="c-d">${fd(e.flagged_on)}</span><span><span class="c-n" style="white-space:normal">${esc(e.company)}</span> <span class="am" style="font-size:12.5px">${esc(e.trigger_type||"")}</span> <span class="dm" style="font-size:12.5px">${esc(e.call||"")}</span> ${proof(e)}${e.source?` <a class="lnk" style="margin:0" href="${esc(e.source)}" target="_blank" rel="noopener">${host(e.source)}</a>`:""}${e.outcome?` <span class="dm" style="font-size:12.5px">→ ${esc(e.outcome.type||"Deal")} ${fd(e.outcome.date)}${e.outcome.size_cad_m?" · "+money(e.outcome.size_cad_m):""}</span>${e.outcome.source?` <a class="lnk" style="margin:0" href="${esc(e.outcome.source)}" target="_blank" rel="noopener">${host(e.outcome.source)}</a>`:""}`:""}</span>
+   <span class="c-s ${cls[e.status]||""}" style="font-size:13px">${lab[e.status]||esc(e.status)}<br>${e.status==="hit"?e.lead_days+"d lead":e.status==="open"?age(e)+"d open":""}</span></div>`).join("")+
+  `</div><div class="legend">${esc(PL.note)} Updated ${esc(PL.updated||"")}.</div>`;
+}
+
 /* ---------- deals + league ---------- */
 function renderDeals(D){
   const ds=D.deals.slice().sort((a,b)=>b.date.localeCompare(a.date));
@@ -479,7 +498,7 @@ function renderLive(A){
 }
 
 (async()=>{
-  let [D,P,A,R,L,PA,C,B,E,M,BF,LN,CA]=await Promise.all([j("data/deals.json"),j("data/prospects.json"),j("data/auto.json"),j("data/relationships.json"),j("data/relationships_live.json"),j("data/prospects_auto.json"),j("data/calendar.json"),j("data/backtest.json"),j("data/earnings.json"),j("data/market.json"),j("data/relationships_backfill.json"),j("data/relationships_lending.json"),j("data/calendar_auto.json")]);
+  let [D,P,A,R,L,PA,C,B,E,M,BF,LN,CA,PL]=await Promise.all([j("data/deals.json"),j("data/prospects.json"),j("data/auto.json"),j("data/relationships.json"),j("data/relationships_live.json"),j("data/prospects_auto.json"),j("data/calendar.json"),j("data/backtest.json"),j("data/earnings.json"),j("data/market.json"),j("data/relationships_backfill.json"),j("data/relationships_lending.json"),j("data/calendar_auto.json"),j("data/predictions.json")]);
   if(BF&&BF.events){L=L||{events:[]};L.events=[...(L.events||[]),...BF.events]}
   window.__M=(M&&M.companies)||{};
   window.__E=(E&&E.companies)||{};
@@ -512,7 +531,7 @@ function renderLive(A){
     ...((A&&A.items)||[]).filter(i=>i.method==="llm"&&/IPO$|IPO filing|Bought deal|Marketed offering|Secondary/.test(i.type||"")&&!/weighs|considers|plans|seeks|targets|eyes|explor/i.test(i.title)).map(i=>({issuer:i.issuer,date:i.date,what:i.type+" headline",stage:stage(i.type||"",i.title)}))].filter(e=>e.stage!=="skip");
   C={...(C||{}),events:[...((C&&C.events)||[]),...((CA&&CA.events)||[])].filter(e=>!/pricing|launch|deal closing|offering clos/i.test(e.kind||""))};
   CALEV=C.events.filter(e=>e.hot!==false);ALLCAL=C.events;
-  renderProspects();renderCoverage(R);if(D){renderDeals(D);renderCalendar(D,C)}renderLive(A);renderBacktest(B);
+  renderProspects();renderCoverage(R);if(D){renderDeals(D);renderCalendar(D,C)}renderLive(A);renderBacktest(B);renderLog(PL);
   $("#lens").onchange=e=>{LENS=e.target.value;renderProspects();renderCoverage(R)};
   $("#upd").textContent="Data "+((A&&A.updated)||(D&&D.updated)||"");
 })();
