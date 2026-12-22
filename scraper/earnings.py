@@ -35,7 +35,8 @@ def get(url, sec=False, data=None, headers=None, timeout=60):
         if w > 0:
             time.sleep(w)
         _last[0] = time.time()
-    h = {"User-Agent": UA if sec else "Mozilla/5.0 ecm-radar/1.0", "Accept-Encoding": "identity", **(headers or {})}
+    browser = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36"
+    h = {"User-Agent": UA if sec else browser, "Accept-Encoding": "identity", "Accept-Language": "en-CA,en;q=0.9", **(headers or {})}
     req = urllib.request.Request(url, data=data, headers=h)
     with urllib.request.urlopen(req, timeout=timeout) as r:
         return r.read()
@@ -140,10 +141,14 @@ def merge_trigger(name, co, card, today):
     json.dump(db, open(path, "w"), indent=1, ensure_ascii=False)
 
 
+FETCH_ERR = {}
+
+
 def fetch_text(url):
     try:
         raw = get(url, sec="sec.gov" in url, timeout=60)
-    except Exception:
+    except Exception as e:
+        FETCH_ERR[url] = str(e)[:120]
         return None
     if raw[:4] == b"%PDF":
         try:
@@ -163,6 +168,8 @@ def score(card, source_text):
         kept, dropped = F.verify(facts, source_text)
     else:
         kept, dropped = [], [{**f, "dropped": "source not readable"} for f in facts]
+        if card.get("source") in FETCH_ERR:
+            card["fetch_error"] = FETCH_ERR[card["source"]]
     card["facts"] = kept
     card["checks"] = {"extracted": len(facts), "verified": len(kept),
                       "dropped": {r: sum(d["dropped"] == r for d in dropped) for r in {d["dropped"] for d in dropped}}}
@@ -200,7 +207,7 @@ def main():
             if got:
                 form, date, url, text = got
                 prev = out["companies"].get(name, {})
-                if prev.get("filed") == date and prev.get("v") == VERSION:
+                if prev.get("filed") == date and prev.get("v") == VERSION and not only:
                     continue
                 if not budget.ok("earnings"):
                     continue
@@ -211,7 +218,7 @@ def main():
                 if co.get("private") and not co.get("tsx"):
                     continue
                 prev = out["companies"].get(name, {})
-                if prev.get("v") == VERSION and prev.get("read") and (datetime.now(timezone.utc) - datetime.fromisoformat(prev["read"]).replace(tzinfo=timezone.utc)).days < 40:
+                if not only and prev.get("v") == VERSION and prev.get("read") and (datetime.now(timezone.utc) - datetime.fromisoformat(prev["read"]).replace(tzinfo=timezone.utc)).days < 40:
                     continue  # results are quarterly; re-read ~every 40 days
                 if web_calls >= WEB_MAX or not budget.ok("earnings"):
                     continue
