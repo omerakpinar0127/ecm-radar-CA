@@ -569,10 +569,9 @@
   "Bunker Hill Silver Prices C$14.1M Unit Offering; 48-Month C$1.55 Warrants",
   "1911 GOLD CLOSES C$16.0M \"BEST EFFORTS\" LIFE OFFERING",
   "Diagonal Therapeutics Files for IPO",
-  "Aquitaine Metals Closes C$100 Million IPO and C$18 Million Private Placement with Kinross"
+  "Aquitaine Metals Closes C$100 Million IPO and C$18 Million Private Placement with Kinross",
+  "Aquitaine Metals Closes C$100 Million IPO and C$18 Million Kinross Private Placement to Fund France's Limousin Gold Project"
  ],
- "updated": "2026-12-22 14:03 UTC",
- "errors": [
-  "Aquitaine Metals Closes C$100 Million IPO and C$18 Million Kinross Private Place: Expecting ',' delimiter: line 1 column 335 (char 334) b''"
- ]
+ "updated": "2026-12-22 14:12 UTC",
+ "errors": []
 }

@@ -1,8 +1,8 @@
 {
- "run": "2026-12-22 14:03 UTC",
- "new": 20,
+ "run": "2026-12-22 14:11 UTC",
+ "new": 15,
  "errors": [],
  "llm": true,
- "llm_labelled": 20,
- "kept": 3
+ "llm_labelled": 15,
+ "kept": 0
 }
