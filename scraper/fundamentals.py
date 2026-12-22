@@ -297,6 +297,36 @@ def peer_group(sector):
     return s.split("/")[0].strip().title()   # Industrials, Consumer, Technology, Communications, Healthcare
 
 
+def _hand_target(m, t):
+    kind = t.get("kind", "x")
+    lo, hi = t.get("low"), t.get("high")
+    if kind == "x":
+        v = m.get("leverage_x")
+        if v is None or hi is None:
+            return False
+        lo = lo if lo is not None else 0.0
+        m["vs_target"] = "above" if v > hi + 0.05 else ("below" if v < lo - 0.05 else "within")
+        m["over_target_x"] = round(v - hi, 2) if v > hi else 0.0
+    elif kind == "pct_min":
+        v = m.get("ffo_to_debt_pct")
+        if v is None or lo is None:
+            return False
+        # weaker credit = lower FFO/debt; "above" keeps meaning "more levered than target"
+        m["vs_target"] = "above" if v < lo - 0.2 else "within"
+        m["target_shortfall_pct"] = round(lo - v, 1) if v < lo else 0.0
+    elif kind == "abs_max":
+        v = m.get("net_debt_m")
+        if v is None or hi is None:
+            return False
+        m["vs_target"] = "above" if v > hi * 1.02 else "within"
+        m["over_target_m"] = round(v - hi) if v > hi else 0
+    else:
+        return False
+    m["target_basis"] = "company target (hand-entered)"
+    m["target"] = {k: t.get(k) for k in ("kind", "low", "high", "metric", "source", "as_of")}
+    return True
+
+
 def apply_benchmarks(companies, universe, targets):
     """companies: earnings.json 'companies' dict (mutated). Returns {group: (median, n)}."""
     sector = {c["name"]: c.get("sector", "") for c in universe}
@@ -318,19 +348,17 @@ def apply_benchmarks(companies, universe, targets):
         if not m:
             continue
         lev = m.get("leverage_x")
+        if m.get("target_basis") == "company target (hand-entered)":   # re-run: undo last pass
+            m["vs_target"] = "unknown"
+            for k in ("over_target_x", "target_shortfall_pct", "over_target_m", "target"):
+                m.pop(k, None)
         # 1) target stated in the filing itself (set by compute) wins
         if m.get("vs_target") not in (None, "unknown"):
             m["target_basis"] = "company target (filing)"
-        # 2) hand-entered target with a source
-        elif lev is not None and name in targets and targets[name].get("high") is not None:
-            t = targets[name]
-            lo, hi = t.get("low") if t.get("low") is not None else 0.0, t["high"]
-            m["vs_target"] = "above" if lev > hi + 0.05 else ("below" if lev < lo - 0.05 else "within")
-            m["over_target_x"] = round(lev - hi, 2) if lev > hi else 0.0
-            m["target_basis"] = "company target (hand-entered)"
-            m["target"] = {"low": t.get("low"), "high": hi, "metric": t.get("metric"), "source": t.get("source")}
+        # 2) hand-entered target with a source. kind: "x" (multiple, low/high),
+        #    "pct_min" (e.g. FFO/debt >= low %), "abs_max" (net debt <= high, C$ millions)
+        elif name in targets and _hand_target(m, targets[name]):
             card["vs_target"] = m["vs_target"]
-            card["leverage_target"] = card.get("leverage_target") or f"{t.get('low')}x-{hi}x ({t.get('metric', 'net debt/EBITDA')})"
         else:
             m["target_basis"] = None
         # 3) peer comparison, always shown when available (context even when a target exists)

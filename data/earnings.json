@@ -1984,7 +1984,7 @@
    "source": "https://www.gibsonenergy.com/press-releases/gibson-energy-reports-third-quarter-2026-results-highlighted-by-record-consolidated-and-infrastructure-adjusted-ebitda-and-sanctions-the-chauvin-pipeline-expansion-project/",
    "net_debt_to_ebitda": "Net debt to adjusted EBITDA ratio of 3.9x on a trailing twelve-month basis (company non-GAAP definition)",
    "leverage_target": null,
-   "vs_target": "unknown",
+   "vs_target": "above",
    "capex_guidance": "Sanctions the Chauvin Pipeline Expansion Project; no capex amount stated in the text",
    "capex_change": null,
    "liquidity": null,
@@ -2074,7 +2074,7 @@
     "leverage_computed_x": 3.87,
     "leverage_x": 3.9,
     "leverage_gap_pct": -1,
-    "vs_target": "unknown",
+    "vs_target": "above",
     "interest_coverage_x": 4.6,
     "ffo_to_debt_pct": null,
     "liquidity_m": null,
@@ -2087,7 +2087,16 @@
      "leverage_reported",
      "net_debt_reported"
     ],
-    "target_basis": null
+    "target_basis": "company target (hand-entered)",
+    "over_target_x": 0.4,
+    "target": {
+     "kind": "x",
+     "low": 3.0,
+     "high": 3.5,
+     "metric": "net debt to adjusted EBITDA",
+     "source": "https://www.barchart.com/story/news/29899136/gibson-energy-announces-contract-extension-at-gateway-sanctioning-of-the-gateway-dredging-project-and-200-million-in-2025-growth-capital-share-buybacks",
+     "as_of": "Q3 2024"
+    }
    },
    "vs_target_llm": "unknown",
    "v": 2,

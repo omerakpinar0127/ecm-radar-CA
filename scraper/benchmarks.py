@@ -12,7 +12,7 @@ def run():
     uni = json.load(open(os.path.join(ROOT, "data", "universe.json")))["companies"]
     tpath = os.path.join(ROOT, "data", "targets.json")
     targets = (json.load(open(tpath)).get("companies") or {}) if os.path.exists(tpath) else {}
-    targets = {k: v for k, v in targets.items() if v.get("high") is not None and v.get("source")}
+    targets = {k: v for k, v in targets.items() if v.get("source") and (v.get("high") is not None or v.get("low") is not None)}
     med = F.apply_benchmarks(out["companies"], uni, targets)
     out["peer_medians"] = {g: {"median_x": m, "n": n} for g, (m, n) in med.items()}
     json.dump(out, open(path, "w"), indent=1, ensure_ascii=False)
