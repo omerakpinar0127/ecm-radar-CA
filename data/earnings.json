@@ -30,38 +30,128 @@
    "vs_target": "unknown",
    "capex_guidance": null,
    "capex_change": null,
-   "liquidity": "Total committed credit facilities C$23,221M; draws C$16,309M; available C$6,912M at Sept 30, 2026 (C$M).",
-   "maturities_24m": "Current portion of long-term debt C$7,406M at Sept 30, 2026 (C$M). Facility maturities run 2027-2031 and beyond.",
+   "liquidity": "Total committed credit facilities of 23,221 with 6,912 available as at September 30, 2026; plus $776 million unutilized uncommitted LC facilities.",
+   "maturities_24m": "Current portion of long-term debt of 7,406 as at September 30, 2026; credit facilities back-stopping commercial paper scheduled to mature 2027 to 2049.",
    "funding_language": [
-    "we also identify other potential sources of debt and equity funding alternatives, including reinstatement of our dividend reinvestment and share purchase plan or at-the-market equity issuances",
-    "On September 14, 2026, we closed a public offering of 44,735,000 common shares of Enbridge at a price of $ 66",
-    "primary sources of liquidity and capital resources are funds generated from operations, the issuance of commercial paper and draws under committed credit facilities, and long-term debt"
+    "Net proceeds from the sale of common shares were used to partially fund the Salt Creek Crude Acquisition, with the remaining proceeds available to fund future growth opportunities.",
+    "KKR & Co. Inc... has committed to contribute approximately $ 2.0 billion to fund the Expansions in exchange for additional Class II units."
    ],
    "equity_tools": [],
-   "assessment": "No explicit leverage or capex gap is quantified in the excerpts. A C$66 common share offering closed in September 2026, and ATM and DRIP are only identified as alternatives, not in place.",
+   "key_dates": [
+    {
+     "date": "2026-10-09",
+     "kind": "M&A closing",
+     "text": "Acquired FS Crude (Salt Creek crude assets) for about C$892 million (US$625 million)",
+     "est": false
+    }
+   ],
+   "assessment": "Enbridge raised C$3.0 billion of common equity in September 2026, largely covering the Salt Creek acquisition, with no further equity plan stated in these excerpts. Liquidity of C$6.9 billion undrawn is adequate, so no clear near-term equity gap is evident.",
    "trigger": null,
    "method": "edgar",
-   "read": "2026-12-13"
+   "facts": [
+    {
+     "metric": "cash",
+     "value": 4898,
+     "unit": "millions",
+     "currency": "CAD",
+     "period": "as at 2026-09-30",
+     "period_months": null,
+     "quote": "Cash and cash equivalents ¶ | ¶ | 4,898 ¶ | ¶ | ¶ | 1,094",
+     "verified": true
+    },
+    {
+     "metric": "undrawn_facilities",
+     "value": 6912,
+     "unit": "millions",
+     "currency": "CAD",
+     "period": "as at 2026-09-30",
+     "period_months": null,
+     "quote": "Total committed credit facilities ¶ | ¶ | ¶ | 23,221 ¶ | ¶ | ¶ | 16,309 ¶ | ¶ | ¶ | 6,912",
+     "verified": true
+    },
+    {
+     "metric": "capex_ttm",
+     "value": 9040,
+     "unit": "millions",
+     "currency": "CAD",
+     "period": "nine months 2026",
+     "period_months": 9,
+     "quote": "3,517 ¶ | ¶ | ¶ | 2,347 ¶ | ¶ | ¶ | 9,040 ¶ | ¶ | ¶ | 6,041",
+     "verified": true
+    },
+    {
+     "metric": "dividends_ttm",
+     "value": 6355,
+     "unit": "millions",
+     "currency": "CAD",
+     "period": "nine months 2026",
+     "period_months": 9,
+     "quote": "Common share dividends ¶ | ¶ | ( 6,355 ¶ | ) ¶ | ¶ | ( 6,164 ¶ | )",
+     "verified": true
+    },
+    {
+     "metric": "maturities_24m",
+     "value": 7406,
+     "unit": "millions",
+     "currency": "CAD",
+     "period": "as at 2026-09-30 (current portion, due within 12 months)",
+     "period_months": null,
+     "quote": "Current portion of long-term debt ¶ | ¶ | 7,406 ¶ | ¶ | ¶ | 5,031",
+     "verified": true
+    }
+   ],
+   "checks": {
+    "extracted": 5,
+    "verified": 5,
+    "dropped": {}
+   },
+   "metrics": {
+    "currency": "CAD",
+    "basis": {
+     "net_debt": null,
+     "leverage": null,
+     "capex": "trailing"
+    },
+    "net_debt_m": null,
+    "leverage_reported_x": null,
+    "leverage_computed_x": null,
+    "leverage_x": null,
+    "vs_target": "unknown",
+    "interest_coverage_x": null,
+    "ffo_to_debt_pct": null,
+    "liquidity_m": 11810.0,
+    "liquidity_to_maturities_x": 1.59,
+    "facts_used": [
+     "capex_ttm",
+     "cash",
+     "dividends_ttm",
+     "maturities_24m",
+     "undrawn_facilities"
+    ],
+    "annualized": [
+     "capex_ttm (9m x 1.33333)",
+     "dividends_ttm (9m x 1.33333)"
+    ]
+   },
+   "vs_target_llm": "unknown",
+   "v": 2,
+   "read": "2026-12-22"
   },
   "Keyera": {
    "period": "Q3 2026",
    "filed": "2026-11-10",
    "source": "https://www.keyera.com/news-and-stories/news-releases/keyera-announces-2026-third-quarter-results-and-2027-guidance/",
-   "net_debt_to_ebitda": "Net debt to adjusted EBITDA of approximately 3.6 times at quarter end (company's adjusted EBITDA definition; excludes non-cash items such as unrealized commodity contract gains/losses and FX on U.S. debt).",
-   "leverage_target": "Long-term target range of 2.5 to 3.0 times net debt to adjusted EBITDA; company expects to return to the range in 2028.",
+   "net_debt_to_ebitda": "Net debt to adjusted EBITDA of 3.6 times, as the release reports it; the release's own definition was not verified.",
+   "leverage_target": "Long-term target range of 2.5 to 3.0 times net debt to adjusted EBITDA.",
    "vs_target": "above",
-   "capex_guidance": "Growth capital expenditures of $630 million to $670 million, primarily KAPS Zone 4, KFS Frac III and ACE Rail Terminal. The snippet I could read does not label the year, though the release is titled 2027 guidance. Maintenance capex guidance for 2026 is $260 million to $280 million.",
-   "capex_change": "2026 maintenance capital expenditures guidance increased by $20 million to $260 million–$280 million.",
+   "capex_guidance": "Per a GuruFocus summary of the call (not release text): 2026 maintenance capex guidance increased to $260–280 million. Release text not verified.",
+   "capex_change": "Per GuruFocus summary of the call: maintenance capex guidance increased by $20 million. Release text not verified.",
    "liquidity": null,
    "maturities_24m": null,
-   "funding_language": [
-    "expect to return to our target range in 2028",
-    "capital dropping off in 2028 as EBITDA from the projects comes online",
-    "Most major project spending completes by the end of 2027"
-   ],
+   "funding_language": [],
    "equity_tools": [],
    "key_dates": [],
-   "assessment": "Leverage is above the 2.5x–3.0x target and the company plans to deleverage through EBITDA growth as projects complete, with no equity issuance, ATM, DRIP or asset sale in the material I could read. I did not retrieve the full MD&A financing section (total debt, cash, liquidity, maturities), so an equity gap cannot be ruled out.",
+   "assessment": "Leverage of 3.6x is above the 2.5–3.0x target, and the Q3 release cites growth capex of 522,933 for nine months. I could not read the MD&A financing sections, so no stated funding plan or equity program is confirmed.",
    "trigger": null,
    "method": "web",
    "facts": [
@@ -71,7 +161,8 @@
      "unit": "x",
      "currency": null,
      "period": "as at 2026-09-30",
-     "quote": "ended the quarter with net debt to adjusted EBITDA² of 3.6 times, above its long-term target range of 2.5 to 3.0 times.",
+     "period_months": null,
+     "quote": "The company ended the quarter with net debt to adjusted EBITDA² of 3.6 times, above its long-term target range of 2.5 to 3.0 times.",
      "verified": true
     },
     {
@@ -79,8 +170,9 @@
      "value": 2.5,
      "unit": "x",
      "currency": null,
-     "period": "long-term target",
-     "quote": "ended the quarter with net debt to adjusted EBITDA² of 3.6 times, above its long-term target range of 2.5 to 3.0 times.",
+     "period": "as at 2026-09-30",
+     "period_months": null,
+     "quote": "above its long-term target range of 2.5 to 3.0 times.",
      "verified": true
     },
     {
@@ -88,16 +180,17 @@
      "value": 3.0,
      "unit": "x",
      "currency": null,
-     "period": "long-term target",
-     "quote": "ended the quarter with net debt to adjusted EBITDA² of 3.6 times, above its long-term target range of 2.5 to 3.0 times.",
+     "period": "as at 2026-09-30",
+     "period_months": null,
+     "quote": "above its long-term target range of 2.5 to 3.0 times.",
      "verified": true
     }
    ],
    "checks": {
-    "extracted": 4,
+    "extracted": 7,
     "verified": 3,
     "dropped": {
-     "quote not in source": 1
+     "quote not in source": 4
     }
    },
    "metrics": {
@@ -157,10 +250,10 @@
    "net_debt_to_ebitda": null,
    "leverage_target": null,
    "vs_target": "unknown",
-   "capex_guidance": "Approximately $6.0B capex for 2026; new 2027-2031 capital plan of $32.2B, supporting 7.5% rate base growth.",
-   "capex_change": "2026 capex raised to approximately $6.0B from $5.6B; 2027-2031 plan is $3.4B higher than the prior plan.",
-   "liquidity": "Cash and cash equivalents of $1,883 million at 2026-09-30; undrawn committed facility amount not stated in excerpt.",
-   "maturities_24m": "Current installments of long-term debt of $3,967 million at 2026-09-30 (due within 12 months); no 24-month maturity schedule in excerpt.",
+   "capex_guidance": "Five-year 2027-2031 capital plan of $32.2 billion; 2026 capital expenditures approximately $6.0 billion.",
+   "capex_change": "2026 capex up from $5.6 billion previously anticipated; 2027-2031 plan $3.4 billion higher than prior five-year plan.",
+   "liquidity": null,
+   "maturities_24m": "Current installments of long-term debt of $3,967 million as at September 30, 2026 (within 12 months); no 24-month total stated.",
    "funding_language": [
     "The five-year capital plan is expected to be funded primarily by cash from operations and regulated utility debt.",
     "Common equity is expected to be predominantly supported by the Corporation's dividend reinvestment plan.",
@@ -172,13 +265,13 @@
     "Hybrid"
    ],
    "key_dates": [],
-   "assessment": "Capex was raised and year-to-date capex of $4,218M exceeded operating cash flow of $3,533M, so the plan relies on debt and equity. The company plans to re-establish its ATM in early 2027 and relies on the DRIP, so an equity supply event is likely within 12 months, though its size is not disclosed.",
+   "assessment": "The $32.2 billion plan implies sizable equity needs, which management plans to fund mainly via DRIP, with the ATM re-established in early 2027 after a new shelf. A supply event is plausible in the next 12 months, but no size or leverage gap is quantified.",
    "trigger": {
     "trigger_type": "Capex funding need",
     "product": "ATM program",
     "size_cad_m": null,
-    "timing": "early 2027 (ATM re-establishment)",
-    "angle": "Capex raised to $6.0B for 2026 and a $32.2B 2027-2031 plan, with a planned ATM relaunch in early 2027 to fund common equity needs.",
+    "timing": "early 2027",
+    "angle": "New shelf and re-established ATM in early 2027 to fund the raised $32.2B capital plan alongside DRIP.",
     "confidence": "medium"
    },
    "method": "edgar",
@@ -189,6 +282,7 @@
      "unit": "millions",
      "currency": "CAD",
      "period": "as at 2026-09-30",
+     "period_months": null,
      "quote": "Cash and cash equivalents | $ | 1,883 | $ | 367",
      "verified": true
     },
@@ -198,6 +292,7 @@
      "unit": "billions",
      "currency": "CAD",
      "period": "2026 guidance",
+     "period_months": 12,
      "quote": "Capital expenditures for 2026 are expected to be approximately $6.0 billion, up from $5.6 billion previously anticipated for the year.",
      "verified": true
     },
@@ -206,7 +301,8 @@
      "value": 4218,
      "unit": "millions",
      "currency": "CAD",
-     "period": "YTD Q3 2026",
+     "period": "nine months 2026",
+     "period_months": 9,
      "quote": "Capital Expenditures | 1,492 | 1,316 | 176 | 4,218 | 4,171 | 47",
      "verified": true
     },
@@ -215,7 +311,8 @@
      "value": 3533,
      "unit": "millions",
      "currency": "CAD",
-     "period": "YTD Q3 2026",
+     "period": "nine months 2026",
+     "period_months": 9,
      "quote": "Cash from operating activities | 1,301 | 1,027 | 3,533 | 3,044",
      "verified": true
     },
@@ -224,17 +321,19 @@
      "value": 1154,
      "unit": "millions",
      "currency": "CAD",
-     "period": "YTD Q3 2026",
+     "period": "nine months 2026",
+     "period_months": 9,
      "quote": "Finance charges | (395) | (370) | (1,154) | (1,109)",
      "verified": true
     },
     {
      "metric": "dividends_ttm",
-     "value": 653,
+     "value": 637,
      "unit": "millions",
      "currency": "CAD",
-     "period": "YTD Q3 2026 (declared)",
-     "quote": "Dividends declared on common shares ($1.28 per share) | — | — | — | — | — | (653) | — | (653)",
+     "period": "nine months 2026",
+     "period_months": 9,
+     "quote": "Common shares, net of dividends reinvested | (217) | (198) | (637) | (581)",
      "verified": true
     }
    ],
@@ -259,8 +358,8 @@
     "ffo_to_debt_pct": null,
     "liquidity_m": 1883.0,
     "liquidity_to_maturities_x": null,
-    "funding_need_12m_m": 3120.0,
-    "gap_after_liquidity_m": 1237.0,
+    "funding_need_12m_m": 2138.7,
+    "gap_after_liquidity_m": 255.7,
     "facts_used": [
      "capex_next12",
      "capex_ttm",
@@ -268,6 +367,11 @@
      "cfo_ttm",
      "dividends_ttm",
      "interest_expense_ttm"
+    ],
+    "annualized": [
+     "cfo_ttm (9m x 1.33333)",
+     "dividends_ttm (9m x 1.33333)",
+     "interest_expense_ttm (9m x 1.33333)"
     ]
    },
    "vs_target_llm": "unknown",
@@ -1720,29 +1824,29 @@
   "Gibson Energy": {
    "period": "Q3 2026",
    "filed": "2026-11-02",
-   "source": "https://www.globenewswire.com/news-release/2026/11/02/3393697/0/en/gibson-energy-reports-third-quarter-2026-results-highlighted-by-record-consolidated-and-infrastructure-adjusted-ebitda-and-sanctions-the-chauvin-pipeline-expansion-project.html",
-   "net_debt_to_ebitda": "Consolidated net debt to adjusted EBITDA of 3.9x, down from 4.2x last quarter, per the Q3 2026 earnings call; the MD&A net debt calculation was not accessible in full, so the company's exact definition could not be confirmed.",
-   "leverage_target": null,
-   "vs_target": "unknown",
-   "capex_guidance": "Chauvin pipeline expansion sanctioned, expected to increase system capacity by approximately 50%; no dollar capex figure was visible in the text reviewed.",
+   "source": "https://www.gibsonenergy.com/press-releases/gibson-energy-reports-third-quarter-2026-results-highlighted-by-record-consolidated-and-infrastructure-adjusted-ebitda-and-sanctions-the-chauvin-pipeline-expansion-project/",
+   "net_debt_to_ebitda": "Net debt to adjusted EBITDA ratio (non-GAAP), 3.9x on a trailing twelve-month basis; pro forma 3.7x per call summary",
+   "leverage_target": "Long-term consolidated target of 3.0–3.5x, expected in early 2027 (per earnings call summary)",
+   "vs_target": "above",
+   "capex_guidance": "Chauvin pipeline expansion project sanctioned; expected to increase system capacity by 50%. Dollar capex amount not retrieved.",
    "capex_change": null,
-   "liquidity": null,
+   "liquidity": "Billion-dollar revolving credit facility fully undrawn (per earnings call summary)",
    "maturities_24m": null,
    "funding_language": [
-    "Growth investment, Chauvin expansion, and deleveraging remain priorities",
-    "concurrent $215 million equity financing"
+    "our improving leverage, strong liquidity, and the supportive market backdrop provide a solid financial foundation",
+    "Growth investment, Chauvin expansion, and deleveraging remain priorities"
    ],
    "equity_tools": [],
    "key_dates": [],
-   "assessment": "Leverage is improving (3.9x, down from 4.2x) and no explicit equity, ATM, or DRIP plan appeared in the text I could access; the $215 million equity financing cited relates to the earlier Chauvin acquisition. The MD&A financing sections, leverage target, and expansion funding plan could not be read in full, so a gap cannot be ruled out, but none is shown.",
+   "assessment": "Leverage of 3.9x is above the stated 3.0–3.5x target, but the company points to EBITDA growth and an undrawn revolver rather than any stated equity plan, so no explicit equity supply event is disclosed. Only search snippets were available; the full MD&A cash flow and capex figures were not read, so cash, CFO, interest, dividends and maturities are omitted.",
    "trigger": null,
    "method": "web",
    "facts": [],
    "checks": {
-    "extracted": 2,
+    "extracted": 6,
     "verified": 0,
     "dropped": {
-     "source not readable": 2
+     "quote not in source": 6
     }
    },
    "metrics": {
@@ -1763,9 +1867,10 @@
     "liquidity_to_maturities_x": null,
     "facts_used": []
    },
-   "vs_target_llm": "unknown",
+   "vs_target_llm": "above",
    "v": 2,
-   "read": "2026-12-22"
+   "read": "2026-12-22",
+   "watchlist": true
   },
   "Secure Waste Infrastructure": {
    "period": "Q3 2025",
@@ -4401,8 +4506,11 @@
    "read": "2026-12-21"
   }
  },
- "updated": "2026-12-22 01:12 UTC",
+ "updated": "2026-12-22 01:18 UTC",
  "log": [
-  "ok TransAlta: None unknown facts 0/0"
+  "ok Enbridge: Q3 2026 unknown facts 5/5",
+  "ok Keyera: Q3 2026 above facts 3/7",
+  "TRIGGER Fortis: Capex funding need (medium)",
+  "ok Gibson Energy: Q3 2026 above facts 0/6"
  ]
 }
