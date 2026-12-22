@@ -710,13 +710,18 @@
      "date": "2026-11-03",
      "text": "Q3 2026 results / MD&A: Equity needs appear largely addressed by DRIP, hybrid junior subordinated notes and ATM sales, but the ATM expires January 10, 2027 with only $237 million remaining, so a re-established program is a supply event within 12 months.",
      "link": "https://www.sec.gov/Archives/edgar/data/1666175/000166617526000042/a2026q3ex991pressrelease.htm"
+    },
+    {
+     "date": "2026-11-03",
+     "text": "Q3 2026 results / MD&A: Capex was raised and year-to-date capex of $4,218M exceeded operating cash flow of $3,533M, so the plan relies on debt and equity. The company plans to re-establish its ATM in early 2027 and relies on the DRIP, so an equity supply event is likely within 12 months, though its size is not disclosed.",
+     "link": "https://www.sec.gov/Archives/edgar/data/1666175/000166617526000042/a2026q3ex991pressrelease.htm"
     }
    ],
    "relationships": [],
    "auto": true,
    "verified": false,
    "first_seen": "2026-12-13",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-22",
    "rejected": true,
    "reject_reason": "Promoted to verified manual prospect"
   },
