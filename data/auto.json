@@ -1,6 +1,21 @@
 {
- "updated": "2026-12-22 08:13 UTC",
+ "updated": "2026-12-22 08:59 UTC",
  "items": [
+  {
+   "date": "2026-12-22",
+   "title": "Silicon Metals Corp. Closes Initial Tranche of Unit Offering for Aggregate Gross Proceeds of $276,170",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNM0hiR3RVdWJYdGU1Umx5TkxkRG0tcVRwNFVTaUt0NjJlYjdqOHdRbWM2bEY2c3JFbkZnaHBhZDNuNS1LaTdvQmdyYzZ0TmJRaHFkUl9BMHdqRjRWNTlXSkRTWW5FSm51QmdVOVcwR29aeXVBUTZDY3dDQ0xOcWRqR25ob1F0ZHAzdDhV?oc=5",
+   "publisher": "Yahoo! Finance Canada",
+   "issuer": "Silicon Metals Corp.",
+   "type": "Private placement",
+   "size_cad_m": 0.276,
+   "upsized": false,
+   "banks": [],
+   "summary": "Silicon Metals closes initial tranche of unit offering for $276,170 aggregate gross proceeds.",
+   "kind": "deal",
+   "method": "llm",
+   "verified": false
+  },
   {
    "date": "2026-12-22",
    "title": "Blue Moon Metals Upsizes Bought Deal Private Placement to Approximately C$55 Million From C$30 Million",
