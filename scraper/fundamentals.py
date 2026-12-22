@@ -270,3 +270,77 @@ def compute(facts):
     if annualized:
         m["annualized"] = sorted(set(annualized))
     return m
+
+
+# ---------------------------------------------------------------- benchmarks (no API calls)
+# When a company states no leverage target, compare it with (1) a hand-entered target from
+# data/targets.json (company's own words in an annual MD&A / investor deck, with a source link),
+# else (2) the median of its sector peers' verified leverage. Every card says which one it used.
+PEER_MIN = 4          # peers with verified leverage needed before a median is shown
+PEER_BAND = 0.3       # within +/-0.3x of the median = "in line"
+
+
+def peer_group(sector):
+    s = (sector or "").lower()
+    if not s or s.startswith("financials"):
+        return None   # banks / insurers / asset managers: debt/EBITDA is not meaningful
+    if any(k in s for k in ("midstream", "gas storage", "propane")):
+        return "Midstream"
+    if s.startswith("utilities") or s.startswith("infrastructure") or s.startswith("nuclear"):
+        return "Utilities & infrastructure"
+    if s.startswith("energy"):
+        return "Oil & gas, services & royalties"
+    if s.startswith("real estate"):
+        return "Real estate"
+    if s.startswith("mining") or s.startswith("materials"):
+        return "Mining & materials"
+    return s.split("/")[0].strip().title()   # Industrials, Consumer, Technology, Communications, Healthcare
+
+
+def apply_benchmarks(companies, universe, targets):
+    """companies: earnings.json 'companies' dict (mutated). Returns {group: (median, n)}."""
+    sector = {c["name"]: c.get("sector", "") for c in universe}
+    groups = {}
+    for name, card in companies.items():
+        m = card.get("metrics") or {}
+        g = peer_group(sector.get(name))
+        if g and m.get("leverage_x") is not None:
+            groups.setdefault(g, []).append(m["leverage_x"])
+    medians = {}
+    for g, vals in groups.items():
+        v = sorted(vals)
+        if len(v) >= PEER_MIN:
+            mid = len(v) // 2
+            medians[g] = (round(v[mid] if len(v) % 2 else (v[mid - 1] + v[mid]) / 2, 2), len(v))
+
+    for name, card in companies.items():
+        m = card.get("metrics")
+        if not m:
+            continue
+        lev = m.get("leverage_x")
+        # 1) target stated in the filing itself (set by compute) wins
+        if m.get("vs_target") not in (None, "unknown"):
+            m["target_basis"] = "company target (filing)"
+        # 2) hand-entered target with a source
+        elif lev is not None and name in targets and targets[name].get("high") is not None:
+            t = targets[name]
+            lo, hi = t.get("low") if t.get("low") is not None else 0.0, t["high"]
+            m["vs_target"] = "above" if lev > hi + 0.05 else ("below" if lev < lo - 0.05 else "within")
+            m["over_target_x"] = round(lev - hi, 2) if lev > hi else 0.0
+            m["target_basis"] = "company target (hand-entered)"
+            m["target"] = {"low": t.get("low"), "high": hi, "metric": t.get("metric"), "source": t.get("source")}
+            card["vs_target"] = m["vs_target"]
+            card["leverage_target"] = card.get("leverage_target") or f"{t.get('low')}x-{hi}x ({t.get('metric', 'net debt/EBITDA')})"
+        else:
+            m["target_basis"] = None
+        # 3) peer comparison, always shown when available (context even when a target exists)
+        g = peer_group(sector.get(name))
+        if lev is not None and g in medians:
+            med, n = medians[g]
+            vs = "above" if lev > med + PEER_BAND else ("below" if lev < med - PEER_BAND else "in line")
+            m["peers"] = {"group": g, "median_x": med, "n": n, "vs": vs}
+            if not m.get("target_basis"):
+                m["target_basis"] = "peers"
+        else:
+            m.pop("peers", None)
+    return medians

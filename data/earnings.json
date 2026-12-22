@@ -120,7 +120,8 @@
     ],
     "annualized": [
      "dividends_ttm (9m x 1.33333)"
-    ]
+    ],
+    "target_basis": null
    },
    "vs_target_llm": "unknown",
    "v": 2,
@@ -279,7 +280,8 @@
      "dividends_ttm (9m x 1.33333)",
      "ebitda_ttm (9m x 1.33333)",
      "ffo_ttm (9m x 1.33333)"
-    ]
+    ],
+    "target_basis": "company target (filing)"
    },
    "vs_target_llm": "above",
    "v": 2,
@@ -430,7 +432,8 @@
     ],
     "annualized": [
      "cfo_ttm (9m x 1.33333)"
-    ]
+    ],
+    "target_basis": null
    },
    "vs_target_llm": "unknown",
    "v": 2,
@@ -795,7 +798,8 @@
     ],
     "annualized": [
      "interest_expense_ttm (9m x 1.33333)"
-    ]
+    ],
+    "target_basis": null
    },
    "vs_target_llm": "unknown",
    "v": 2,
@@ -2082,7 +2086,8 @@
      "interest_expense_ttm",
      "leverage_reported",
      "net_debt_reported"
-    ]
+    ],
+    "target_basis": null
    },
    "vs_target_llm": "unknown",
    "v": 2,
@@ -4727,5 +4732,6 @@
   "ok Enbridge: Q3 2026 unknown facts 4/4",
   "ok Keyera: Q3 2026 above facts 9/10",
   "ok Gibson Energy: Q3 2026 unknown facts 6/6"
- ]
+ ],
+ "peer_medians": {}
 }

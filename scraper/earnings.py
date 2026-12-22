@@ -309,6 +309,8 @@ def main():
     out["updated"] = datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M UTC")
     out["log"] = log
     json.dump(out, open(path, "w"), indent=1, ensure_ascii=False)
+    import benchmarks
+    benchmarks.run()  # hand-entered targets + sector peer medians, no API calls
     print("\n".join(log))
 
 

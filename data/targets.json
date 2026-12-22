@@ -1,0 +1,110 @@
+{
+ "note": "Hand-entered leverage targets, in the company's own words. Fill low/high (x), metric (e.g. 'debt to EBITDA'), source (URL of the annual MD&A or investor deck where the target is stated) and as_of. Entries without a source are ignored. Targets stated in a filing the earnings reader already read are picked up automatically and win over this file.",
+ "companies": {
+  "Enbridge": {
+   "low": null,
+   "high": null,
+   "metric": null,
+   "source": null,
+   "as_of": null
+  },
+  "Fortis": {
+   "low": null,
+   "high": null,
+   "metric": null,
+   "source": null,
+   "as_of": null
+  },
+  "TC Energy": {
+   "low": null,
+   "high": null,
+   "metric": null,
+   "source": null,
+   "as_of": null
+  },
+  "Keyera": {
+   "low": null,
+   "high": null,
+   "metric": null,
+   "source": null,
+   "as_of": null
+  },
+  "Gibson Energy": {
+   "low": null,
+   "high": null,
+   "metric": null,
+   "source": null,
+   "as_of": null
+  },
+  "TransAlta": {
+   "low": null,
+   "high": null,
+   "metric": null,
+   "source": null,
+   "as_of": null
+  },
+  "AltaGas": {
+   "low": null,
+   "high": null,
+   "metric": null,
+   "source": null,
+   "as_of": null
+  },
+  "South Bow": {
+   "low": null,
+   "high": null,
+   "metric": null,
+   "source": null,
+   "as_of": null
+  },
+  "Emera": {
+   "low": null,
+   "high": null,
+   "metric": null,
+   "source": null,
+   "as_of": null
+  },
+  "Hydro One": {
+   "low": null,
+   "high": null,
+   "metric": null,
+   "source": null,
+   "as_of": null
+  },
+  "Pembina Pipeline": {
+   "low": null,
+   "high": null,
+   "metric": null,
+   "source": null,
+   "as_of": null
+  },
+  "Canadian Natural Resources": {
+   "low": null,
+   "high": null,
+   "metric": null,
+   "source": null,
+   "as_of": null
+  },
+  "Cenovus Energy": {
+   "low": null,
+   "high": null,
+   "metric": null,
+   "source": null,
+   "as_of": null
+  },
+  "Alimentation Couche-Tard": {
+   "low": null,
+   "high": null,
+   "metric": null,
+   "source": null,
+   "as_of": null
+  },
+  "BCE": {
+   "low": null,
+   "high": null,
+   "metric": null,
+   "source": null,
+   "as_of": null
+  }
+ }
+}
