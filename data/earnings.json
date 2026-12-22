@@ -513,10 +513,36 @@
    "funding_language": [],
    "equity_tools": [],
    "key_dates": [],
-   "assessment": "No document text was provided, only a URL, and I could not retrieve it. Without the filing's content I cannot confirm leverage, capex, or funding plans, so no equity funding gap or supply event can be identified.",
+   "assessment": "The excerpt contains only forward-looking-statement boilerplate, a currency note and investor contact details, with no financial figures, guidance or funding language. No equity funding gap or supply event can be identified from it.",
    "trigger": null,
    "method": "edgar",
-   "read": "2026-12-17"
+   "facts": [],
+   "checks": {
+    "extracted": 0,
+    "verified": 0,
+    "dropped": {}
+   },
+   "metrics": {
+    "currency": null,
+    "basis": {
+     "net_debt": null,
+     "leverage": null,
+     "capex": null
+    },
+    "net_debt_m": null,
+    "leverage_reported_x": null,
+    "leverage_computed_x": null,
+    "leverage_x": null,
+    "vs_target": "unknown",
+    "interest_coverage_x": null,
+    "ffo_to_debt_pct": null,
+    "liquidity_m": null,
+    "liquidity_to_maturities_x": null,
+    "facts_used": []
+   },
+   "vs_target_llm": "unknown",
+   "v": 2,
+   "read": "2026-12-22"
   },
   "Brookfield Renewable": {
    "period": "Q3 2026",
@@ -4375,10 +4401,8 @@
    "read": "2026-12-21"
   }
  },
- "updated": "2026-12-22 01:11 UTC",
+ "updated": "2026-12-22 01:12 UTC",
  "log": [
-  "ok Keyera: Q3 2026 above facts 3/4",
-  "TRIGGER Fortis: Capex funding need (medium)",
-  "ok Gibson Energy: Q3 2026 unknown facts 0/2"
+  "ok TransAlta: None unknown facts 0/0"
  ]
 }
