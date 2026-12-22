@@ -6,9 +6,14 @@ and funding, and Claude turns them into a scorecard.
 TSX-only / private: Claude uses web search to find the latest results release / MD&A.
 A scorecard that shows a funding gap becomes a trigger (AUTO prospect or NEW SIGNAL).
 Writes data/earnings.json and merges triggers into data/prospects_auto.json.
+
+v2 (stages 1-3, see fundamentals.py): tables kept as rows, whole MD&A financing sections,
+every extracted number must carry a verbatim quote that is checked against the source, and
+leverage / coverage / liquidity / funding gap are computed in code from verified facts only.
 """
 import html, json, os, re, sys, time, urllib.request
 import budget
+import fundamentals as F
 from datetime import datetime, timezone
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -17,6 +22,7 @@ KEY = os.environ.get("ANTHROPIC_API_KEY")
 MODEL = os.environ.get("ECM_EARNINGS_MODEL", "claude-haiku-5-5")
 WEB_MAX = int(os.environ.get("EARN_WEB_MAX", "25"))  # web reads per run (TSX-only names)
 FORMS = {"6-K", "40-F", "10-Q", "10-K", "20-F"}
+VERSION = 2
 KW = re.compile(r"net debt|debt[- ]to[- ]|leverage|EBITDA|capital expenditure|capital program|capital plan|capex|"
                 r"liquidity|maturit|credit facilit|financing plan|fund(ed|ing) (through|with|by)|equity|at-the-market|"
                 r"\bATM\b|dividend reinvestment|DRIP|asset sale|divest|bridge|hybrid|rating", re.I)
@@ -36,27 +42,19 @@ def get(url, sec=False, data=None, headers=None, timeout=60):
 
 
 def text_of(b):
-    t = b.decode("utf-8", "replace")
-    t = re.sub(r"(?is)<(script|style).*?</\1>", " ", t)
-    t = re.sub(r"(?s)<[^>]+>", " ", t)
-    return re.sub(r"\s+", " ", html.unescape(t))
+    return F.html_to_text(b)
 
 
-def windows(text, limit=22000):
-    out, used = [], 0
-    for m in re.finditer(r"[^.]{0,350}(" + KW.pattern + r")[^.]{0,450}\.", text, re.I):
-        p = m.group(0).strip()
-        if p in out:
-            continue
-        out.append(p)
-        used += len(p)
-        if used > limit:
-            break
-    return " … ".join(out)
+def windows(text, limit=40000):
+    return F.excerpt(text, limit)
 
 
 SCHEMA = """Output ONLY one JSON object:
 {"period": "e.g. Q3 2026", "filed": "YYYY-MM-DD", "source": "URL",
+ "facts": [up to 16 of {"metric": one of [""" + ", ".join('"%s"' % k for k in F.METRICS) + """],
+           "value": number exactly as printed (no unit words), "unit": "thousands|millions|billions|x",
+           "currency": "CAD|USD|other or null for ratios", "period": "e.g. TTM Q3 2026, FY2025, as at 2026-09-30, 2027 guidance",
+           "quote": "the exact words or table row from the text that contain this number, copied character for character, max 40 words"}],
  "net_debt_to_ebitda": "as the company reports it, with its own definition, or null",
  "leverage_target": "the company's stated target or range, or null",
  "vs_target": "above|within|below|unknown",
@@ -71,7 +69,9 @@ SCHEMA = """Output ONLY one JSON object:
  "trigger": null or {"trigger_type": one of ["Leverage above target","Capex funding need","Acquisition funding","Strategic review","Spin-off / carve-out","Sponsor overhang"],
    "product": one of ["Primary follow-on","ATM program","Equity (acquisition funding)","Secondary","Convertible"],
    "size_cad_m": [low, high] or null, "timing": "short", "angle": "1 sentence", "confidence": "high|medium|low"}}
-Keep every string under 30 words. Output the JSON object last, after any searching, with no markdown fences.
+Metric meanings: """ + "; ".join(f"{k} = {v}" for k, v in F.METRICS.items()) + """.
+facts: only numbers printed in the text; never compute, convert or round; skip a metric you cannot quote. Table rows are
+separated by " ¶ " and cells by " | ": quote the row as it appears. Keep every other string under 30 words. Output the JSON object last, after any searching, with no markdown fences.
 Only set "trigger" when the documents show a concrete gap (e.g. leverage above target, capex raised with funding not covered by cash flow and debt, explicit equity/ATM/DRIP plans). Never invent numbers; use null."""
 
 
@@ -137,6 +137,35 @@ def merge_trigger(name, co, card, today):
     json.dump(db, open(path, "w"), indent=1, ensure_ascii=False)
 
 
+def fetch_text(url):
+    try:
+        raw = get(url, sec="sec.gov" in url, timeout=60)
+    except Exception:
+        return None
+    if raw[:4] == b"%PDF":
+        return None  # PDFs are not parsed; facts from them stay unverified
+    return text_of(raw)
+
+
+def score(card, source_text):
+    """Stages 2-3: verify the quoted facts against the source, then compute metrics in code."""
+    facts = card.pop("facts", None) or []
+    if source_text:
+        kept, dropped = F.verify(facts, source_text)
+    else:
+        kept, dropped = [], [{**f, "dropped": "source not readable"} for f in facts]
+    card["facts"] = kept
+    card["checks"] = {"extracted": len(facts), "verified": len(kept),
+                      "dropped": {r: sum(d["dropped"] == r for d in dropped) for r in {d["dropped"] for d in dropped}}}
+    m = F.compute(kept)
+    card["metrics"] = m
+    card["vs_target_llm"] = card.get("vs_target")
+    if m.get("vs_target") != "unknown":
+        card["vs_target"] = m["vs_target"]
+    card["v"] = VERSION
+    return card
+
+
 def main():
     if not KEY:
         sys.exit("ANTHROPIC_API_KEY required")
@@ -162,23 +191,27 @@ def main():
             if got:
                 form, date, url, text = got
                 prev = out["companies"].get(name, {})
-                if prev.get("filed") == date:
+                if prev.get("filed") == date and prev.get("v") == VERSION:
+                    continue
+                if not budget.ok("earnings"):
                     continue
                 card = claude(f"Company: {name}. Excerpts from its {form} filed {date} ({url}):\n\n{windows(text)}\n\n{SCHEMA}")
                 card.setdefault("source", url); card.setdefault("filed", date); card["method"] = "edgar"
+                score(card, text)
             else:
                 if co.get("private") and not co.get("tsx"):
                     continue
                 prev = out["companies"].get(name, {})
-                if prev.get("read") and (datetime.now(timezone.utc) - datetime.fromisoformat(prev["read"]).replace(tzinfo=timezone.utc)).days < 40:
+                if prev.get("v") == VERSION and prev.get("read") and (datetime.now(timezone.utc) - datetime.fromisoformat(prev["read"]).replace(tzinfo=timezone.utc)).days < 40:
                     continue  # results are quarterly; re-read ~every 40 days
                 if web_calls >= WEB_MAX or not budget.ok("earnings"):
                     continue
                 web_calls += 1
                 card = claude(f"Find the most recent quarterly results release and MD&A of {name} (TSX: {co.get('tsx')}), "
                               f"ideally on the company's investor-relations site or a newswire. Read the financing sections "
-                              f"(leverage, capital plan, liquidity, maturities, funding). Then:\n{SCHEMA}", search=True)
+                              f"(leverage, capital plan, liquidity, maturities, funding). Quote numbers exactly as the page prints them. Then:\n{SCHEMA}", search=True)
                 card["method"] = "web"
+                score(card, fetch_text(card["source"]) if card.get("source") else None)
             card["read"] = today
             out["companies"][name] = card
             t = card.get("trigger") or {}
@@ -189,7 +222,7 @@ def main():
                 merge_trigger(name, co, card, today)
                 log.append(f"TRIGGER {name}: {card['trigger'].get('trigger_type')} ({card['trigger'].get('confidence')})")
             else:
-                log.append(f"ok {name}: {card.get('period')} {card.get('vs_target')}")
+                log.append(f"ok {name}: {card.get('period')} {card.get('vs_target')} facts {card['checks']['verified']}/{card['checks']['extracted']}")
         except Exception as e:
             log.append(f"FAIL {name}: {e} {getattr(e, 'read', lambda: b'')()[:200]!r}")
         json.dump(out, open(path, "w"), indent=1, ensure_ascii=False)
