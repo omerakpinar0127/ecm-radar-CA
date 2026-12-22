@@ -7,7 +7,8 @@
    "high": 5.0,
    "metric": "debt to EBITDA",
    "source": "https://www.enbridge.com/Reports/2026-Strategic-Plan/Strategic-focus-areas",
-   "as_of": "2026 strategic plan"
+   "as_of": "2026 strategic plan",
+   "checked": "Cap IQ, 2026-12-21"
   },
   "TC Energy": {
    "kind": "x",
@@ -15,7 +16,8 @@
    "high": 4.75,
    "metric": "debt to EBITDA (long-term upper limit)",
    "source": "https://www.sec.gov/Archives/edgar/data/0001232384/000123238426000060/trp-09302026xexx991parta.htm",
-   "as_of": "Q3 2026"
+   "as_of": "Q3 2026",
+   "checked": "Cap IQ, 2026-12-21"
   },
   "Keyera": {
    "kind": "x",
@@ -23,7 +25,8 @@
    "high": 3.0,
    "metric": "net debt to adjusted EBITDA",
    "source": "https://www.keyera.com/?p=123171",
-   "as_of": "Dec 2024 update"
+   "as_of": "Dec 2024 update",
+   "checked": "Cap IQ, 2026-12-21"
   },
   "Gibson Energy": {
    "kind": "x",
@@ -31,7 +34,8 @@
    "high": 3.5,
    "metric": "net debt to adjusted EBITDA",
    "source": "https://www.barchart.com/story/news/29899136/gibson-energy-announces-contract-extension-at-gateway-sanctioning-of-the-gateway-dredging-project-and-200-million-in-2025-growth-capital-share-buybacks",
-   "as_of": "Q3 2024"
+   "as_of": "Q3 2024",
+   "checked": "Cap IQ, 2026-12-21"
   },
   "Pembina Pipeline": {
    "kind": "x",
@@ -39,7 +43,8 @@
    "high": 4.25,
    "metric": "proportionate debt to adjusted EBITDA",
    "source": "https://finance.yahoo.com/sectors/energy/articles/pembina-pipeline-unveils-3cs-strategy-192220518.html",
-   "as_of": "2026 investor update"
+   "as_of": "2026 investor update",
+   "checked": "Cap IQ, 2026-12-21"
   },
   "South Bow": {
    "kind": "x",
@@ -47,7 +52,8 @@
    "high": 4.0,
    "metric": "net debt to normalized EBITDA (medium-term goal)",
    "source": "https://www.fool.com/earnings/call-transcripts/2026/05/08/south-bow-sobo-q1-2026-earnings-transcript/",
-   "as_of": "Q1 2026"
+   "as_of": "Q1 2026",
+   "checked": "Cap IQ, 2026-12-21"
   },
   "AltaGas": {
    "kind": "x",
@@ -55,7 +61,8 @@
    "high": 5.0,
    "metric": "adjusted net debt to normalized EBITDA",
    "source": "https://www.cantechletter.com/newswires/altagas-announces-2027-guidance-six-percent-dividend-increase-and-positive-fid-on-reef-optimization-ii/",
-   "as_of": "Dec 2026"
+   "as_of": "Dec 2026",
+   "checked": "Cap IQ, 2026-12-21"
   },
   "BCE": {
    "kind": "x",
@@ -63,7 +70,8 @@
    "high": 3.5,
    "metric": "net debt leverage ratio (target by end 2027; policy ~3.0x)",
    "source": "https://stockanalysis.com/news/pr/269882-bce-reports-third-quarter-2026-results/",
-   "as_of": "Q3 2026"
+   "as_of": "Q3 2026",
+   "checked": "Cap IQ, 2026-12-21"
   },
   "Fortis": {
    "kind": "pct_min",
@@ -71,7 +79,8 @@
    "high": null,
    "metric": "FFO to debt, % (5-year plan average)",
    "source": "https://nasdaq.com/articles/fortis-fts-q3-2026-earnings-call-transcript",
-   "as_of": "Q3 2026"
+   "as_of": "Q3 2026",
+   "checked": "Cap IQ, 2026-12-21"
   },
   "Emera": {
    "kind": "pct_min",
@@ -79,7 +88,8 @@
    "high": null,
    "metric": "cash flow to debt, %",
    "source": "https://quartr.com/events/emera-incorporated-ema-investor-update_ofGneaHe",
-   "as_of": "investor update"
+   "as_of": "investor update",
+   "checked": "Cap IQ, 2026-12-21"
   },
   "Canadian Natural Resources": {
    "kind": "abs_max",
@@ -87,7 +97,8 @@
    "high": 12000,
    "metric": "net debt, C$M (100% of FCF to shareholders at or below)",
    "source": "https://www.sec.gov/Archives/edgar/data/1017413/000101741326000006/a12312025q4pressrelease.htm",
-   "as_of": "Q4 2025"
+   "as_of": "Q4 2025",
+   "checked": "Cap IQ, 2026-12-21"
   },
   "Cenovus Energy": {
    "kind": "abs_max",
@@ -95,7 +106,8 @@
    "high": 4000,
    "metric": "net debt, C$M (~1.0x AFF at US$45 WTI)",
    "source": "https://www.sec.gov/Archives/edgar/data/1475260/000147526025000013/q12025managementsdiscussio.htm",
-   "as_of": "Q1 2025"
+   "as_of": "Q1 2025",
+   "checked": "Cap IQ, 2026-12-21"
   },
   "TransAlta": {
    "kind": "x",
