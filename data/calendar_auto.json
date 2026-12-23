@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23 16:58 UTC",
+ "updated": "2026-12-23 17:54 UTC",
  "rule": "Pre-mandate dates only. Finished deals appear as their lock-up expiry, never as the deal itself.",
  "events": [
   {
@@ -173,6 +173,17 @@
    "est": true,
    "reported": false,
    "source": "https://www.newswire.ca/news-releases/chartwell-announces-closing-of-862-5-million-trust-unit-offering-801087365.html",
+   "auto": true,
+   "hot": false
+  },
+  {
+   "date": "2027-03-22",
+   "issuer": "Blue Moon Metals",
+   "kind": "Lock-up expiry",
+   "text": "90-day lock-up on the issuer and insiders from the 2026-12-22 follow-on (newswire release) ends; next raise or holder sale possible",
+   "est": true,
+   "reported": false,
+   "source": "https://stockhouse.com/news/press-releases/2026/12/22/blue-moon-metals-announces-closing-of-upsized-c-65-million-bought-deal-private",
    "auto": true,
    "hot": false
   },

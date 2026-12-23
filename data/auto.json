@@ -1,6 +1,21 @@
 {
- "updated": "2026-12-23 16:58 UTC",
+ "updated": "2026-12-23 17:54 UTC",
  "items": [
+  {
+   "date": "2026-12-23",
+   "title": "Blue Moon Metals closes $65M bought deal",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNTUpQMmZITGt2VXMxZUpqMzlfWnl2Q2g2TFVEZFhpNDllYVBsZDdDLVd0NWNfclRMVkhjQkg0dzA5NmZCNGpRTE9aN3VJZlJVbWNBbThiRENBam5xYlRJY1o0Zm12TG4xbW52RklQZkZLUklJNm5jSld4MkNqMmM3Wl8tUld2cFJOY0dZ?oc=5",
+   "publisher": "Canadian Mining Journal",
+   "issuer": "Blue Moon Metals",
+   "type": "Bought deal",
+   "size_cad_m": 65,
+   "upsized": false,
+   "banks": [],
+   "summary": "Blue Moon Metals closes $65M bought deal offering.",
+   "kind": "deal",
+   "method": "llm",
+   "verified": false
+  },
   {
    "date": "2026-12-23",
    "title": "GreenLight Announces Filing of Preliminary Base Shelf Prospectus, Annual Information Form and Technical Reports",
