@@ -1,6 +1,21 @@
 {
- "updated": "2026-12-23 23:44 UTC",
+ "updated": "2026-12-23 23:46 UTC",
  "items": [
+  {
+   "date": "2026-12-23",
+   "title": "Bunker Hill Closes C$14.7 Million Unit Offering",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPQVoxTHlaek8xMUx3clQyXzFwUGJqcS00cG9Wd2JiVVF2Y21nbnl6eWVNeHN1LTVNMXJtVlk4d28yQkxYTkNmemVGcnpEbk41dVFBelBLN3FOV2RvZlltUVlNVjMyaTV5QzFXTG1ZWUpqWjgyZGlWcUZzZS1ueU9GMi1YMzhhNm9rTXV1QkNOTEdkRkc3bFVOR0tPT3FSM00?oc=5",
+   "publisher": "TipRanks",
+   "issuer": "Bunker Hill Mining Corp.",
+   "type": "Other",
+   "size_cad_m": 14.7,
+   "upsized": false,
+   "banks": [],
+   "summary": "Bunker Hill closes C$14.7 million unit offering; offering structure not specified.",
+   "kind": "deal",
+   "method": "llm",
+   "verified": false
+  },
   {
    "date": "2026-12-23",
    "title": "Canada Nickel Closes $4 Million Private Placement of Flow-Through Sharesand Provides Corporate Updates",
