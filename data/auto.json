@@ -1,6 +1,21 @@
 {
- "updated": "2026-12-23 02:10 UTC",
+ "updated": "2026-12-23 02:12 UTC",
  "items": [
+  {
+   "date": "2026-12-23",
+   "title": "DR. PHONE FIX ANNOUNCES CLOSING OF $1,000,000 OFFERING OF NON-CONVERTIBLE DEBENTURES AND BONUS WARRANTS",
+   "link": "https://www.newswire.ca/news-releases/dr-phone-fix-announces-closing-of-1-000-000-offering-of-non-convertible-debentures-and-bonus-warrants-885832007.html",
+   "publisher": "Newswire.ca",
+   "issuer": "Dr. Phone Fix",
+   "type": "Private placement",
+   "size_cad_m": 1.0,
+   "upsized": false,
+   "banks": [],
+   "summary": "Dr. Phone Fix closes $1,000,000 offering of non-convertible debentures with bonus warrants.",
+   "kind": "deal",
+   "method": "llm",
+   "verified": false
+  },
   {
    "date": "2026-12-22",
    "title": "Blue Moon Metals Announces C$30 Million Bought-Deal Private Placement of Common Shares",
