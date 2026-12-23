@@ -1,6 +1,21 @@
 {
- "updated": "2026-12-23 21:49 UTC",
+ "updated": "2026-12-23 22:44 UTC",
  "items": [
+  {
+   "date": "2026-12-23",
+   "title": "Canada Nickel Closes $4 Million Private Placement of Flow-Through Sharesand Provides Corporate Updates",
+   "link": "https://www.newswire.ca/news-releases/canada-nickel-closes-4-million-private-placement-of-flow-through-sharesand-provides-corporate-updates-805611784.html",
+   "publisher": "Newswire.ca",
+   "issuer": "Canada Nickel",
+   "type": "Private placement",
+   "size_cad_m": 4,
+   "upsized": false,
+   "banks": [],
+   "summary": "Closes $4 million private placement of flow-through shares and provides corporate updates.",
+   "kind": "deal",
+   "method": "llm",
+   "verified": false
+  },
   {
    "date": "2026-12-23",
    "title": "Blue Moon Metals closes $65M bought deal",
