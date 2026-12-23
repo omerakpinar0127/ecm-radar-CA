@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23 05:00 UTC",
+ "updated": "2026-12-23 05:55 UTC",
  "items": [
   {
    "date": "2026-12-23",
@@ -12,6 +12,21 @@
    "upsized": false,
    "banks": [],
    "summary": "Dr. Phone Fix closes $1,000,000 offering of non-convertible debentures with bonus warrants.",
+   "kind": "deal",
+   "method": "llm",
+   "verified": false
+  },
+  {
+   "date": "2026-12-22",
+   "title": "Blue Moon Metals Inc. (TSXV:MOON) Closes Upsized Private Placement for C$65 Million",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQUnJDUVFyd3FUam5tWHNDbkZyMW9DdTB1clFlTVpiSnJxelZadXlNa2YzRzZreVgwdGd4cFdHTXpQdk05UU5RRktiVVVXMk9HNkQydEliLXZKcVBweHdKUlV6RUhGcHgtd2Y1VXl2U0FCN3RUMXlCSW9NSDZsWUlqWE9LaklEdE1DcGN3c2JCdzVyLTcy?oc=5",
+   "publisher": "Yahoo Finance",
+   "issuer": "Blue Moon Metals Inc.",
+   "type": "Private placement",
+   "size_cad_m": 65,
+   "upsized": true,
+   "banks": [],
+   "summary": "Blue Moon Metals closed an upsized private placement for C$65 million.",
    "kind": "deal",
    "method": "llm",
    "verified": false
