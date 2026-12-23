@@ -1,6 +1,21 @@
 {
- "updated": "2026-12-23 15:01 UTC",
+ "updated": "2026-12-23 15:56 UTC",
  "items": [
+  {
+   "date": "2026-12-23",
+   "title": "Bunker Hill Silver raises C$14.7M in public offering",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNMGtTM0N1Qmo2b0p1aURRSjVYSHI3ajFGRlpUT0hUTDBnT0ppOERZQ3JlZW51cXFidTNkU1lQa0ZYOU5aQ3REX1FvNFllT1ZkdGtFYWtGSEhMYnIxNVppOFhmb3djT1J1R043a1FKWS04THNkNFFDTVJNRnh6TjNKV2NEWHJEby1ZSEhRU1BFRVJQaTlDTXIxNGl6MlBxYWVVcEp0YmJ2WTlGbEhrUzJGVEFfa3dBQQ?oc=5",
+   "publisher": "StreetInsider",
+   "issuer": "Bunker Hill Silver",
+   "type": "Marketed offering",
+   "size_cad_m": 14.7,
+   "upsized": false,
+   "banks": [],
+   "summary": "Bunker Hill Silver raises C$14.7M through a public offering.",
+   "kind": "deal",
+   "method": "llm",
+   "verified": false
+  },
   {
    "date": "2026-12-23",
    "title": "Bunker Hill Closes C$14.7 Million Overnight Marketed Public Offering of Units",

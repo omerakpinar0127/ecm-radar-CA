@@ -531,6 +531,34 @@
    "method": "auto",
    "verified": false,
    "added": "2026-12-22"
+  },
+  {
+   "issuer": "Bunker Hill Silver Corp.",
+   "date": "2026-12-23",
+   "event": "Equity offering",
+   "size": "C$14,748,556.28",
+   "upsized": false,
+   "source": "https://www.globenewswire.com/news-release/2026/12/23/3426843/0/en/bunker-hill-closes-c-14-7-million-overnight-marketed-public-offering-of-units.html",
+   "closing_date": "2026-12-23",
+   "lockup_days": null,
+   "banks": [
+    {
+     "bank": "Haywood",
+     "role": "Lead-left bookrunner"
+    },
+    {
+     "bank": "Research Capital",
+     "role": "Joint bookrunner"
+    },
+    {
+     "bank": "Roth Capital",
+     "role": "Joint bookrunner"
+    }
+   ],
+   "headline": "Bunker Hill Silver raises C$14.7M in public offering",
+   "method": "auto",
+   "verified": false,
+   "added": "2026-12-23"
   }
  ],
  "processed": [
@@ -573,8 +601,9 @@
   "Aquitaine Metals Closes C$100 Million IPO and C$18 Million Kinross Private Placement to Fund France's Limousin Gold Project",
   "Blue Moon Metals Announces C$30 Million Bought-Deal Private Placement of Common Shares",
   "Chartwell Retirement Residences (TSX:CSH.UN) Closes Major Unit Offering to Back Seniors Housing Expansion",
-  "Bunker Hill Closes C$14.7 Million Overnight Marketed Public Offering of Units"
+  "Bunker Hill Closes C$14.7 Million Overnight Marketed Public Offering of Units",
+  "Bunker Hill Silver raises C$14.7M in public offering"
  ],
- "updated": "2026-12-23 15:01 UTC",
+ "updated": "2026-12-23 15:57 UTC",
  "errors": []
 }
