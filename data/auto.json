@@ -1,6 +1,21 @@
 {
- "updated": "2026-12-23 14:09 UTC",
+ "updated": "2026-12-23 15:01 UTC",
  "items": [
+  {
+   "date": "2026-12-23",
+   "title": "Bunker Hill Closes C$14.7 Million Overnight Marketed Public Offering of Units",
+   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQc3lWTnB3dlVaaktNSHJkZXhYb0hOZUh3WEhYbWZ0Uk1xRExsd2gtZ0hQc2lXSVlFUE50MHdXM1VsUW5kaEhBUHFKTDhHREpNb2pELV9yRThVbTEzbTRCTXlvdXlaRTNxc1Jjako0ZldtRG5hZnFsTUpPc0tvaFhTcWRVaFlRcUljdDdyR1VFWUd1NjVDb0VramFrUUVWUEpfeDB6cml3MUFyMXhkWWctSWNOZ05RR0xLTmVGaUs4T041SEZOSm55eVFtaXlURERveFVoQm1RalVOM0hDbUx5WnRZbw?oc=5",
+   "publisher": "GlobeNewswire",
+   "issuer": "Bunker Hill Mining Corp",
+   "type": "Marketed offering",
+   "size_cad_m": 14.7,
+   "upsized": false,
+   "banks": [],
+   "summary": "Bunker Hill closes C$14.7 million overnight marketed public offering of units.",
+   "kind": "deal",
+   "method": "llm",
+   "verified": false
+  },
   {
    "date": "2026-12-23",
    "title": "Chartwell Retirement Residences (TSX:CSH.UN) Closes Major Unit Offering to Back Seniors Housing Expansion",
