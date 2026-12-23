@@ -1,6 +1,21 @@
 {
- "updated": "2026-12-22 23:45 UTC",
+ "updated": "2026-12-23 00:41 UTC",
  "items": [
+  {
+   "date": "2026-12-22",
+   "title": "Blue Moon Metals Announces C$30 Million Bought-Deal Private Placement of Common Shares",
+   "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNbXN6WDdPVEgxNHJpQkN6b2JlMEdHR1l5anNoV0Flck12ak8zX29RY0FCVERDSlcyck5UTFpQeURqZWZ6RTlwSjNIa2R0a2E3eXpYWF9Xb0FxS2VaRHM2ODZKb2tvMHR5WmhLQlFfeVpRdm1EbWFoYi1hOEY0b192RXlhOERSM3F3dlN6UUdUWTRpQTV1YTdwQ0xId0t3UC1Yb1drTk0wVnhORkVTZkxtQTAwRDFvaUFVLTVPNjd1aE5JOTduYmhrYWFraVVGR21sd0tGWVNvWU5UUGVCeTR3cUdsY3Z0STJ1WGlyTkR6SmNXOWdzMVlZdkRiTnc?oc=5",
+   "publisher": "Minichart",
+   "issuer": "Blue Moon Metals",
+   "type": "Bought deal",
+   "size_cad_m": 30,
+   "upsized": false,
+   "banks": [],
+   "summary": "Announces C$30 million bought-deal private placement of common shares.",
+   "kind": "deal",
+   "method": "llm",
+   "verified": false
+  },
   {
    "date": "2026-12-22",
    "title": "Gold Runner Exploration (GRUN) Increases Non-Brokered Private Placement of Flow-Through and Charity Flow-Through Units",
