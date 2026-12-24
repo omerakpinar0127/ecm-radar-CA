@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24 19:51 UTC",
+ "updated": "2026-12-24 20:46 UTC",
  "items": [
   {
    "date": "2026-12-24",
@@ -12,6 +12,21 @@
    "upsized": false,
    "banks": [],
    "summary": "Bunker Hill Silver completes an overnight unit offering to support Idaho mine ramp-up.",
+   "kind": "deal",
+   "method": "llm",
+   "verified": false
+  },
+  {
+   "date": "2026-12-23",
+   "title": "Blue Moon Metals Completes Upsized C$65 Million Bought-Deal Financing",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxORnZQLWw3dncyQnVOTkU2WnRGcDQzV2JUMnNuaVBnMW9ZV0p0S00ySWtMSlBXdmlGX0VDM2RDZjBtSmRJLWtiRXJyQ05idzFCdEZhSEdjM3FRbFNDM21UMFZmYU96SzJkTjNGRFRMMTBSeGwxalBaM2hvbHd2NnFpNUZGX1VQeHZIS1h0eGhfV0E1Z0NVWjZuV05JS3F6enQ0ejhIaWVHZVM?oc=5",
+   "publisher": "kalkine.ca",
+   "issuer": "Blue Moon Metals",
+   "type": "Bought deal",
+   "size_cad_m": 65,
+   "upsized": true,
+   "banks": [],
+   "summary": "Blue Moon Metals completed an upsized C$65 million bought-deal financing.",
    "kind": "deal",
    "method": "llm",
    "verified": false
