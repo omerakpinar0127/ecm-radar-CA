@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24 22:18 UTC",
+ "updated": "2026-12-25 22:17 UTC",
  "source": "Yahoo Finance chart data (unofficial); derived metrics only",
  "rule": "Open: within 10% of 52w high and 3m return >= 0. Closed: >25% below high or 3m return < -15%. Else Neutral.",
  "companies": {
@@ -156,11 +156,11 @@
   "Brookfield Renewable": {
    "symbol": "BEP-UN.TO",
    "currency": "CAD",
-   "as_of": "2026-12-23",
-   "pct_off_52w_high": 2.0,
-   "pct_above_52w_low": 40.0,
-   "ret_1m": 20.9,
-   "ret_3m": 25.6,
+   "as_of": "2026-12-24",
+   "pct_off_52w_high": 7.3,
+   "pct_above_52w_low": 32.5,
+   "ret_1m": 13.1,
+   "ret_3m": 22.0,
    "window": "Open"
   },
   "Brookfield Infrastructure": {
@@ -1136,11 +1136,11 @@
   "Chemtrade Logistics": {
    "symbol": "CHE-UN.TO",
    "currency": "CAD",
-   "as_of": "2026-12-23",
-   "pct_off_52w_high": 14.0,
-   "pct_above_52w_low": 10.7,
-   "ret_1m": 1.7,
-   "ret_3m": 7.6,
+   "as_of": "2026-12-24",
+   "pct_off_52w_high": 12.6,
+   "pct_above_52w_low": 12.4,
+   "ret_1m": 3.1,
+   "ret_3m": 10.7,
    "window": "Neutral"
   },
   "Canadian National Railway": {
