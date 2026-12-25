@@ -1,6 +1,21 @@
 {
- "updated": "2026-12-25 14:53 UTC",
+ "updated": "2026-12-25 15:48 UTC",
  "items": [
+  {
+   "date": "2026-12-24",
+   "title": "Petrus Resources Announces Closing of Previously Announced Deep Basin Acquisition and Equity Financings, 2026 Budget Guidance",
+   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQRk9WZDF2YkJadnV0eEc3TGc0dXhVZG1sNHFobzQzcTRMOUFaTnpzNkpzeWpsM2FLMm1HMDJzOWJHQkxVR2tkQmlwQUZINGRVQV80WGtLNE9YZHFydVhOd0R4ZmlUWUF5NWJyQUpDN0NTWmRLNXU0TjJfdWhrbC1lUGdGTXl6bmprZU0xU2hPNXkwZ3FaVTF6WEVqVW9wTldJSFhZNW12ZFZiZmQ0WlRKUi1ma2QxRjF4UmhrQWZDRmNLazZVV0pEUkVtVzVIYzlnVkhMb1ZSRHgzNUF3RXZmeEwyNm5aYUIxU0E?oc=5",
+   "publisher": "EnergyNow",
+   "issuer": "Petrus Resources",
+   "type": "Other",
+   "size_cad_m": null,
+   "upsized": false,
+   "banks": [],
+   "summary": "Petrus Resources closed Deep Basin acquisition and equity financings, and gave 2026 budget guidance.",
+   "kind": "deal",
+   "method": "llm",
+   "verified": false
+  },
   {
    "date": "2026-12-24",
    "title": "Bunker Hill Silver (TSX:BNKR) Completes Overnight Unit Offering to Support Idaho Mine Ramp-Up",
@@ -147,6 +162,36 @@
    "upsized": false,
    "banks": [],
    "summary": "Dr. Phone Fix closes $1,000,000 offering of non-convertible debentures with bonus warrants.",
+   "kind": "deal",
+   "method": "llm",
+   "verified": false
+  },
+  {
+   "date": "2026-12-22",
+   "title": "Blue Moon Metals Closes Upsized C$65 Million Private Placement",
+   "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQYUpobTl3ZHMydFRmZ2VzOW90SUZXbGFkWjdGb0gxbHc3Y29nUVZXY3pJRmtuYnozRFZWQ3JXbHBDT2dyVVpBZUIxZkxhZU5tS1Rrbk44NkUzcHhKaS1aXzJhbnV5SDI2TUtIV3UxYy1XbzkzV09uOEI1UXl6b0J0bnVkb2k0VHlKMzdmUktzekJoT2RFUjZVaWFQdmtJLUx2Y3VLRTZtRTFJaTVjSGwtQng2amVuN0ZfeFlzRDQ4dXdDNFNMbDJyeG5PQTJlaTZSREVTZTdYWXhScndNU2IyNGI0amszQXhHV1pjNkEzWWE?oc=5",
+   "publisher": "TipRanks",
+   "issuer": "Blue Moon Metals",
+   "type": "Private placement",
+   "size_cad_m": 65,
+   "upsized": true,
+   "banks": [],
+   "summary": "Blue Moon Metals closed an upsized C$65 million private placement.",
+   "kind": "deal",
+   "method": "llm",
+   "verified": false
+  },
+  {
+   "date": "2026-12-22",
+   "title": "BMM: Blue Moon Metals closes C$65M private placement at C$3.00 a share",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPWEFWbHktbGp2VjVKaHFldFlYQ1F5aGg2ZWNGdFF4TmhyWi1DWjI5YWtrXzJ2QlBJclNLbmM0bnBiV3N0TGFqZ3hsTmktck95TXdMSGdRMVhLdVRVdkpYSDU5ZjEyLUpLVkJMRjh0b0lzMjM4aTFGRFd0SFk5dlRrS0tWR2JpUllk?oc=5",
+   "publisher": "Quantisnow",
+   "issuer": "Blue Moon Metals",
+   "type": "Private placement",
+   "size_cad_m": 65,
+   "upsized": false,
+   "banks": [],
+   "summary": "Blue Moon Metals closed a C$65 million private placement at C$3.00 per share.",
    "kind": "deal",
    "method": "llm",
    "verified": false
