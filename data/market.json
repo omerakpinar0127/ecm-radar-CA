@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25 22:17 UTC",
+ "updated": "2026-12-28 22:19 UTC",
  "source": "Yahoo Finance chart data (unofficial); derived metrics only",
  "rule": "Open: within 10% of 52w high and 3m return >= 0. Closed: >25% below high or 3m return < -15%. Else Neutral.",
  "companies": {
