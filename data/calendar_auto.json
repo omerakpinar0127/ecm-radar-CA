@@ -1,18 +1,7 @@
 {
- "updated": "2026-12-28 23:49 UTC",
+ "updated": "2026-12-29 00:44 UTC",
  "rule": "Pre-mandate dates only. Finished deals appear as their lock-up expiry, never as the deal itself.",
  "events": [
-  {
-   "date": "2026-11-28",
-   "issuer": "Topaz Energy",
-   "kind": "Lock-up expiry",
-   "text": "60-day lock-up on the selling holder from the 2026-09-22 secondary (deal tape) ends; next raise or holder sale possible",
-   "est": true,
-   "reported": false,
-   "source": "https://boereport.com/2026/10/08/tourmaline-and-topaz-announces-the-closing-of-330-6-million-bought-deal-secondary-offering-of-topaz-common-shares/",
-   "auto": true,
-   "hot": true
-  },
   {
    "date": "2026-12-01",
    "issuer": "Athabasca Oil",
