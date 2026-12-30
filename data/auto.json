@@ -1,6 +1,21 @@
 {
- "updated": "2026-12-30 00:41 UTC",
+ "updated": "2026-12-30 01:10 UTC",
  "items": [
+  {
+   "date": "2026-12-30",
+   "title": "Silver Bull Resources, Inc. Closes C$960,000 Private Placement and Grants Sierra Mojada Project Royalty Option",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQRWV2MjBGc0VuSWRxTF8xcFo2dXdHOUtpajdKSTRhZjBLeEQxUHNJYjdaSU5LYXlXazUtTUExdy04d29pSDdqdktNblZ3WmRhbjlQY0pjc2V1X3NtNmJRNU1hSkpYcnhMOFI4Qk1idDRONEFwNTRibWhESUE2M0xJc3lkMkpiMnFoeWxOS1BTV202OVE2dTZiLVZKWXRoR2xydk1nLTBwc09hMXF6WW9Hd1dEV3hvems?oc=5",
+   "publisher": "Nasdaq",
+   "issuer": "Silver Bull Resources, Inc.",
+   "type": "Private placement",
+   "size_cad_m": 0.96,
+   "upsized": false,
+   "banks": [],
+   "summary": "Closes C$960,000 private placement and grants Sierra Mojada project royalty option.",
+   "kind": "deal",
+   "method": "llm",
+   "verified": false
+  },
   {
    "date": "2026-12-29",
    "title": "Li-FT Power Calls Extraordinary Meeting to Ratify 7,935,000 Share Issuance at C$2.90",
