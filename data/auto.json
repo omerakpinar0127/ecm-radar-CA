@@ -1,6 +1,21 @@
 {
- "updated": "2026-12-31 22:47 UTC",
+ "updated": "2026-12-31 23:42 UTC",
  "items": [
+  {
+   "date": "2026-12-31",
+   "title": "F3 Announces Shares for Debt Settlement of Interest Owed",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNdWdUX21QMHc4ZFJqZE1iM1pwU3U4dXV3TWZUa3NoOUZjc2tOb0V4aXY5eUJfczBrRFN1dDRjc0F2RnBITV9TXzJremVNWUZPOVB6VG42dFdvUXNWQVRNQUNnczFVS3JOUVN4OGItSEdkeTMxVWhVQk1ZenN2Vk9ZWTFFNFZVM3hkSkFqclItd3R5Rl82SnUwTURBRGlHMVZ1SlYyX2o2X1VrT1JWb2tSVTB6TzFzS2ZWMllN?oc=5",
+   "publisher": "TradingView",
+   "issuer": "F3",
+   "type": "Other",
+   "size_cad_m": null,
+   "upsized": false,
+   "banks": [],
+   "summary": "F3 announces shares issued in settlement of interest owed on debt.",
+   "kind": "deal",
+   "method": "llm",
+   "verified": false
+  },
   {
    "date": "2026-12-31",
    "title": "Visionary Copper and Gold Mines Inc. Closes Second and Third Tranches of Private Placement Financing",
