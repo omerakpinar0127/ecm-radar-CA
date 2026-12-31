@@ -1,6 +1,21 @@
 {
- "updated": "2026-12-31 18:55 UTC",
+ "updated": "2026-12-31 19:51 UTC",
  "items": [
+  {
+   "date": "2026-12-31",
+   "title": "Blue Moon Metals Completes C$65,001,000 Bought-Deal Private Placement",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPa3lwb1REc2x5WFkwakw2OUJvWmFsVkttZ29xaG13VngxeWlXVVpYNmJiZE0wdU94Y1d2WUNYUUNCYVllTHAza3FQRjFMMWVHamY3bzZCMjNqZ2tzckNUNzZ2UFVOaFh0Z0VYTHlNMkZ5dDZKQlNicElLaGNtTWxsejV0U1pfdVBDNTZweWk3WWtkeUtWa2ViU3JSU2s0M0U2V1JnM1lUV0w5dS1kYS1jTDMyNFUyYU1NLVE?oc=5",
+   "publisher": "TipRanks",
+   "issuer": "Blue Moon Metals Inc.",
+   "type": "Bought deal",
+   "size_cad_m": 65.0,
+   "upsized": false,
+   "banks": [],
+   "summary": "Blue Moon Metals completes C$65,001,000 bought-deal private placement.",
+   "kind": "deal",
+   "method": "llm",
+   "verified": false
+  },
   {
    "date": "2026-12-31",
    "title": "LIS Technologies Announces Closing of Full Exercise of Over-Allotment Option in Initial Public Offering",
