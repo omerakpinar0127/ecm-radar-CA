@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31 22:17 UTC",
+ "updated": "2027-01-01 22:15 UTC",
  "source": "Yahoo Finance chart data (unofficial); derived metrics only",
  "rule": "Open: within 10% of 52w high and 3m return >= 0. Closed: >25% below high or 3m return < -15%. Else Neutral.",
  "companies": {
@@ -156,21 +156,11 @@
   "Brookfield Renewable": {
    "symbol": "BEP-UN.TO",
    "currency": "CAD",
-   "as_of": "2026-12-30",
+   "as_of": "2026-12-31",
    "pct_off_52w_high": 0.1,
    "pct_above_52w_low": 44.1,
-   "ret_1m": 13.9,
-   "ret_3m": 33.3,
-   "window": "Open"
-  },
-  "Brookfield Infrastructure": {
-   "symbol": "BIP-UN.TO",
-   "currency": "CAD",
-   "as_of": "2026-11-30",
-   "pct_off_52w_high": 0.0,
-   "pct_above_52w_low": 44.4,
-   "ret_1m": 34.5,
-   "ret_3m": 33.9,
+   "ret_1m": 11.1,
+   "ret_3m": 32.1,
    "window": "Open"
   },
   "Barrick Mining": {
@@ -2075,6 +2065,7 @@
   }
  },
  "log": [
+  "Brookfield Infrastructure (BIP-UN.TO): too few points",
   "ARC Resources (ARX.TO): too few points",
   "NuVista Energy (NVA.TO): HTTP Error 404: Not Found",
   "Headwater Exploration (HWX.TO): too few points",
