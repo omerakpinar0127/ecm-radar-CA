@@ -1,6 +1,21 @@
 {
- "updated": "2027-01-01 07:23 UTC",
+ "updated": "2027-01-01 08:18 UTC",
  "items": [
+  {
+   "date": "2026-12-31",
+   "title": "Pacific Bay $700,000 Non-Brokered Private Placement Not Proceeding",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNNlgtVjVmTWMtMzN2YjlkSFBycmQtX0d4ejdka0t3YWtkaWVHZVN3NjlWUGRnb0prVFRKT2dqWEd5bkJIdEZfTE44ZnVOMElkTjAyVjJqTmJSSWljWWtqajc1VzB0bDRRNHpnLVpFcllFOGhEMFpiaTVNMF81cEtZNk4yREtwa1h5MGg2Z3FRRENJLWpHN0pTYlZNNGFFNFZaMHRCbTd2ZGE5cEU0UFdzWTg3UHVod1ZUY25SSWw5bGZUWmpkMDFV?oc=5",
+   "publisher": "TradingView",
+   "issuer": "Pacific Bay",
+   "type": "Private placement",
+   "size_cad_m": 0.7,
+   "upsized": false,
+   "banks": [],
+   "summary": "Pacific Bay's $700,000 non-brokered private placement will not proceed.",
+   "kind": "deal",
+   "method": "llm",
+   "verified": false
+  },
   {
    "date": "2026-12-31",
    "title": "BMM: Blue Moon Metals closes C$65M private placement",
