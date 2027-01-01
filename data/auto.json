@@ -1,6 +1,36 @@
 {
- "updated": "2027-01-01 01:17 UTC",
+ "updated": "2027-01-01 02:12 UTC",
  "items": [
+  {
+   "date": "2026-12-31",
+   "title": "BMM: Blue Moon Metals closes C$65M private placement",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQSkpCam84bkNxWG5YZGx5LWduOExKQ3ZMcUdUaHZ4eURGeG5HLW9jRkR6dHVmanJMOHM0UkdHYkxDNmNWY2toM2QxUm02NVlyYUJvazAxTVdFMmN4OG9rbjdSdUlqTnV2UFR1Z3dOcDNGcWIwLWFKMkJPVFZQbmxlYVFkcmsyTnJmXzgyM093?oc=5",
+   "publisher": "Quantisnow",
+   "issuer": "Blue Moon Metals",
+   "type": "Private placement",
+   "size_cad_m": 65,
+   "upsized": false,
+   "banks": [],
+   "summary": "Blue Moon Metals closes C$65 million private placement.",
+   "kind": "deal",
+   "method": "llm",
+   "verified": false
+  },
+  {
+   "date": "2026-12-31",
+   "title": "Primary Hydrogen Corp. Closes Second Tranche of Non-Brokered Private Placement",
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPN0F3bzFscHNHQ0RRekxaUWRiSV9JRDJNMGZPYk85OWQ0RjZOY3hiRUlpUlo0QlZOcFRwYldSS21wbTZpUEtwZWZjaHF0Rk9VLWlMV0xoTG51TXNQdlB0TXUxbVN2dWQxSkczZHZvNGtKeVdrOXBRMGRkZE5KbEd1N3Jac1dKNm52RElNbW10dHNOWlNOVkNIR3hlaHlSRU5CaUpGZ054MXdOempnblRsam56TFpUQWp1OERZZ01QYW5UY3JiWlp4TGI2OGtrMHlVLUJmQ2hmUQ?oc=5",
+   "publisher": "TradingView",
+   "issuer": "Primary Hydrogen Corp.",
+   "type": "Private placement",
+   "size_cad_m": null,
+   "upsized": false,
+   "banks": [],
+   "summary": "Primary Hydrogen closes second tranche of non-brokered private placement.",
+   "kind": "deal",
+   "method": "llm",
+   "verified": false
+  },
   {
    "date": "2026-12-31",
    "title": "F3 Announces Shares for Debt Settlement of Interest Owed",
