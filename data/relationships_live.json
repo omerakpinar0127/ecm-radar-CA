@@ -591,6 +591,30 @@
    "method": "auto",
    "verified": false,
    "added": "2026-12-23"
+  },
+  {
+   "issuer": "LIS Technologies Inc.",
+   "date": "2026-12-31",
+   "event": "IPO",
+   "size": "approximately $21.4 million total gross proceeds",
+   "upsized": false,
+   "source": "https://www.globenewswire.com/news-release/2026/12/31/3428836/0/en/lis-technologies-announces-closing-of-full-exercise-of-over-allotment-option-in-initial-public-offering.html",
+   "closing_date": "2026-12-30",
+   "lockup_days": null,
+   "banks": [
+    {
+     "bank": "Titan Partners",
+     "role": "Lead-left bookrunner"
+    },
+    {
+     "bank": "Northland Capital Markets",
+     "role": "Co-manager"
+    }
+   ],
+   "headline": "LIS Technologies Announces Closing of Full Exercise of Over-Allotment Option in Initial Public Offering",
+   "method": "auto",
+   "verified": false,
+   "added": "2027-01-01"
   }
  ],
  "processed": [
@@ -637,8 +661,11 @@
   "Bunker Hill Silver raises C$14.7M in public offering",
   "Blue Moon Metals closes $65M bought deal",
   "Bunker Hill Silver (TSX:BNKR) Completes Overnight Unit Offering to Support Idaho Mine Ramp-Up",
-  "Blue Moon Metals Completes Upsized C$65 Million Bought-Deal Financing"
+  "Blue Moon Metals Completes Upsized C$65 Million Bought-Deal Financing",
+  "Blue Moon Metals Completes C$65,001,000 Bought-Deal Private Placement",
+  "LIS Technologies Announces Closing of Full Exercise of Over-Allotment Option in Initial Public Offering",
+  "LIS Technologies closes IPO over-allotment, raising $21.4M total By Investing.com"
  ],
- "updated": "2026-12-28 22:44 UTC",
+ "updated": "2027-01-01 00:40 UTC",
  "errors": []
 }

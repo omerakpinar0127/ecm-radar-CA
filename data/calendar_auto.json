@@ -1,37 +1,7 @@
 {
- "updated": "2026-12-31 23:44 UTC",
+ "updated": "2027-01-01 00:40 UTC",
  "rule": "Pre-mandate dates only. Finished deals appear as their lock-up expiry, never as the deal itself.",
  "events": [
-  {
-   "date": "2026-12-01",
-   "issuer": "Athabasca Oil",
-   "kind": "M&A closing",
-   "text": "Cenovus acquisition of Athabasca expected to close in December 2026 (Q3 2026)",
-   "est": true,
-   "reported": false,
-   "source": "https://boereport.com/2026/10/28/athabasca-oil-reports-2026-third-quarter-results/",
-   "auto": true
-  },
-  {
-   "date": "2026-12-01",
-   "issuer": "Brookfield Corporation",
-   "kind": "M&A closing",
-   "text": "Expected completion of corporate simplification transaction with Brookfield Wealth Solutions (Q3 2026)",
-   "est": false,
-   "reported": true,
-   "source": "https://www.sec.gov/Archives/edgar/data/0001001085/000100108526000030/a2026-q3bninterimreport.htm",
-   "auto": true
-  },
-  {
-   "date": "2026-12-01",
-   "issuer": "Rogers Communications",
-   "kind": "Debt maturity",
-   "text": "Subordinated notes due 2081 first at-par redemption date (Q3 2026)",
-   "est": true,
-   "reported": false,
-   "source": "https://www.sec.gov/Archives/edgar/data/733099/000073309926000019/rci-09302026x6k.htm",
-   "auto": true
-  },
   {
    "date": "2026-12-15",
    "issuer": "Enbridge",
@@ -238,17 +208,6 @@
    "auto": true
   },
   {
-   "date": "2027-06-15",
-   "issuer": "LIS Technologies",
-   "kind": "Lock-up expiry",
-   "text": "180-day lock-up on the pre-IPO holders from the 2026-12-17 ipo (newswire release) ends; next raise or holder sale possible",
-   "est": true,
-   "reported": false,
-   "source": "https://www.globenewswire.com/news-release/2026/12/17/3424037/0/en/lis-technologies-announces-closing-of-its-initial-public-offering.html",
-   "auto": true,
-   "hot": true
-  },
-  {
    "date": "2027-06-16",
    "issuer": "North West Company",
    "kind": "Debt maturity",
@@ -266,6 +225,17 @@
    "est": true,
    "reported": false,
    "source": "https://finance.yahoo.com/markets/stocks/articles/aquitaine-metals-closes-c-100-133400408.html",
+   "auto": true,
+   "hot": true
+  },
+  {
+   "date": "2027-06-28",
+   "issuer": "LIS Technologies",
+   "kind": "Lock-up expiry",
+   "text": "180-day lock-up on the pre-IPO holders from the 2026-12-31 ipo (newswire release) ends; next raise or holder sale possible",
+   "est": true,
+   "reported": false,
+   "source": "https://www.globenewswire.com/news-release/2026/12/31/3428836/0/en/lis-technologies-announces-closing-of-full-exercise-of-over-allotment-option-in-initial-public-offering.html",
    "auto": true,
    "hot": true
   },
