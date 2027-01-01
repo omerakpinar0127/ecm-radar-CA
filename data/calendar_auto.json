@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01 11:50 UTC",
+ "updated": "2027-01-01 12:45 UTC",
  "rule": "Pre-mandate dates only. Finished deals appear as their lock-up expiry, never as the deal itself.",
  "events": [
   {
@@ -61,6 +61,16 @@
    "est": true,
    "reported": false,
    "source": "https://www.newswire.ca/news-releases/empire-reports-fiscal-2027-second-quarter-results-845184473.html",
+   "auto": true
+  },
+  {
+   "date": "2027-02-15",
+   "issuer": "Enghouse Systems",
+   "kind": "M&A closing",
+   "text": "Expected closing of MIND CTI acquisition, first quarter 2027 (trigger engine)",
+   "est": true,
+   "reported": false,
+   "source": "https://www.nasdaq.com/articles/mind-cti-announces-extraordinary-general-meeting-shareholders-vote-merger-enghouse-systems",
    "auto": true
   },
   {
